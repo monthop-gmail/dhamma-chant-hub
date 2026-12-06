@@ -211,6 +211,7 @@ function renderChant(mode) {
   root.append(
     el("div", { class: "row", style: "margin-bottom:12px" },
       hasTr && toggleButton("คำแปล", "no-tr", true),
+      ed.sections.some((s) => s.lines.some((l) => l.note_th)) && toggleButton("หมายเหตุ", "no-notes", true),
       ed.people.length > 0 && toggleButton("ชื่อพระสาวก", "no-names", true),
       toggleButton("ตัวใหญ่", "large", false),
     ),
@@ -230,6 +231,7 @@ function renderChant(mode) {
           el("div", { class: "line", id: repeat ? null : `L-${sid}-${line.no}` },
             el("div", { class: "pali", text: line.pali_thai }),
             line.translation?.th && el("div", { class: "tr", text: line.translation.th }),
+            line.note_th && el("div", { class: "note", text: `หมายเหตุ: ${line.note_th}` }),
             line.disciples && el("div", { class: "chips" },
               line.disciples.map((d) =>
                 el("button", {
@@ -345,6 +347,7 @@ function renderStudio() {
       el("h2", { text: "ที่มาของฉบับนี้" }),
       el("div", {}, `เครื่องมือ: ${p.tool ?? "-"} · สร้างเมื่อ ${ed.created ?? "-"}` + (p.derived_from ? ` · แก้จากฉบับ ${p.derived_from}` : "")),
       p.review.note && el("p", { class: "hint", text: p.review.note }),
+      p.translation?.th && el("p", { class: "hint", text: `คำแปลไทย: ${p.translation.th.by} · ${p.translation.th.note}` }),
       p.changelog?.length > 0 && el("details", {},
         el("summary", { text: `สิ่งที่แก้จากฉบับก่อน (${p.changelog.length} ข้อ)` }),
         el("ul", {}, p.changelog.map((c) => el("li", { text: c }))),

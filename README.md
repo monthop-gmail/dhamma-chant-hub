@@ -12,6 +12,7 @@
 - แต่ละฉบับมี `provenance` ของตัวเอง: เครื่องมือ ลิงก์ต้นทาง แก้มาจากฉบับไหน (`derived_from`) แก้อะไร (`changelog`) และสถานะตรวจทาน (`review`)
 - เสียงผูกกับฉบับ เพราะเพลงร้องตามเนื้อของฉบับนั้น แต่ละไฟล์มี `tags` อิสระ (กิจกรรม เช่น `walking_meditation` หรือแนวดนตรี เช่น `style:epic-orchestral`)
 - ทำเนียบพระสาวกอยู่ที่ `content/disciples.json` บรรทัดอ้างด้วย `id` ฉบับที่ชื่อยังคลาดเคลื่อนไม่ต้องผูกก็ได้
+- หมายเหตุรายบรรทัดใส่ที่ `note_th` (เช่น จุดที่ต้นฉบับคลาดเคลื่อน) และถ้าคำแปลเพิ่มภายหลังให้ระบุที่ `provenance.translation`
 - ฟิลด์เสริมที่ยังไม่ได้ใส่แต่ใส่ได้เลย: `pali_roman`, `start_sec` (เวลาซิงค์บรรทัด), `translation.en`
 
 ## โครงสร้าง
@@ -21,7 +22,7 @@ content/
   disciples.json                     ทำเนียบพระสาวก
   works/asiti-mahasavaka/
     work.json
-    editions/6908-gemini.json        ฉบับแรก (คงตัวสะกดเดิมให้ตรงกับเสียง)
+    editions/6908-gemini.json        ฉบับแรก (คงตัวสะกดเดิมให้ตรงกับเสียง คำแปลและหมายเหตุเพิ่มภายหลัง)
     editions/6912-vertex.json        ฉบับตรวจแก้ ครบ 80 องค์ พร้อมคำแปล
 scripts/build.mjs                    ตรวจ content แล้วสร้าง public/api/v1/
 src/index.js                         Worker: CORS ของ /api, สตรีม /audio จาก R2
