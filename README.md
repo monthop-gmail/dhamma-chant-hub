@@ -25,7 +25,7 @@ content/
     editions/6912-vertex.json        ฉบับตรวจแก้ ครบ 80 องค์ พร้อมคำแปล
 scripts/build.mjs                    ตรวจ content แล้วสร้าง public/api/v1/
 src/index.js                         Worker: CORS ของ /api, สตรีม /audio จาก R2
-public/                              PWA
+public/                              PWA (index.html, app.js, app.css, sw.js)
 ```
 
 ## API
@@ -48,6 +48,22 @@ npm run check     # ตรวจ content
 npm run dev       # build แล้วรัน wrangler dev
 npm run deploy
 ```
+
+## Deploy
+
+เลือกทางใดทางหนึ่ง:
+
+- **Workers Builds**: ใน Cloudflare dashboard สร้าง Worker แบบ Import a repository แล้วเลือก repo นี้ ทุก push เข้า `main` จะ deploy เอง และ branch อื่นได้ preview URL
+- **GitHub Actions**: ตั้ง repository secrets `CLOUDFLARE_API_TOKEN` และ `CLOUDFLARE_ACCOUNT_ID` แล้ว `.github/workflows/deploy.yml` จะ deploy ทุก push เข้า `main` (ถ้ายังไม่ตั้ง workflow จะข้ามไปเอง)
+
+## หน้าเว็บ
+
+หน้าเว็บไม่ผูกกับบทสวดใดบทหนึ่ง อ่านจาก API แล้วแสดงเท่าที่ฉบับนั้นมีข้อมูล:
+
+- แท็บบทสวด: เลือกโหมดจากกลุ่มเสียงของฉบับ แสดงทั้งบทให้เลื่อนอ่านหรือสวดตาม (ไม่มีตัววิ่ง) เปิดปิดคำแปล ชื่อพระสาวก และตัวใหญ่
+- เสียงให้จังหวะ: มีเมื่อไฟล์เสียงระบุ `bpm_target` และมี tag กิจกรรมที่รู้จัก (`chanting`, `walking_meditation`, `sitting_meditation`) โหมดนั่งสมาธิเปลี่ยนเป็นโทนมืด
+- แท็บทำเนียบ: มีเมื่อฉบับผูกบรรทัดกับทำเนียบ ค้นหา กรองตามหมวด แตะชื่อเพื่อไปยังบรรทัด
+- แท็บที่มาและ Prompt: ที่มา รายการสิ่งที่แก้ Style of Music และเนื้อร้องพร้อมป้ายท่อนสำหรับคัดลอก
 
 ## ไฟล์เสียง
 

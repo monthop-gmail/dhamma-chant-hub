@@ -1,13 +1,16 @@
+// หน้าเว็บนี้ไม่ผูกกับบทสวดใดบทหนึ่ง: อ่านทุกอย่างจาก /api/v1 แล้วแสดงเท่าที่ฉบับนั้นมีข้อมูล
 const API = "/api/v1";
 const $ = (id) => document.getElementById(id);
 const el = (tag, attrs = {}, ...children) => {
   const n = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
     if (k === "class") n.className = v;
     else if (k === "text") n.textContent = v;
-    else n.setAttribute(k, v);
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+    else n.setAttribute(k, v === true ? "" : v);
   }
-  n.append(...children.filter(Boolean));
+  n.append(...children.flat().filter(Boolean));
   return n;
 };
 const getJson = async (url) => {
@@ -17,107 +20,366 @@ const getJson = async (url) => {
 };
 const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 
-let work = null;
+// พฤติกรรมของโหมดตาม tag ของเสียง — tag ที่ไม่รู้จักก็ยังแสดงเป็นโหมดได้ แค่ไม่มีเสียงให้จังหวะเฉพาะตัว
+const MODE_BY_TAG = {
+  chanting: { sound: "bell", soundLabel: "ระฆัง" },
+  walking_meditation: { sound: "wood", soundLabel: "เกราะไม้" },
+  sitting_meditation: { sound: "bowl", soundLabel: "ขันทิเบต", every: 4, dim: true, mindBell: true },
+};
+const SECTION_TAG = { intro: "Intro", verse: "Verse", chorus: "Chorus", bridge: "Bridge", outro: "Outro" };
 
-async function init() {
-  const index = await getJson(`${API}/index.json`);
-  for (const w of index.works) $("work").append(el("option", { value: w.id, text: w.title_th }));
-  $("work").onchange = () => loadWork($("work").value);
-  $("edition").onchange = () => loadEdition($("edition").value);
-  bindToggle("toggle-tr", "no-tr", true);
-  bindToggle("toggle-large", "large", false);
-  const params = new URLSearchParams(location.search);
-  const first = params.get("work") ?? index.works[0]?.id;
-  if (first) {
-    $("work").value = first;
-    await loadWork(first, params.get("edition"));
+const state = { work: null, ed: null, tab: "chant", mode: null, filter: "all", query: "" };
+
+// ---------- เสียงให้จังหวะ (สังเคราะห์ในเบราว์เซอร์ ไม่ใช้ไฟล์เสียง) ----------
+let audioCtx = null;
+let beatTimer = null;
+function strike(kind) {
+  audioCtx ??= new (window.AudioContext || window.webkitAudioContext)();
+  const t = audioCtx.currentTime;
+  const partials = {
+    bell: [[880, 0.22, 1.4], [1760, 0.06, 0.7]],
+    wood: [[420, 0.4, 0.08], [840, 0.12, 0.05]],
+    bowl: [[216, 0.28, 5], [432, 0.14, 4], [648, 0.04, 2.5]],
+  }[kind];
+  for (const [freq, vol, dur] of partials) {
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = kind === "wood" ? "triangle" : "sine";
+    osc.frequency.value = freq;
+    gain.gain.setValueAtTime(vol, t);
+    gain.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    osc.connect(gain).connect(audioCtx.destination);
+    osc.start(t);
+    osc.stop(t + dur);
   }
 }
+function stopBeat() {
+  clearInterval(beatTimer);
+  beatTimer = null;
+}
+function toggleBeat(mode) {
+  if (beatTimer) return stopBeat();
+  const ms = (60000 / mode.bpm) * (mode.every ?? 1);
+  strike(mode.sound);
+  beatTimer = setInterval(() => strike(mode.sound), ms);
+}
 
-function bindToggle(id, cls, invert) {
-  $(id).onclick = () => {
-    const on = $(id).getAttribute("aria-pressed") !== "true";
-    $(id).setAttribute("aria-pressed", String(on));
-    document.body.classList.toggle(cls, invert ? !on : on);
-  };
+// ---------- โหลดข้อมูล ----------
+async function init() {
+  const index = await getJson(`${API}/index.json`);
+  $("work").replaceChildren(...index.works.map((w) => el("option", { value: w.id, text: w.title_th })));
+  $("work").onchange = () => loadWork($("work").value);
+  $("edition").onchange = () => loadEdition($("edition").value);
+  const params = new URLSearchParams(location.search);
+  const first = index.works.some((w) => w.id === params.get("work")) ? params.get("work") : index.works[0]?.id;
+  if (!first) return $("panel-chant").replaceChildren(el("p", { text: "ยังไม่มีบทสวดในคลัง" }));
+  $("work").value = first;
+  await loadWork(first, params.get("edition"));
 }
 
 async function loadWork(id, editionId) {
-  work = await getJson(`${API}/works/${id}.json`);
+  state.work = await getJson(`${API}/works/${id}.json`);
   $("edition").replaceChildren(
-    ...work.editions.map((e) => el("option", { value: e.id, text: e.label_th ?? e.id })),
+    ...state.work.editions.map((e) => el("option", { value: e.id, text: e.label_th ?? e.id })),
   );
-  const pick = work.editions.some((e) => e.id === editionId) ? editionId : work.default_edition;
+  const pick = state.work.editions.some((e) => e.id === editionId) ? editionId : state.work.default_edition;
   $("edition").value = pick;
   await loadEdition(pick);
 }
 
 async function loadEdition(id) {
-  const ed = await getJson(`${API}/works/${work.id}/editions/${id}.json`);
-  history.replaceState(null, "", `?work=${work.id}&edition=${id}`);
-  const root = $("content");
-  root.replaceChildren();
+  stopBeat();
+  const ed = await getJson(`${API}/works/${state.work.id}/editions/${id}.json`);
+  state.ed = ed;
+  history.replaceState(null, "", `?work=${state.work.id}&edition=${id}`);
+
+  // จัดกลุ่มเสียงเป็น "โหมด": ไฟล์ที่ต่างกันแค่ variant (a/b) อยู่โหมดเดียวกัน
+  const modes = new Map();
+  for (const t of ed.audio ?? []) {
+    const key = t.id.endsWith(`-${t.variant}`) ? t.id.slice(0, -(t.variant.length + 1)) : t.id;
+    if (!modes.has(key)) {
+      const known = (t.tags ?? []).map((tag) => MODE_BY_TAG[tag]).find(Boolean) ?? {};
+      modes.set(key, { key, label: t.label_th, bpm: t.bpm_target ?? null, ...known, tracks: [] });
+    }
+    modes.get(key).tracks.push(t);
+  }
+  ed.modes = [...modes.values()];
+  ed.people = ed.sections.flatMap((s) =>
+    s.lines.flatMap((line) => (line.disciples ?? []).map((d) => ({ ...d, section: s, line }))),
+  );
+  state.mode = ed.modes[0]?.key ?? null;
+  state.filter = "all";
+  state.query = "";
+  if (state.tab === "directory" && !ed.people.length) state.tab = "chant";
+  render();
+}
+
+// ---------- แสดงผล ----------
+function render() {
+  const { ed } = state;
+  const tabs = [
+    ["chant", "บทสวด"],
+    ed.people.length && ["directory", `ทำเนียบ (${ed.people.length})`],
+    ["studio", "ที่มาและ Prompt"],
+  ].filter(Boolean);
+  $("tabs").replaceChildren(
+    ...tabs.map(([key, label]) =>
+      el("button", {
+        role: "tab", "aria-selected": String(state.tab === key), text: label,
+        onclick: () => { state.tab = key; render(); },
+      }),
+    ),
+  );
+  for (const key of ["chant", "directory", "studio"]) $(`panel-${key}`).hidden = state.tab !== key;
 
   const p = ed.provenance;
   const reviewed = p.review.status === "reviewed";
-  root.append(
+  $("notice").replaceChildren(
     el("div", { class: "notice" },
       el("strong", { text: ed.title_th }),
-      document.createTextNode(
-        ` — ${p.ai_composed ? `แต่งด้วย AI (${p.tool})` : "ที่มา: " + (p.tool ?? "-")} · ` +
-        (reviewed ? `ตรวจทานแล้วโดย ${p.review.reviewed_by}` : "ยังไม่ผ่านการตรวจทาน") +
-        (p.review.note ? ` · ${p.review.note}` : ""),
-      ),
+      ` — ${p.ai_composed ? `แต่งด้วย AI (${p.tool}) ไม่ใช่บทสวดโบราณ` : `ที่มา: ${p.tool ?? "-"}`} · ` +
+      (reviewed ? `ตรวจทานแล้วโดย ${p.review.reviewed_by}` : "ยังไม่ผ่านการตรวจทาน"),
     ),
   );
+  const mode = ed.modes.find((m) => m.key === state.mode);
+  document.body.classList.toggle("dim", Boolean(mode?.dim));
+  renderChant(mode);
+  if (ed.people.length) renderDirectory();
+  renderStudio();
+}
 
-  if (ed.audio?.length) {
-    const card = el("div", { class: "card" }, el("h2", { text: `เสียง (${ed.audio.length} ไฟล์)` }));
-    for (const t of ed.audio) {
-      const meta = el("div", { class: "meta" },
-        el("div", { text: `${t.label_th} · แบบ ${t.variant.toUpperCase()}` }),
-        el("small", { text: [mmss(t.duration_sec), t.bpm_target && `เป้า ${t.bpm_target} BPM`].filter(Boolean).join(" · ") }),
-      );
-      const row = el("div", { class: "track" }, meta);
-      if (t.url) row.append(el("audio", { controls: "", preload: "none", src: t.url }));
-      else if (t.source?.url) row.append(el("a", { href: t.source.url, target: "_blank", rel: "noopener", text: "ฟังบน Suno ↗" }));
-      card.append(row);
-    }
-    root.append(card);
-  }
+function toggleButton(label, cls, invert) {
+  const on = invert ? !document.body.classList.contains(cls) : document.body.classList.contains(cls);
+  return el("button", {
+    "aria-pressed": String(on), text: label,
+    onclick: (e) => {
+      const next = e.currentTarget.getAttribute("aria-pressed") !== "true";
+      e.currentTarget.setAttribute("aria-pressed", String(next));
+      document.body.classList.toggle(cls, invert ? !next : next);
+    },
+  });
+}
 
-  const byId = new Map(ed.sections.map((s) => [s.id, s]));
-  const shown = new Set();
-  for (const sid of ed.arrangement ?? ed.sections.map((s) => s.id)) {
-    const s = byId.get(sid);
-    const card = el("div", { class: "card" }, el("h2", { text: s.title_th + (shown.has(sid) ? " (ซ้ำ)" : "") }));
-    shown.add(sid);
-    for (const line of s.lines) {
+function renderChant(mode) {
+  const { ed } = state;
+  const root = $("panel-chant");
+  root.replaceChildren();
+
+  if (ed.modes.length) {
+    const card = el("div", { class: "card" },
+      el("h2", { text: "โหมดและเสียง" }),
+      el("div", { class: "row" },
+        ed.modes.map((m) =>
+          el("button", {
+            "aria-pressed": String(m.key === state.mode), text: m.label,
+            onclick: () => { stopBeat(); state.mode = m.key; render(); },
+          }),
+        ),
+      ),
+    );
+    if (mode?.bpm && mode.sound) {
+      const beatBtn = el("button", {
+        class: "primary", text: `▶ เสียงให้จังหวะ ${mode.soundLabel} ${mode.bpm} BPM`,
+        onclick: () => {
+          toggleBeat(mode);
+          beatBtn.textContent = beatTimer ? "■ หยุดเสียงให้จังหวะ" : `▶ เสียงให้จังหวะ ${mode.soundLabel} ${mode.bpm} BPM`;
+        },
+      });
       card.append(
-        el("div", { class: "line" },
-          el("div", { class: "pali", text: line.pali_thai }),
-          line.translation?.th && el("div", { class: "tr", text: line.translation.th }),
-          line.disciples && el("div", { class: "chips" },
-            ...line.disciples.map((d) => el("span", { class: "chip", title: d.epithet_th ?? "", text: `${d.order}. ${d.name_th}` })),
+        el("div", { class: "row" }, beatBtn,
+          mode.mindBell && el("button", { text: "🔔 เคาะระฆังสติ", onclick: () => strike("bell") }),
+        ),
+      );
+    }
+    for (const t of mode?.tracks ?? []) {
+      card.append(
+        el("div", { class: "track" },
+          el("div", { class: "meta" },
+            el("div", { text: `แบบ ${t.variant.toUpperCase()}` }),
+            el("small", { text: `ยาว ${mmss(t.duration_sec)}` }),
           ),
+          t.url
+            ? el("audio", { controls: true, preload: "none", src: t.url })
+            : t.source?.url && el("a", { href: t.source.url, target: "_blank", rel: "noopener", text: "ฟังบน Suno ↗" }),
         ),
       );
     }
     root.append(card);
   }
 
-  if (p.changelog?.length) {
+  const hasTr = ed.sections.some((s) => s.lines.some((l) => l.translation?.th));
+  root.append(
+    el("div", { class: "row", style: "margin-bottom:12px" },
+      hasTr && toggleButton("คำแปล", "no-tr", true),
+      ed.people.length > 0 && toggleButton("ชื่อพระสาวก", "no-names", true),
+      toggleButton("ตัวใหญ่", "large", false),
+    ),
+  );
+
+  // แสดงทั้งบทตามลำดับการสวด ให้เลื่อนอ่านหรือสวดตามเอง (ไม่มีตัววิ่ง)
+  const byId = new Map(ed.sections.map((s) => [s.id, s]));
+  const seen = new Set();
+  for (const sid of ed.arrangement ?? ed.sections.map((s) => s.id)) {
+    const s = byId.get(sid);
+    const repeat = seen.has(sid);
+    seen.add(sid);
     root.append(
-      el("details", {},
-        el("summary", { text: `สิ่งที่แก้จากฉบับ ${p.derived_from ?? "ก่อนหน้า"}` }),
-        el("ul", {}, ...p.changelog.map((c) => el("li", { text: c }))),
+      el("div", { class: "card" },
+        el("h2", { text: s.title_th + (repeat ? " (สวดซ้ำ)" : "") }),
+        s.lines.map((line) =>
+          el("div", { class: "line", id: repeat ? null : `L-${sid}-${line.no}` },
+            el("div", { class: "pali", text: line.pali_thai }),
+            line.translation?.th && el("div", { class: "tr", text: line.translation.th }),
+            line.disciples && el("div", { class: "chips" },
+              line.disciples.map((d) =>
+                el("button", {
+                  class: "chip", title: d.epithet_th, text: `${d.order}. ${d.name_th}`,
+                  onclick: () => { state.tab = "directory"; state.filter = "all"; state.query = d.name_th; render(); },
+                }),
+              ),
+            ),
+          ),
+        ),
       ),
     );
   }
 }
 
+function renderDirectory() {
+  const { ed } = state;
+  const root = $("panel-directory");
+  const groups = ed.sections.filter((s) => s.lines.some((l) => l.disciples));
+  const list = el("div", { class: "card" });
+  const count = el("p", { class: "hint" });
+  const draw = () => {
+    const q = state.query.trim().toLowerCase();
+    const hits = ed.people.filter(
+      (d) =>
+        (state.filter === "all" || d.section.id === state.filter) &&
+        (!q || [d.name_th, d.epithet_th, d.id, d.line.pali_thai.replace(/\s+/g, "")]
+          .some((v) => v?.toLowerCase().includes(q.replace(/\s+/g, "")))),
+    );
+    count.textContent = `พบ ${hits.length} จาก ${ed.people.length} องค์ · แตะชื่อเพื่อไปยังบรรทัดในบทสวด`;
+    list.replaceChildren(
+      ...hits.map((d) =>
+        el("button", { class: "person", onclick: () => jumpTo(d) },
+          el("span", { class: "no", text: d.order }),
+          el("span", { class: "who" },
+            el("strong", { text: d.name_th }),
+            el("small", { text: [d.epithet_th, d.line.pali_thai].filter(Boolean).join(" · ") }),
+          ),
+        ),
+      ),
+    );
+    if (!hits.length) list.append(el("p", { class: "hint", text: "ไม่พบชื่อที่ค้นหา" }));
+  };
+  const chips = el("div", { class: "row" });
+  const drawChips = () =>
+    chips.replaceChildren(
+      ...[{ id: "all", title_th: "ทั้งหมด" }, ...groups].map((g) =>
+        el("button", {
+          "aria-pressed": String(state.filter === g.id), text: g.title_th.split(":")[0],
+          title: g.title_th,
+          onclick: () => { state.filter = g.id; drawChips(); draw(); },
+        }),
+      ),
+    );
+  const search = el("input", {
+    type: "search", placeholder: "ค้นหาชื่อ คำบาลี หรือเอตทัคคะ", "aria-label": "ค้นหาในทำเนียบ", value: state.query,
+    oninput: (e) => { state.query = e.target.value; draw(); },
+  });
+  root.replaceChildren(el("div", { class: "card" }, search, el("div", { class: "row" }, chips), count), list);
+  drawChips();
+  draw();
+}
+
+function jumpTo(d) {
+  state.tab = "chant";
+  render();
+  const target = $(`L-${d.section.id}-${d.line.no}`);
+  if (!target) return;
+  target.scrollIntoView({ behavior: "smooth", block: "center" });
+  target.classList.add("flash");
+  setTimeout(() => target.classList.remove("flash"), 2500);
+}
+
+function copyButton(getText) {
+  return el("button", {
+    text: "คัดลอก",
+    onclick: async (e) => {
+      const btn = e.currentTarget;
+      try {
+        await navigator.clipboard.writeText(getText());
+        btn.textContent = "คัดลอกแล้ว";
+      } catch {
+        btn.textContent = "คัดลอกไม่ได้ เลือกข้อความเองได้";
+      }
+      setTimeout(() => (btn.textContent = "คัดลอก"), 1800);
+    },
+  });
+}
+
+function lyricsText(ed) {
+  const byId = new Map(ed.sections.map((s) => [s.id, s]));
+  let verse = 0;
+  const numbered = new Map();
+  return (ed.arrangement ?? ed.sections.map((s) => s.id))
+    .map((sid) => {
+      const s = byId.get(sid);
+      let tag = SECTION_TAG[s.kind] ?? s.kind;
+      if (s.kind === "verse") {
+        if (!numbered.has(sid)) numbered.set(sid, ++verse);
+        tag += ` ${numbered.get(sid)}`;
+      }
+      return `[${tag}]\n${s.lines.map((l) => l.pali_thai).join("\n")}`;
+    })
+    .join("\n\n");
+}
+
+function renderStudio() {
+  const { ed } = state;
+  const p = ed.provenance;
+  const root = $("panel-studio");
+  root.replaceChildren(
+    el("div", { class: "card" },
+      el("h2", { text: "ที่มาของฉบับนี้" }),
+      el("div", {}, `เครื่องมือ: ${p.tool ?? "-"} · สร้างเมื่อ ${ed.created ?? "-"}` + (p.derived_from ? ` · แก้จากฉบับ ${p.derived_from}` : "")),
+      p.review.note && el("p", { class: "hint", text: p.review.note }),
+      p.changelog?.length > 0 && el("details", {},
+        el("summary", { text: `สิ่งที่แก้จากฉบับก่อน (${p.changelog.length} ข้อ)` }),
+        el("ul", {}, p.changelog.map((c) => el("li", { text: c }))),
+      ),
+      el("div", { class: "row" },
+        ed.audio_playlist_url && el("a", { href: ed.audio_playlist_url, target: "_blank", rel: "noopener", text: "เพลย์ลิสต์เสียง ↗" }),
+        el("a", { href: `${API}/works/${state.work.id}/editions/${ed.id}.json`, text: "JSON ของฉบับนี้" }),
+      ),
+    ),
+  );
+  const styles = Object.entries(ed.suno_styles ?? {});
+  if (styles.length) {
+    root.append(
+      el("div", { class: "card" },
+        el("h2", { text: "Style of Music สำหรับ Suno" }),
+        styles.map(([key, text]) =>
+          el("div", { style: "margin-top:10px" },
+            el("div", { class: "row" }, el("strong", { text: ed.modes.find((m) => m.key === key)?.label ?? key }), copyButton(() => text)),
+            el("pre", { text }),
+          ),
+        ),
+      ),
+    );
+  }
+  const lyrics = lyricsText(ed);
+  root.append(
+    el("div", { class: "card" },
+      el("div", { class: "row" }, el("h2", { text: "เนื้อร้องพร้อมป้ายท่อน", style: "margin:0" }), copyButton(() => lyrics)),
+      el("pre", { text: lyrics }),
+    ),
+  );
+}
+
 init().catch((e) => {
-  $("content").replaceChildren(el("p", { text: `โหลดข้อมูลไม่สำเร็จ: ${e.message}` }));
+  $("panel-chant").replaceChildren(el("p", { text: `โหลดข้อมูลไม่สำเร็จ: ${e.message}` }));
 });
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
