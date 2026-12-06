@@ -1,0 +1,307 @@
+{
+  "id": "6908-gemini",
+  "title_th": "พระคาถามหาอสีตยานุสสรณ์",
+  "label_th": "ฉบับแรก 69-08 (Gemini)",
+  "created": "2026-08",
+  "provenance": {
+    "ai_composed": true,
+    "tool": "Gemini",
+    "source_url": "https://gemini.google.com/app/3f2ac1355d62a169?hl=th",
+    "related_urls": [
+      "https://www.facebook.com/share/1boZkXJU2m/"
+    ],
+    "derived_from": null,
+    "review": {
+      "status": "unreviewed",
+      "reviewed_by": null,
+      "note": "คงตัวสะกดตามต้นฉบับเพื่อให้ตรงกับเสียงที่เจนไว้ มีคำบาลีผิด ชื่อซ้ำ และชื่อที่ไม่อยู่ในอสีติมหาสาวก (ดู changelog ของฉบับ 6912-vertex) จึงยังไม่ผูกบรรทัดกับทำเนียบพระสาวก"
+    },
+    "changelog": []
+  },
+  "arrangement": [
+    "intro",
+    "verse-1",
+    "chorus",
+    "verse-2",
+    "chorus",
+    "verse-3",
+    "bridge",
+    "chorus",
+    "outro"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "title_th": "บทนำ",
+      "lines": [
+        {
+          "pali_thai": "เอ สี ติ... มะ หา สา วะ กา..."
+        },
+        {
+          "pali_thai": "สัพ พะ พุท ธะ สิ ระ โอ ระ สา..."
+        }
+      ]
+    },
+    {
+      "id": "verse-1",
+      "kind": "verse",
+      "title_th": "Verse 1 - Wisdom & Power",
+      "lines": [
+        {
+          "pali_thai": "สา รี ปุต โต มะ หา ปัญ โญ, โมค คัล ลา โน มะ หิทธิ โก"
+        },
+        {
+          "pali_thai": "อัญ ญาสิ โกณฑัญ โญ รัต ตัญ ญู, อา นัน โท พะ หุส สุ โต"
+        },
+        {
+          "pali_thai": "อะ นุ รุท โธ ทิพ พะ จัก ขุ, ปุณ โณ ธัม มะ กะ ถิ โก"
+        },
+        {
+          "pali_thai": "มะ หา กัจ จา ยะ โน วิ พา สี, สุ ภู ติ อะ ระ ณา พะ โล"
+        },
+        {
+          "pali_thai": "กุ มา ระ กัส สะ โป วิจิต โร, วัง คี โส ปะ ฏิ ภา ณะ วา"
+        },
+        {
+          "pali_thai": "ลกุ ณฏะ โก พรัหมะ สสะ โร, นัน ทะ โก โอ วา ทะ โก"
+        },
+        {
+          "pali_thai": "โส โณ กุฏิกัณ โณ กะ ถี, มะ หา โกฏฐิ โต ปะ ฏิ สัมภิ โท"
+        },
+        {
+          "pali_thai": "กัง ขา เร วะ โต ฌา นิ โก, มะ หา ปัณ ถะ โก อะ รูปะ โก"
+        },
+        {
+          "pali_thai": "จูฬะ ปัณ ถะ โก มะ โน มะ โย, โมฆะ รา ชา จี วะ ระ ธะ โร"
+        },
+        {
+          "pali_thai": "รา โธ ปะ ฏิ ภา ณะ ทา โย, ปุณ ณะ ชิ จะ มะ หา ธะ โร"
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "kind": "chorus",
+      "title_th": "Chorus",
+      "lines": [
+        {
+          "pali_thai": "เอ เต อะ สี ติ มะ หา เถ รา, ชิ นะ ปุต ตา ชิ ติน ทริ ยา"
+        },
+        {
+          "pali_thai": "เต สัง เต เช นะ มะ หัน ตา, สัพ พะ พุท ธา นุ ภา เว นะ!"
+        }
+      ]
+    },
+    {
+      "id": "verse-2",
+      "kind": "verse",
+      "title_th": "Verse 2 - Precepts & Austerity",
+      "lines": [
+        {
+          "pali_thai": "อุ พะ โล วิ นะ เย เลิศโฐ, มะ หา กัส สะ โป ธุ ตะ วา โท"
+        },
+        {
+          "pali_thai": "เร วะ ตะ ขะ ทิ ระ วะ นิ โย, อุ รุ เว ละ กัส สะ โป มุ โน"
+        },
+        {
+          "pali_thai": "นะ ที กัส สะ โป มะ หา เถ โร, กะ ยา ยัส สะ โป มะ หา พะ โล"
+        },
+        {
+          "pali_thai": "ภัททะ ชิ จะ มะ หา เถ โร, โส ภิ โต ปุพ เพ ญา นิ โก"
+        },
+        {
+          "pali_thai": "อัฏฐะ โก จะ มะ หา นา โม, อุ ปะ เส โน วัง คัน ตะ ปุต โต"
+        },
+        {
+          "pali_thai": "สะ เภ โก จะ นิ โคร โธ จะ, ปุ ระ โณ สะ ภา โค มุ โน"
+        },
+        {
+          "pali_thai": "ปิ ลิน ทะ วัจ โฉ เท วะ ปิ โย, ปิัณ โฑ โล สี หะ นา ทิ โก"
+        },
+        {
+          "pali_thai": "สา คะ โต เต โช ธา ตุ กะ, มะ หา จุน โท วิ ปัส สะ โก"
+        },
+        {
+          "pali_thai": "จุน ทะ มะ หา เถ โร จะ, กิม พิ โลก สติ ปัฏฐา โน"
+        },
+        {
+          "pali_thai": "ภัก คุ จะ มะ หา เถ โร, เส ละ ปัพ พะ ชิ โต มุ โน"
+        }
+      ]
+    },
+    {
+      "id": "verse-3",
+      "kind": "verse",
+      "title_th": "Verse 3 - Blessing & Wealth",
+      "lines": [
+        {
+          "pali_thai": "สี วะ ลี มะ หา ลา ภี, พากุ โล อัป ปา พา ธะ โก"
+        },
+        {
+          "pali_thai": "โส โณ โกฬิ วิ โส วิริ โย, วัก กะ ลิ สัท ธา ธะ มุต โต"
+        },
+        {
+          "pali_thai": "ทัพ โพ เส นา สะ นะ ปัญ โญ, ควัม ปะ ติ มะ หา โภ โค"
+        },
+        {
+          "pali_thai": "ระฏฐะ ปา โล ปัพ พะ ชิ โต, ภัท ทิ ยะ กา ฬิ โค ธา ยะ ปุต"
+        },
+        {
+          "pali_thai": "รา หุ โล สิัก ขา มา โน, นัน โท อิน ทริ ยะ สัง วุ โร"
+        },
+        {
+          "pali_thai": "กุณ ฑะ ธา โน สะ ละ กัค โค, พา หิ โย ขิป ปา ภิญ ญา"
+        },
+        {
+          "pali_thai": "ยะ โส กุ ละ ปุต โต มะ หา, วิ มะ โล จะ สุ พา หุ จะ"
+        },
+        {
+          "pali_thai": "อุทา ยี มะ หา เถ โร, กะ ฬุทา ยี มะ หา พะ โล"
+        },
+        {
+          "pali_thai": "อะัง คุ ลิ มา โล อะ ภะ โย, อะ สิ โต จะ มะ หา พะ โล"
+        },
+        {
+          "pali_thai": "จัณฑะ โก จะ ปัพ พะ ชิ โต, อุ ปะ วา โณ อุ ปัฏฐา โก"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "kind": "bridge",
+      "title_th": "Bridge - The Disciples",
+      "lines": [
+        {
+          "pali_thai": "วัป โป, ภัท ทิ โย, มะ หา นา โม, อัส สะ ชิ"
+        },
+        {
+          "pali_thai": "อะ ชิ โต, ติส สะ เมต เตย โย, ปุณ ณะ โก, เมต ตะ คู"
+        },
+        {
+          "pali_thai": "โธ ตะ โก, อุ ปะ สี โว, นัน โท, เหมะ โก"
+        },
+        {
+          "pali_thai": "โต เท ยโย, กัป โป, ชะ ตุ กัณ ณี"
+        },
+        {
+          "pali_thai": "ภัท ระ วุ โธ, อุ ทะ โย, โป สา โล, ปิง คิ โย..."
+        },
+        {
+          "pali_thai": "เมฆิ โย... อุ ปัฏฐา โก มะ หัง!"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "title_th": "Outro",
+      "lines": [
+        {
+          "pali_thai": "สัพ พะ โร คา วินิมุต โต..."
+        },
+        {
+          "pali_thai": "สัพ พะ สัน ตา ปะ วัช ชิ โต..."
+        },
+        {
+          "pali_thai": "สัพ พะ อัน ตะ รา ยา วินัส สัน ตุ..."
+        },
+        {
+          "pali_thai": "สัท ธา โสต ถี... ภะ วัน ตุ เม..."
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "id": "epic-a",
+      "variant": "a",
+      "label_th": "Epic / Cinematic Orchestral Chant",
+      "tags": [
+        "style:epic-orchestral"
+      ],
+      "duration_sec": 353,
+      "source": {
+        "platform": "suno",
+        "url": "https://suno.com/song/2d5dd392-ee9e-4297-94ad-3049fa3b2e82"
+      },
+      "file": null
+    },
+    {
+      "id": "epic-b",
+      "variant": "b",
+      "label_th": "Epic / Cinematic Orchestral Chant",
+      "tags": [
+        "style:epic-orchestral"
+      ],
+      "duration_sec": 354,
+      "source": {
+        "platform": "suno",
+        "url": "https://suno.com/song/f2786bbf-1560-41f0-8f08-e99434b18343"
+      },
+      "file": null
+    },
+    {
+      "id": "sarapanya-a",
+      "variant": "a",
+      "label_th": "Acoustic Folk Chant (ทำนองสรภัญญะ)",
+      "tags": [
+        "style:sarapanya-acoustic"
+      ],
+      "duration_sec": 410,
+      "source": {
+        "platform": "suno",
+        "url": "https://suno.com/song/917f4c88-1220-44b0-bdbb-c0959fc04875"
+      },
+      "file": null
+    },
+    {
+      "id": "sarapanya-b",
+      "variant": "b",
+      "label_th": "Acoustic Folk Chant (ทำนองสรภัญญะ)",
+      "tags": [
+        "style:sarapanya-acoustic"
+      ],
+      "duration_sec": 411,
+      "source": {
+        "platform": "suno",
+        "url": "https://suno.com/song/68c32a02-5f49-4b5b-86e3-d459e20a3067"
+      },
+      "file": null
+    },
+    {
+      "id": "ambient-a",
+      "variant": "a",
+      "label_th": "Ambient Thai New Age",
+      "tags": [
+        "style:ambient-new-age"
+      ],
+      "duration_sec": 408,
+      "source": {
+        "platform": "suno",
+        "url": "https://suno.com/song/16442614-808b-409a-961b-d4f62fabc805"
+      },
+      "file": null
+    },
+    {
+      "id": "ambient-b",
+      "variant": "b",
+      "label_th": "Ambient Thai New Age",
+      "tags": [
+        "style:ambient-new-age"
+      ],
+      "duration_sec": 371,
+      "source": {
+        "platform": "suno",
+        "url": "https://suno.com/song/78943536-a778-42c9-86d2-0a1cc70a7e0a"
+      },
+      "file": null
+    }
+  ],
+  "audio_playlist_url": "https://suno.com/playlist/93dcd0ea-750e-4d39-8a54-24671156ea6a",
+  "suno_styles": {
+    "epic": "Pali Buddhist chant, epic orchestral, traditional Thai temple instruments, choir background, slow tempo, solemn, sacred, deep atmosphere, cinematic",
+    "sarapanya": "Thai sarapanya chant style, calm acoustic guitar, traditional bamboo flute, peaceful, spiritual, meditative, male vocal",
+    "ambient": "Ambient Buddhist chant, Tibetan singing bowl, gentle atmosphere, modern synth pad, peaceful, meditative, slow rhythm"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "dhamma-chant-hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "คลังกลางบทสวดและเสียงธรรมะ — PWA + static JSON API บน Cloudflare Workers",
+  "scripts": {
+    "check": "node scripts/build.mjs --check",
+    "build": "node scripts/build.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}

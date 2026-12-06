@@ -1,0 +1,383 @@
+{
+  "note": "ทำเนียบกลางของพระสาวกที่บทสวดอ้างถึง คำเอตทัคคะคัดจากคำแปลของฉบับ 6912 (AI เรียบเรียง) ยังไม่ผ่านการตรวจทานกับคัมภีร์",
+  "disciples": [
+    {
+      "id": "sariputta",
+      "name_th": "พระสารีบุตร",
+      "epithet_th": "ผู้เลิศทางปัญญามาก"
+    },
+    {
+      "id": "mahamoggallana",
+      "name_th": "พระมหาโมคคัลลานะ",
+      "epithet_th": "ผู้เลิศทางมีฤทธิ์มาก"
+    },
+    {
+      "id": "annakondanna",
+      "name_th": "พระอัญญาโกณฑัญญะ",
+      "epithet_th": "ผู้เลิศทางรู้ราตรีนาน"
+    },
+    {
+      "id": "ananda",
+      "name_th": "พระอานนท์",
+      "epithet_th": "ผู้เลิศทางเป็นพหูสูต"
+    },
+    {
+      "id": "anuruddha",
+      "name_th": "พระอนุรุทธะ",
+      "epithet_th": "ผู้เลิศทางทิพยจักษุญาณ"
+    },
+    {
+      "id": "punna-mantaniputta",
+      "name_th": "พระปุณณมันตานีบุตร",
+      "epithet_th": "ผู้เลิศทางเป็นธรรมกถึก"
+    },
+    {
+      "id": "mahakaccayana",
+      "name_th": "พระมหากัจจายนะ",
+      "epithet_th": "ผู้เลิศทางขยายความย่อให้พิสดาร"
+    },
+    {
+      "id": "subhuti",
+      "name_th": "พระสุภูติ",
+      "epithet_th": "ผู้เลิศทางอยู่ด้วยเมตตาไร้ข้าศึก"
+    },
+    {
+      "id": "kumarakassapa",
+      "name_th": "พระกุมารกัสสปะ",
+      "epithet_th": "ผู้เลิศทางแสดงธรรมวิจิตร"
+    },
+    {
+      "id": "vangisa",
+      "name_th": "พระวังคีสะ",
+      "epithet_th": "ผู้เลิศทางมีปฏิภาณกวี"
+    },
+    {
+      "id": "lakuntaka-bhaddiya",
+      "name_th": "พระลกุณฏกภัททิยะ",
+      "epithet_th": "ผู้เลิศทางมีเสียงไพเราะ"
+    },
+    {
+      "id": "nandaka",
+      "name_th": "พระนันทกะ",
+      "epithet_th": "ผู้เลิศทางกล่าวสอนภิกษุณี"
+    },
+    {
+      "id": "sona-kutikanna",
+      "name_th": "พระโสณกุฏิกัณณะ",
+      "epithet_th": "ผู้เลิศทางกล่าวถ้อยคำชัดเจนไพเราะ"
+    },
+    {
+      "id": "mahakotthita",
+      "name_th": "พระมหาโกฏฐิตะ",
+      "epithet_th": "ผู้เลิศทางแตกฉานในปฏิสัมภิทา 4"
+    },
+    {
+      "id": "kankharevata",
+      "name_th": "พระกังขาเรวตะ",
+      "epithet_th": "ผู้เลิศทางยินดีในฌาน"
+    },
+    {
+      "id": "mahapanthaka",
+      "name_th": "พระมหาปันถกะ",
+      "epithet_th": "ผู้เลิศทางเจริญวิปัสสนาปัญญา"
+    },
+    {
+      "id": "culapanthaka",
+      "name_th": "พระจูฬปันถกะ",
+      "epithet_th": "ผู้เลิศทางมโนมยิทธิ"
+    },
+    {
+      "id": "mogharaja",
+      "name_th": "พระโมฆราช",
+      "epithet_th": "ผู้เลิศทางทรงจีวรเศร้าหมอง"
+    },
+    {
+      "id": "radha",
+      "name_th": "พระราธะ",
+      "epithet_th": "ผู้เลิศทางก่อปฏิภาณธรรม"
+    },
+    {
+      "id": "punnaji",
+      "name_th": "พระปุณณชิ"
+    },
+    {
+      "id": "upali",
+      "name_th": "พระอุบาลี",
+      "epithet_th": "ผู้เลิศทางทรงพระวินัย"
+    },
+    {
+      "id": "mahakassapa",
+      "name_th": "พระมหากัสสปะ",
+      "epithet_th": "ผู้เลิศทางทรงธุดงควัตร"
+    },
+    {
+      "id": "revata-khadiravaniya",
+      "name_th": "พระเรวตขทิรวนิยะ",
+      "epithet_th": "ผู้เลิศทางอยู่ป่าเป็นวัตร"
+    },
+    {
+      "id": "uruvelakassapa",
+      "name_th": "พระอุรุเวลกัสสปะ",
+      "epithet_th": "ผู้เลิศทางมีบริวารมาก"
+    },
+    {
+      "id": "nadikassapa",
+      "name_th": "พระนทีกัสสปะ"
+    },
+    {
+      "id": "gayakassapa",
+      "name_th": "พระคยากัสสปะ"
+    },
+    {
+      "id": "bhaddaji",
+      "name_th": "พระภัททชิ"
+    },
+    {
+      "id": "sobhita",
+      "name_th": "พระโสภิตะ",
+      "epithet_th": "ผู้เลิศทางระลึกชาติได้"
+    },
+    {
+      "id": "mahakappina",
+      "name_th": "พระมหากัปปินะ",
+      "epithet_th": "ผู้เลิศทางสอนภิกษุ"
+    },
+    {
+      "id": "upasena-vangantaputta",
+      "name_th": "พระอุปเสนวังคันตบุตร",
+      "epithet_th": "ผู้เลิศทางนำความเลื่อมใสมาโดยรอบ"
+    },
+    {
+      "id": "sabhiya",
+      "name_th": "พระสภิยะ"
+    },
+    {
+      "id": "nalaka",
+      "name_th": "พระนาลกะ",
+      "epithet_th": "ผู้บำเพ็ญโมเนยยปฏิปทาอันสูงสุด"
+    },
+    {
+      "id": "pilindavaccha",
+      "name_th": "พระปิลินทวัจฉะ",
+      "epithet_th": "ผู้เลิศทางเป็นที่รักของทวยเทพ"
+    },
+    {
+      "id": "pindola-bharadvaja",
+      "name_th": "พระปิณโฑลภารทวาชะ",
+      "epithet_th": "ผู้เลิศทางบันลือสีหนาท"
+    },
+    {
+      "id": "sagata",
+      "name_th": "พระสาคตะ",
+      "epithet_th": "ผู้เลิศทางเตโชธาตุสมาบัติ"
+    },
+    {
+      "id": "mahacunda",
+      "name_th": "พระมหาจุนทะ",
+      "epithet_th": "ผู้มั่นในวิปัสสนา"
+    },
+    {
+      "id": "punna-sunaparantaka",
+      "name_th": "พระปุณณสุนาปรันตกะ",
+      "epithet_th": "ผู้เปี่ยมด้วยขันติธรรม"
+    },
+    {
+      "id": "kimbila",
+      "name_th": "พระกิมพิละ",
+      "epithet_th": "ผู้ตั้งมั่นในสติปัฏฐาน"
+    },
+    {
+      "id": "bhagu",
+      "name_th": "พระภัคคุ",
+      "epithet_th": "ผู้หลุดพ้นในวิเวกธรรม"
+    },
+    {
+      "id": "sela",
+      "name_th": "พระเสละ",
+      "epithet_th": "พราหมณ์ผู้เชี่ยวชาญไตรเพทออกบวช"
+    },
+    {
+      "id": "sivali",
+      "name_th": "พระสีวลี",
+      "epithet_th": "ผู้เลิศทางมีลาภมาก"
+    },
+    {
+      "id": "bakula",
+      "name_th": "พระพากุละ",
+      "epithet_th": "ผู้เลิศทางมีอาพาธน้อย"
+    },
+    {
+      "id": "sona-kolivisa",
+      "name_th": "พระโสณโกฬิวิสะ",
+      "epithet_th": "ผู้เลิศทางปรารภความเพียร"
+    },
+    {
+      "id": "vakkali",
+      "name_th": "พระวักกลิ",
+      "epithet_th": "ผู้เลิศทางหลุดพ้นด้วยศรัทธา"
+    },
+    {
+      "id": "dabba-mallaputta",
+      "name_th": "พระทัพพมัลลบุตร",
+      "epithet_th": "ผู้เลิศทางจัดเสนาสนะ"
+    },
+    {
+      "id": "gavampati",
+      "name_th": "พระควัมปติ",
+      "epithet_th": "พระมหาเถระผู้มีฤทธิ์"
+    },
+    {
+      "id": "ratthapala",
+      "name_th": "พระรัฏฐปาละ",
+      "epithet_th": "ผู้เลิศทางบวชด้วยศรัทธา"
+    },
+    {
+      "id": "bhaddiya-kaligodhaputta",
+      "name_th": "พระภัททิยกาฬิโคธายบุตร",
+      "epithet_th": "ผู้เลิศทางเกิดในตระกูลสูง"
+    },
+    {
+      "id": "rahula",
+      "name_th": "พระราหุล",
+      "epithet_th": "ผู้เลิศทางใคร่ในการศึกษา"
+    },
+    {
+      "id": "nanda",
+      "name_th": "พระนันทะ",
+      "epithet_th": "ผู้เลิศทางสำรวมอินทรีย์"
+    },
+    {
+      "id": "kundadhana",
+      "name_th": "พระกุณฑธานะ",
+      "epithet_th": "ผู้เลิศทางจับสลากเป็นที่หนึ่ง"
+    },
+    {
+      "id": "bahiya-daruciriya",
+      "name_th": "พระพาหิยทารุจีริยะ",
+      "epithet_th": "ผู้เลิศทางตรัสรู้ฉับพลัน"
+    },
+    {
+      "id": "yasa",
+      "name_th": "พระยสกุลบุตร",
+      "epithet_th": "ผู้เห็นธรรมเป็นต้นแบบกุลบุตร"
+    },
+    {
+      "id": "vimala",
+      "name_th": "พระวิมละ"
+    },
+    {
+      "id": "subahu",
+      "name_th": "พระสุพาหุ",
+      "epithet_th": "พระเถระผู้ประเสริฐ"
+    },
+    {
+      "id": "kaludayi",
+      "name_th": "พระกาฬุทายี",
+      "epithet_th": "ผู้เลิศทางทำตระกูลให้เลื่อมใส"
+    },
+    {
+      "id": "angulimala",
+      "name_th": "พระองคุลิมาล",
+      "epithet_th": "ผู้ตั้งมั่นในอหิงสาธรรม"
+    },
+    {
+      "id": "malunkyaputta",
+      "name_th": "พระมาลุงกยบุตร",
+      "epithet_th": "พระมหาเถระผู้ถอนลูกศรแห่งตัณหา"
+    },
+    {
+      "id": "nagita",
+      "name_th": "พระนาคิตะ",
+      "epithet_th": "ผู้ยินดีในความสงบแห่งป่า"
+    },
+    {
+      "id": "upavana",
+      "name_th": "พระอุปวาณะ",
+      "epithet_th": "พุทธอุปัฏฐากผู้ทรงคุณ"
+    },
+    {
+      "id": "vappa",
+      "name_th": "พระวัปปะ",
+      "epithet_th": "คณะปัญจวัคคีย์"
+    },
+    {
+      "id": "bhaddiya-pancavaggiya",
+      "name_th": "พระภัททิยะ",
+      "epithet_th": "คณะปัญจวัคคีย์"
+    },
+    {
+      "id": "mahanama",
+      "name_th": "พระมหานามะ",
+      "epithet_th": "คณะปัญจวัคคีย์"
+    },
+    {
+      "id": "assaji",
+      "name_th": "พระอัสสชิ",
+      "epithet_th": "คณะปัญจวัคคีย์"
+    },
+    {
+      "id": "ajita",
+      "name_th": "พระอชิตะ"
+    },
+    {
+      "id": "tissametteyya",
+      "name_th": "พระติสสเมตเตยยะ"
+    },
+    {
+      "id": "punnaka",
+      "name_th": "พระปุณณกะ"
+    },
+    {
+      "id": "mettagu",
+      "name_th": "พระเมตตคู"
+    },
+    {
+      "id": "dhotaka",
+      "name_th": "พระโธตกะ"
+    },
+    {
+      "id": "upasiva",
+      "name_th": "พระอุปสีวะ"
+    },
+    {
+      "id": "nanda-manava",
+      "name_th": "พระนันทมาณพ"
+    },
+    {
+      "id": "hemaka",
+      "name_th": "พระเหมกะ"
+    },
+    {
+      "id": "todeyya",
+      "name_th": "พระโตเทยยะ"
+    },
+    {
+      "id": "kappa",
+      "name_th": "พระกัปปะ"
+    },
+    {
+      "id": "jatukanni",
+      "name_th": "พระชตุกัณณี"
+    },
+    {
+      "id": "bhadravudha",
+      "name_th": "พระภัทรวุธะ"
+    },
+    {
+      "id": "udaya",
+      "name_th": "พระอุทยะ"
+    },
+    {
+      "id": "posala",
+      "name_th": "พระโปสาละ"
+    },
+    {
+      "id": "pingiya",
+      "name_th": "พระปิงคิยะ"
+    },
+    {
+      "id": "meghiya",
+      "name_th": "พระเมฆิยะ"
+    }
+  ]
+}

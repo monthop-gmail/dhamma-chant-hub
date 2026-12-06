@@ -1,0 +1,587 @@
+{
+  "id": "6912-vertex",
+  "title_th": "บทสวดอสีติมหาสาวก",
+  "label_th": "ฉบับตรวจแก้ 69-12 (ครบ 80 องค์ พร้อมคำแปล)",
+  "created": "2026-12",
+  "provenance": {
+    "ai_composed": true,
+    "tool": "Vertex AI Search",
+    "source_url": "https://vertexaisearch.cloud.google/us/home/cid/f9f8da1e-541e-40da-bd92-023a9cb254f4/r/session/6374154022829389284",
+    "derived_from": "6908-gemini",
+    "review": {
+      "status": "unreviewed",
+      "reviewed_by": null,
+      "note": "คำแก้บาลีและรายชื่อมาจาก AI ยังไม่ได้ตรวจเทียบกับคัมภีร์"
+    },
+    "changelog": [
+      "แก้คำผิดและคำไทยปนบาลี เช่น เอสีติ→อะสีติ, อุพะโล→อุปาลิ, เลิศโฐ→เชฏโฐ, มุโน→มุนิ, สัทธาโสตถี→สะทาโสตถี",
+      "บทรับ: เต สัง เต เช นะ มะ หัน ตา → เต สัง เต เช นะ รัก ขัน ตุ (เติมกริยา)",
+      "จัดวรรคละ 8 พยางค์ และแยกพยางค์ให้อ่านตรงเสียง",
+      "ตัดอสิตดาบสและชื่อพระมหาจุนทะที่ซ้ำ เพิ่มพระมาลุงกยบุตร พระปุณณสุนาปรันตกะ พระมหากัปปินะ",
+      "รอบที่ 2: แทนสามเณรนิโครธด้วยพระนาลกะ และแทนพระฉันนะด้วยพระนาคิตะ ให้ครบ 80 องค์ไม่ซ้ำ",
+      "เพิ่มคำแปลไทยรายบรรทัด"
+    ]
+  },
+  "arrangement": [
+    "intro",
+    "verse-1",
+    "chorus",
+    "verse-2",
+    "chorus",
+    "verse-3",
+    "bridge",
+    "chorus",
+    "outro"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "title_th": "บทนำ",
+      "lines": [
+        {
+          "pali_thai": "อะ สี ติ มะ หา สา วะ กา, สัม พุท ธะ วะ ระ โอ ระ สา",
+          "translation": {
+            "th": "พระมหาสาวกทั้ง 80 องค์ ผู้เป็นพระโอรสอันประเสริฐแห่งองค์สมเด็จพระสัมมาสัมพุทธเจ้า"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verse-1",
+      "kind": "verse",
+      "title_th": "หมวดที่ 1: ปัญญา ฤทธิ์ และปฏิภาณ (องค์ที่ 1–20)",
+      "lines": [
+        {
+          "pali_thai": "สา รี ปุต โต มะ หา ปัญ โญ, โมค คัล ลา โน มะ หิท ธิ โก",
+          "translation": {
+            "th": "พระสารีบุตรผู้เลิศทางปัญญามาก, พระมหาโมคคัลลานะผู้เลิศทางมีฤทธิ์มาก"
+          },
+          "disciples": [
+            "sariputta",
+            "mahamoggallana"
+          ]
+        },
+        {
+          "pali_thai": "โกณ ฑัญ โญ รัต ตัญ ญู เชฏ โฐ, อา นัน โท จะ พะ หุส สุ โต",
+          "translation": {
+            "th": "พระอัญญาโกณฑัญญะผู้เลิศทางรู้ราตรีนาน, พระอานนท์ผู้เลิศทางเป็นพหูสูต"
+          },
+          "disciples": [
+            "annakondanna",
+            "ananda"
+          ]
+        },
+        {
+          "pali_thai": "อะ นุ รุท โธ ทิพ พะ จัก ขุ, ปุณ โณ ธัม มะ กะ ถี วะ โร",
+          "translation": {
+            "th": "พระอนุรุทธะผู้เลิศทางทิพยจักษุญาณ, พระปุณณมันตานีบุตรผู้เลิศทางเป็นธรรมกถึก"
+          },
+          "disciples": [
+            "anuruddha",
+            "punna-mantaniputta"
+          ]
+        },
+        {
+          "pali_thai": "กัจ จา ยะ โน วิ ภัช ชะ โก, สุ ภู ติ อะ ระ ณา พะ โล",
+          "translation": {
+            "th": "พระมหากัจจายนะผู้เลิศทางขยายความย่อให้พิสดาร, พระสุภูติผู้เลิศทางอยู่ด้วยเมตตาไร้ข้าศึก"
+          },
+          "disciples": [
+            "mahakaccayana",
+            "subhuti"
+          ]
+        },
+        {
+          "pali_thai": "กุ มา ระ กัส สะ โป จิต โร, วัง คี โส ปะ ฏิ ภา นะ วา",
+          "translation": {
+            "th": "พระกุมารกัสสปะผู้เลิศทางแสดงธรรมวิจิตร, พระวังคีสะผู้เลิศทางมีปฏิภาณกวี"
+          },
+          "disciples": [
+            "kumarakassapa",
+            "vangisa"
+          ]
+        },
+        {
+          "pali_thai": "ภัท ทิ โย มัญ ชุ สะ โร จะ, นัน ทะ โก จะ โอ วา ทะ โก",
+          "translation": {
+            "th": "พระลกุณฏกภัททิยะผู้เลิศทางมีเสียงไพเราะ, พระนันทกะผู้เลิศทางกล่าวสอนภิกษุณี"
+          },
+          "disciples": [
+            "lakuntaka-bhaddiya",
+            "nandaka"
+          ]
+        },
+        {
+          "pali_thai": "โส โณ กุ ฏิ กัณ โณ วะ โร, โกฏ ฐิ โต ปะ ฏิ สัม ภิ โท",
+          "translation": {
+            "th": "พระโสณกุฏิกัณณะผู้เลิศทางกล่าวถ้อยคำชัดเจนไพเราะ, พระมหาโกฏฐิตะผู้เลิศทางแตกฉานในปฏิสัมภิทา 4"
+          },
+          "disciples": [
+            "sona-kutikanna",
+            "mahakotthita"
+          ]
+        },
+        {
+          "pali_thai": "กัง ขา เร วะ โต ฌา นิ โก, มะ หา ปัน ถะ โก ปัญ ญะ วา",
+          "translation": {
+            "th": "พระกังขาเรวตะผู้เลิศทางยินดีในฌาน, พระมหาปันถกะผู้เลิศทางเจริญวิปัสสนาปัญญา"
+          },
+          "disciples": [
+            "kankharevata",
+            "mahapanthaka"
+          ]
+        },
+        {
+          "pali_thai": "จู ฬะ ปัน ถะ มะ โน มะ โย, โม ฆะ รา ชา ลู ขะ จี วะ โร",
+          "translation": {
+            "th": "พระจูฬปันถกะผู้เลิศทางมโนมยิทธิ, พระโมฆราชผู้เลิศทางทรงจีวรเศร้าหมอง"
+          },
+          "disciples": [
+            "culapanthaka",
+            "mogharaja"
+          ]
+        },
+        {
+          "pali_thai": "รา โธ ปะ ฏิ ภา นะ ทา โย, ปุณ ณัช ชิ จะ มะ หา เถ โร",
+          "translation": {
+            "th": "พระราธะผู้เลิศทางก่อปฏิภาณธรรม, และพระปุณณชิพระมหาเถระ"
+          },
+          "disciples": [
+            "radha",
+            "punnaji"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "kind": "chorus",
+      "title_th": "บทรับประสานเสียง",
+      "lines": [
+        {
+          "pali_thai": "เอ เต อะ สี ติ มะ หา เถ รา, ชิ นะ ปุต ตา ชิ ติน ทริ ยา",
+          "translation": {
+            "th": "พระมหาเถระทั้ง 80 องค์เหล่านี้ ล้วนเป็นพุทธชิโนรสผู้ชนะอินทรีย์แล้ว"
+          }
+        },
+        {
+          "pali_thai": "เต สัง เต เช นะ รัก ขัน ตุ, สัพ พะ พุท ธา นุ ภา เว นะ",
+          "translation": {
+            "th": "ด้วยเดชแห่งพระเถระเหล่านั้น และด้วยอานุภาพแห่งพระพุทธเจ้าทั้งปวง ขอจงคุ้มครองรักษาเถิด"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verse-2",
+      "kind": "verse",
+      "title_th": "หมวดที่ 2: วินัย ธุดงค์ และตบะธรรม (องค์ที่ 21–40)",
+      "lines": [
+        {
+          "pali_thai": "อุ ปา ลิ วิ นะ เย เชฏ โฐ, กัส สะ โป ธุ ตะ วา ทะ โก",
+          "translation": {
+            "th": "พระอุบาลีผู้เลิศทางทรงพระวินัย, พระมหากัสสปะผู้เลิศทางทรงธุดงควัตร"
+          },
+          "disciples": [
+            "upali",
+            "mahakassapa"
+          ]
+        },
+        {
+          "pali_thai": "เร วะ โต ขะ ทิ ระ วะ นิ โย, อุ รุ เว ละ กัส สะ โป มุ นิ",
+          "translation": {
+            "th": "พระเรวตขทิรวนิยะผู้เลิศทางอยู่ป่าเป็นวัตร, พระอุรุเวลกัสสปะมุนีผู้เลิศทางมีบริวารมาก"
+          },
+          "disciples": [
+            "revata-khadiravaniya",
+            "uruvelakassapa"
+          ]
+        },
+        {
+          "pali_thai": "นะ ที กัส สะ โป มะ หา เถ โร, คะ ยา กัส สะ โป มะ หา มุ นิ",
+          "translation": {
+            "th": "พระนทีกัสสปะพระมหาเถระ, พระคยากัสสปะมหามุนี"
+          },
+          "disciples": [
+            "nadikassapa",
+            "gayakassapa"
+          ]
+        },
+        {
+          "pali_thai": "ภัท ทะ ชิ จะ มะ หา เถ โร, โส ภิ โต ปุพ เพ นิ วา โส",
+          "translation": {
+            "th": "พระภัททชิพระมหาเถระ, พระโสภิตะผู้เลิศทางระลึกชาติได้"
+          },
+          "disciples": [
+            "bhaddaji",
+            "sobhita"
+          ]
+        },
+        {
+          "pali_thai": "กัป ปิ โน ภิก ขุ โอ วา โท, อุ ปะ เส โน วัง คัน ตะ โช",
+          "translation": {
+            "th": "พระมหากัปปินะผู้เลิศทางสอนภิกษุ, พระอุปเสนวังคันตบุตรผู้เลิศทางนำความเลื่อมใสมาโดยรอบ"
+          },
+          "disciples": [
+            "mahakappina",
+            "upasena-vangantaputta"
+          ]
+        },
+        {
+          "pali_thai": "สะ ภิ โย มะ หา เถ โร จะ, นา ละ โก โม นะ ปัฏ ฏิ โก",
+          "translation": {
+            "th": "พระสภิยะพระมหาเถระ, และพระนาลกะผู้บำเพ็ญโมเนยยปฏิปทาอันสูงสุด"
+          },
+          "disciples": [
+            "sabhiya",
+            "nalaka"
+          ]
+        },
+        {
+          "pali_thai": "ปิ ลิน ทะ วัจ โฉ เท วะ ปิ โย, ปิณ โฑ โล สี หะ นา ทิ โก",
+          "translation": {
+            "th": "พระปิลินทวัจฉะผู้เลิศทางเป็นที่รักของทวยเทพ, พระปิณโฑลภารทวาชะผู้เลิศทางบันลือสีหนาท"
+          },
+          "disciples": [
+            "pilindavaccha",
+            "pindola-bharadvaja"
+          ]
+        },
+        {
+          "pali_thai": "สา คะ โต เต โช ธา ตุ โก, มะ หา จุน โท วิ ปัส สะ โก",
+          "translation": {
+            "th": "พระสาคตะผู้เลิศทางเตโชธาตุสมาบัติ, พระมหาจุนทะผู้มั่นในวิปัสสนา"
+          },
+          "disciples": [
+            "sagata",
+            "mahacunda"
+          ]
+        },
+        {
+          "pali_thai": "ปุณ โณ สุ นา ปะ รัน ตะ โก, กิม พิ โล สะ ติ ปัฏ ฐา โน",
+          "translation": {
+            "th": "พระปุณณสุนาปรันตกะผู้เปี่ยมด้วยขันติธรรม, พระกิมพิละผู้ตั้งมั่นในสติปัฏฐาน"
+          },
+          "disciples": [
+            "punna-sunaparantaka",
+            "kimbila"
+          ]
+        },
+        {
+          "pali_thai": "ภัก คุ เถ โร วิ มุต ตะ โก, เส โล พรัม มะ ปัพ พะ ชิ โต",
+          "translation": {
+            "th": "พระภัคคุเถระผู้หลุดพ้นในวิเวกธรรม, พระเสละพราหมณ์ผู้เชี่ยวชาญไตรเพทออกบวช"
+          },
+          "disciples": [
+            "bhagu",
+            "sela"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verse-3",
+      "kind": "verse",
+      "title_th": "หมวดที่ 3: โชคลาภ ศรัทธา และความเพียร (องค์ที่ 41–60)",
+      "lines": [
+        {
+          "pali_thai": "สี วะ ลี จะ มะ หา ลา ภี, พา กุ โล อัป ปา พา ธะ โก",
+          "translation": {
+            "th": "พระสีวลีผู้เลิศทางมีลาภมาก, พระพากุละผู้เลิศทางมีอาพาธน้อย"
+          },
+          "disciples": [
+            "sivali",
+            "bakula"
+          ]
+        },
+        {
+          "pali_thai": "โส โณ โก ฬิ วิ โส วิ ริ โย, วัก กะ ลิ สัท ธา ธิ มุต โต",
+          "translation": {
+            "th": "พระโสณโกฬิวิสะผู้เลิศทางปรารภความเพียร, พระวักกลิผู้เลิศทางหลุดพ้นด้วยศรัทธา"
+          },
+          "disciples": [
+            "sona-kolivisa",
+            "vakkali"
+          ]
+        },
+        {
+          "pali_thai": "ทัพ โพ เส นา สะ นะ ปัญ ญัป โป, คะ วัม ปะ ติ มะ หา เถ โร",
+          "translation": {
+            "th": "พระทัพพมัลลบุตรผู้เลิศทางจัดเสนาสนะ, พระควัมปติพระมหาเถระผู้มีฤทธิ์"
+          },
+          "disciples": [
+            "dabba-mallaputta",
+            "gavampati"
+          ]
+        },
+        {
+          "pali_thai": "รัฏ ฐะ ปา โล สุ ปัพ พะ โช, กา ฬิ โค ธา ยะ ภัท ทิ โย",
+          "translation": {
+            "th": "พระรัฏฐปาละผู้เลิศทางบวชด้วยศรัทธา, พระภัททิยกาฬิโคธายบุตรผู้เลิศทางเกิดในตระกูลสูง"
+          },
+          "disciples": [
+            "ratthapala",
+            "bhaddiya-kaligodhaputta"
+          ]
+        },
+        {
+          "pali_thai": "รา หุ โล สิก ขา กา โม จะ, นัน โท อิน ทริ ยะ สัง วะ โร",
+          "translation": {
+            "th": "พระราหุลผู้เลิศทางใคร่ในการศึกษา, พระนันทะผู้เลิศทางสำรวมอินทรีย์"
+          },
+          "disciples": [
+            "rahula",
+            "nanda"
+          ]
+        },
+        {
+          "pali_thai": "กุณ ฑะ ธา โน สะ ลา กัค โค, พา หิ โย ขิป ปา ภิญ ญะ โก",
+          "translation": {
+            "th": "พระกุณฑธานะผู้เลิศทางจับสลากเป็นที่หนึ่ง, พระพาหิยทารุจีริยะผู้เลิศทางตรัสรู้ฉับพลัน"
+          },
+          "disciples": [
+            "kundadhana",
+            "bahiya-daruciriya"
+          ]
+        },
+        {
+          "pali_thai": "ยะ โส กุ ละ ปุต โต เชฏ โฐ, วิ มะ โล จะ มะ หา เถ โร",
+          "translation": {
+            "th": "พระยสกุลบุตรผู้เห็นธรรมเป็นต้นแบบกุลบุตร, และพระวิมละพระมหาเถระ"
+          },
+          "disciples": [
+            "yasa",
+            "vimala"
+          ]
+        },
+        {
+          "pali_thai": "สุ พา หุ วะ ระ เถ โร จะ, กา ฬุ ทา ยี กุ ลัป ปะ โท",
+          "translation": {
+            "th": "พระสุพาหุพระเถระผู้ประเสริฐ, พระกาฬุทายีผู้เลิศทางทำตระกูลให้เลื่อมใส"
+          },
+          "disciples": [
+            "subahu",
+            "kaludayi"
+          ]
+        },
+        {
+          "pali_thai": "อัง คุ ลิ มา โล อะ หิง สะ โก, มา ลุง กะ ยะ มะ หา เถ โร",
+          "translation": {
+            "th": "พระองคุลิมาลผู้ตั้งมั่นในอหิงสาธรรม, พระมาลุงกยบุตรพระมหาเถระผู้ถอนลูกศรแห่งตัณหา"
+          },
+          "disciples": [
+            "angulimala",
+            "malunkyaputta"
+          ]
+        },
+        {
+          "pali_thai": "นา คิ โต วะ นะ สัน ตะ โก, อุ ปะ วา โณ อุ ปัฏ ฐา โก",
+          "translation": {
+            "th": "พระนาคิตะผู้ยินดีในความสงบแห่งป่า, พระอุปวาณะพุทธอุปัฏฐากผู้ทรงคุณ"
+          },
+          "disciples": [
+            "nagita",
+            "upavana"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "kind": "bridge",
+      "title_th": "หมวดที่ 4: ปัญจวัคคีย์ โสฬสพราหมณ์ และพุทธอุปัฏฐาก (องค์ที่ 61–80)",
+      "lines": [
+        {
+          "pali_thai": "วัป โป, ภัท ทิ โย, มะ หา นา โม, อัส สะ ชิ",
+          "translation": {
+            "th": "พระวัปปะ, พระภัททิยะ, พระมหานามะ, พระอัสสชิ (คณะปัญจวัคคีย์)"
+          },
+          "disciples": [
+            "vappa",
+            "bhaddiya-pancavaggiya",
+            "mahanama",
+            "assaji"
+          ]
+        },
+        {
+          "pali_thai": "อะ ชิ โต, ติส สะ เมต เตย โย, ปุณ ณะ โก, เมต ตะ คู",
+          "translation": {
+            "th": "พระอชิตะ, พระติสสเมตเตยยะ, พระปุณณกะ, พระเมตตคู"
+          },
+          "disciples": [
+            "ajita",
+            "tissametteyya",
+            "punnaka",
+            "mettagu"
+          ]
+        },
+        {
+          "pali_thai": "โธ ตะ โก, อุ ปะ สี โว, นัน โท, เห มะ โก",
+          "translation": {
+            "th": "พระโธตกะ, พระอุปสีวะ, พระนันทมาณพ, พระเหมกะ"
+          },
+          "disciples": [
+            "dhotaka",
+            "upasiva",
+            "nanda-manava",
+            "hemaka"
+          ]
+        },
+        {
+          "pali_thai": "โต เทย โย, กัป โป, ชะ ตุ กัณ ณี, ภัท ระ วุ โธ",
+          "translation": {
+            "th": "พระโตเทยยะ, พระกัปปะ, พระชตุกัณณี, พระภัทรวุธะ"
+          },
+          "disciples": [
+            "todeyya",
+            "kappa",
+            "jatukanni",
+            "bhadravudha"
+          ]
+        },
+        {
+          "pali_thai": "อุ ทะ โย, โป สา โล, ปิง คิ โย, เม ฆิ โย... มะ หา สา วะ กา!",
+          "translation": {
+            "th": "พระอุทยะ, พระโปสาละ, พระปิงคิยะ, และพระเมฆิยะ... ปวงพระมหาสาวกทั้งหลาย!"
+          },
+          "disciples": [
+            "udaya",
+            "posala",
+            "pingiya",
+            "meghiya"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "title_th": "บทส่งท้ายและเจริญพุทธมนต์คุ้มครอง",
+      "lines": [
+        {
+          "pali_thai": "สัพ พะ โร คา วิ นิ มุต โต",
+          "translation": {
+            "th": "ขอให้พ้นจากโรคภัยทั้งปวง"
+          }
+        },
+        {
+          "pali_thai": "สัพ พะ สัน ตา ปะ วัช ชิ โต",
+          "translation": {
+            "th": "เว้นจากความเร่าร้อนทุกข์ใจทั้งปวง"
+          }
+        },
+        {
+          "pali_thai": "สัพ พะ อัน ตะ รา ยา วิ นัส สัน ตุ",
+          "translation": {
+            "th": "ขออันตรายทั้งปวงจงพินาศไป"
+          }
+        },
+        {
+          "pali_thai": "สะ ทา โสต ถี ภะ วัน ตุ เม",
+          "translation": {
+            "th": "ขอความสวัสดีจงมีแก่ข้าพเจ้าในกาลทุกเมื่อเทอญ"
+          }
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "id": "chanting-a",
+      "variant": "a",
+      "label_th": "โหมดสวดมนต์ / เจริญศรัทธา",
+      "tags": [
+        "chanting"
+      ],
+      "duration_sec": 314,
+      "bpm_target": 84,
+      "source": {
+        "platform": "suno",
+        "url": "https://suno.com/song/9d787c59-9fdf-4579-bf47-26032ca04d93"
+      },
+      "file": null
+    },
+    {
+      "id": "chanting-b",
+      "variant": "b",
+      "label_th": "โหมดสวดมนต์ / เจริญศรัทธา",
+      "tags": [
+        "chanting"
+      ],
+      "duration_sec": 358,
+      "bpm_target": 84,
+      "source": {
+        "platform": "suno",
+        "url": "https://suno.com/song/76f5d9fb-ee38-414e-9955-3279edc8f0a3"
+      },
+      "file": null
+    },
+    {
+      "id": "walking-a",
+      "variant": "a",
+      "label_th": "โหมดเดินจงกรม",
+      "tags": [
+        "walking_meditation"
+      ],
+      "duration_sec": 382,
+      "bpm_target": 64,
+      "source": {
+        "platform": "suno",
+        "url": "https://suno.com/song/da836812-a4e4-463c-8e35-7006693088b0"
+      },
+      "file": null
+    },
+    {
+      "id": "walking-b",
+      "variant": "b",
+      "label_th": "โหมดเดินจงกรม",
+      "tags": [
+        "walking_meditation"
+      ],
+      "duration_sec": 362,
+      "bpm_target": 64,
+      "source": {
+        "platform": "suno",
+        "url": "https://suno.com/song/bb888cef-05f4-4194-ae3b-48458d828704"
+      },
+      "file": null
+    },
+    {
+      "id": "sitting-a",
+      "variant": "a",
+      "label_th": "โหมดนั่งสมาธิ",
+      "tags": [
+        "sitting_meditation"
+      ],
+      "duration_sec": 419,
+      "bpm_target": 48,
+      "source": {
+        "platform": "suno",
+        "url": "https://suno.com/song/b868b142-0e13-4f53-a6ac-95368a4662e5"
+      },
+      "file": null
+    },
+    {
+      "id": "sitting-b",
+      "variant": "b",
+      "label_th": "โหมดนั่งสมาธิ",
+      "tags": [
+        "sitting_meditation"
+      ],
+      "duration_sec": 408,
+      "bpm_target": 48,
+      "source": {
+        "platform": "suno",
+        "url": "https://suno.com/song/723f4f3b-6880-4dad-9ff8-ecb56bc95d21"
+      },
+      "file": null
+    }
+  ],
+  "audio_playlist_url": "https://suno.com/playlist/93dcd0ea-750e-4d39-8a54-24671156ea6a",
+  "suno_styles": {
+    "chanting": "Sacred Theravada Pali chant, cinematic orchestral choir, warm cello, resonant temple bells, clear male baritone vocal, reverent, majestic, crisp articulation",
+    "walking": "Meditative rhythmic Pali chant, steady 64 BPM walking meditation cadence, soft wooden temple block, gentle acoustic pluck, calm warm vocal, minimal, grounding",
+    "sitting": "Ethereal ambient Buddhist meditation, 432 Hz Tibetan singing bowls, deep warm drone pad, slow spacious breath tempo, soft reverberant monastic hum, peaceful"
+  }
+}

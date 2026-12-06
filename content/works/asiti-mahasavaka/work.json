@@ -1,0 +1,17 @@
+{
+  "id": "asiti-mahasavaka",
+  "title_th": "อสีติมหาสาวก (พระมหาสาวก 80 องค์)",
+  "kind": "chant",
+  "language": "pi",
+  "categories": [
+    "buddha_history",
+    "etadagga",
+    "protection"
+  ],
+  "description_th": "บทสวดกึ่งเพลงระลึกถึงพระมหาสาวก 80 องค์ แต่งด้วย AI และทำเสียงด้วย Suno ไม่ใช่บทสวดโบราณ",
+  "default_edition": "6912-vertex",
+  "editions": [
+    "6908-gemini",
+    "6912-vertex"
+  ]
+}

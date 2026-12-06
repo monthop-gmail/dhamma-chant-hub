@@ -1,0 +1,13 @@
+{
+  "name": "Dhamma Chant Hub",
+  "short_name": "Chant Hub",
+  "description": "คลังกลางบทสวดและเสียงธรรมะ",
+  "lang": "th",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#9a580a",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
