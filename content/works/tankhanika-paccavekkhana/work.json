@@ -1,0 +1,56 @@
+{
+  "id": "tankhanika-paccavekkhana",
+  "title_th": "ตังขณิกปัจจเวกขณปาฐะ",
+  "aliases_th": [
+    "ปะฏิสังขา โยนิโส",
+    "ปัจจเวกขณ์ปัจจัย 4"
+  ],
+  "kind": "reflection",
+  "language": "pi",
+  "categories": [
+    "daily",
+    "contemplation",
+    "four_requisites",
+    "tipitaka"
+  ],
+  "description_th": "บทพิจารณาปัจจัย 4 ในขณะที่ใช้สอย ว่าใช้เพื่ออะไรและไม่ใช่เพื่ออะไร นิยมสวดท้ายทำวัตรเช้า คู่กับธาตุปฏิกูลปัจจเวกขณปาฐะ",
+  "default_edition": "common-thai",
+  "editions": [
+    "common-thai"
+  ],
+  "text_status": "available",
+  "composition": {
+    "canon_status": "canonical_compiled",
+    "certainty": "documented",
+    "sort_be": 50,
+    "year_from_be": null,
+    "year_to_be": null,
+    "period_th": "ถ้อยคำมาจากพระสูตรในพระไตรปิฎก ส่วนการปรับเป็นบทสวดไม่ทราบสมัย",
+    "place_th": "อินเดีย (ตัวพระสูตร)",
+    "author_th": "พุทธพจน์ ผู้ปรับเป็นบทสวดไม่ปรากฏนาม",
+    "summary_th": "ข้อความชุดนี้อยู่ในสัพพาสวสูตร (มัชฌิมนิกาย สูตรที่ 2) ตอนว่าด้วยอาสวะที่ละได้ด้วยการใช้สอย และซ้ำในอังคุตตรนิกาย ฉักกนิบาต ในพระสูตรใช้กริยาบุรุษที่ 3 คือ “ปะฏิเสวะติ” (ภิกษุย่อมใช้สอย) บทสวดปรับเป็นบุรุษที่ 1 คือ “ปะฏิเสวามิ” (ข้าพเจ้าใช้สอย) เพื่อให้ผู้สวดพิจารณาตนเอง จึงจัดเป็นบทที่คัดจากพระไตรปิฎกมาเรียบเรียง",
+    "sort_note_th": "ตำแหน่งบนเส้นเวลาอิงตัวพระสูตร เป็นค่าประมาณเพื่อเรียงลำดับเท่านั้น",
+    "sources": [
+      {
+        "title": "Sabbāsava Sutta, MN 2 (Access to Insight)",
+        "url": "https://accesstoinsight.org/tipitaka/mn/mn.002.than.html"
+      },
+      {
+        "title": "AN 6.58 พร้อมบาลี (dhamma.gift)",
+        "url": "https://dhamma.gift/bw/an/an6.58.html"
+      },
+      {
+        "title": "Taṅkhaṇika paccavekkhaṇa pāṭha ตัวบทอักษรโรมัน",
+        "url": "https://siongui.github.io/pali-chanting/zh/tankhanika-paccavekkhana/"
+      },
+      {
+        "title": "ประมวลบทนิยมสวดท้ายทำวัตรเช้า (กัลยาณมิตร)",
+        "url": "https://kalyanamitra.org/th/article_detail.php?i=17392"
+      }
+    ],
+    "related_works": [
+      "dhatu-patikula-paccavekkhana",
+      "tham-wat"
+    ]
+  }
+}
