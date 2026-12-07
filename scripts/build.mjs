@@ -137,7 +137,7 @@ for (const bookId of existsSync(booksDir) ? readdirSync(booksDir).sort() : []) {
       itemCount++;
       if (item.has_text) textCount++;
       if (!item.title_th) err(B, `${part.id} รายการที่ ${i + 1} ไม่มี title_th`);
-      for (const line of item.lines ?? []) if (!line.pali_thai) err(B, `${part.id} “${item.title_th}” มีบรรทัดที่ไม่มี pali_thai`);
+      for (const line of item.lines ?? []) if (!line.pali_thai && !line.direction_th) err(B, `${part.id} “${item.title_th}” มีบรรทัดที่ไม่มี pali_thai หรือ direction_th`);
       if (item.work) {
         if (!workIds.has(item.work)) return err(B, `${part.id} “${item.title_th}” อ้างบทที่ไม่มี: ${item.work}`);
         const w = works.find((x) => x.work.id === item.work).work;

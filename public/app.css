@@ -86,3 +86,4 @@ body.only-text .item.no-text { display: none; }
 button.origin { display: block; width: 100%; text-align: left; background: var(--subtle); border: 0; padding: 6px 10px; margin: 4px 0 8px; font-size: .88rem; min-height: 0; }
 .tabs { overflow-x: auto; scrollbar-width: none; }
 .tabs button { white-space: nowrap; flex: none; }
+.line.direction { color: var(--muted); font-size: .88rem; font-style: italic; }

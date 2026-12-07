@@ -505,7 +505,9 @@ async function renderBooks() {
             : el("p", { class: "hint", text: "ยังไม่ได้จับคู่กับบทในคลัง จึงยังไม่มีประวัติ" }),
           item.has_text
             ? item.lines.map((line) =>
-                el("div", { class: "line" },
+                line.direction_th
+                  ? el("div", { class: "line direction", text: line.direction_th })
+                  : el("div", { class: "line" },
                   el("div", { class: "pali" },
                     line.prefix_th && el("span", { class: "cue", text: `${line.prefix_th} ` }),
                     line.pali_thai,

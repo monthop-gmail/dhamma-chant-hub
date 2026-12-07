@@ -1,6 +1,6 @@
 // Offline-first แบบง่าย: หน้าเว็บและ JSON ใช้ network ก่อนแล้ว fallback เป็น cache
 // ไฟล์เสียง (/audio/) ไม่ cache อัตโนมัติ เพราะไฟล์ใหญ่และใช้ Range
-const CACHE = "dch-v5";
+const CACHE = "dch-v6";
 const SHELL = ["/", "/app.js", "/app.css", "/manifest.webmanifest", "/icon.svg"];
 
 self.addEventListener("install", (e) => {
