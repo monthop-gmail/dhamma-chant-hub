@@ -53,8 +53,9 @@
       "asiti-mahasavaka"
     ]
   },
-  "text_status": "pending",
-  "text_note_th": "ยังไม่ได้นำเนื้อบทเข้าระบบ รอเลือกฉบับอ้างอิงที่ทีมเชื่อถือ (เช่น หนังสือสวดมนต์ฉบับที่ใช้อยู่) เพื่อไม่ให้ตัวบทคลาดเคลื่อน",
-  "default_edition": null,
-  "editions": []
+  "text_status": "available",
+  "default_edition": "common-thai",
+  "editions": [
+    "common-thai"
+  ]
 }

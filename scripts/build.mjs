@@ -74,7 +74,7 @@ for (const workId of readdirSync(worksDir).sort()) {
       sectionIds.add(s.id);
       s.lines.forEach((line, i) => {
         line.no = i + 1;
-        if (!line.pali_thai) err(E, `${s.id} บรรทัด ${i + 1} ไม่มี pali_thai`);
+        if (!line.pali_thai && !line.direction_th) err(E, `${s.id} บรรทัด ${i + 1} ไม่มี pali_thai หรือ direction_th`);
         for (const id of line.disciples ?? []) {
           if (!disciples.has(id)) err(E, `${s.id} บรรทัด ${i + 1} อ้างพระสาวกที่ไม่มีในทำเนียบ: ${id}`);
           if (seen.has(id)) err(E, `พระสาวกซ้ำในฉบับเดียวกัน: ${id}`);

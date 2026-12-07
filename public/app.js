@@ -283,6 +283,7 @@ function renderChant(mode) {
       el("div", { class: "card" },
         el("h2", { text: s.title_th + (repeat ? " (สวดซ้ำ)" : "") }),
         s.lines.map((line) =>
+          line.direction_th ? el("div", { class: "line direction", text: line.direction_th }) :
           el("div", { class: line.expanded ? "line expanded" : "line", id: repeat ? null : `L-${sid}-${line.no}` },
             el("div", { class: "pali", text: line.pali_thai }),
             line.translation?.th && el("div", { class: "tr", text: line.translation.th }),
@@ -388,7 +389,7 @@ function lyricsText(ed) {
         if (!numbered.has(sid)) numbered.set(sid, ++verse);
         tag += ` ${numbered.get(sid)}`;
       }
-      return `[${tag}]\n${s.lines.map((l) => l.pali_thai).join("\n")}`;
+      return `[${tag}]\n${s.lines.filter((l) => l.pali_thai).map((l) => l.pali_thai).join("\n")}`;
     })
     .join("\n\n");
 }
