@@ -83,16 +83,14 @@ function toggleBeat(mode) {
 // ---------- โหลดข้อมูล ----------
 async function init() {
   const index = await getJson(`${API}/index.json`);
-  // รายการเลือก: แบ่งกลุ่มตามสถานะเนื้อบท ในแต่ละกลุ่มเรียงตามชื่อ (API เรียง ก–ฮ มาแล้ว)
-  const groups = [["available", "มีเนื้อบท"], ["in_books", "มีในหนังสือสวดมนต์"], ["pending", "ยังไม่มีเนื้อบท"]];
-  // บทของนิกายอื่นแยกเป็นกลุ่มท้ายสุด
-  const other = index.works.filter((w) => w.group === "other_traditions");
-  const main = index.works.filter((w) => w.group !== "other_traditions");
+  // รายการเลือก: 2 กลุ่ม (บทสวดหลัก และบทสวดในนิกายอื่น) เรียงตามลำดับเวลาที่แต่ง จากเก่าไปใหม่
+  const byTime = [...index.works].sort((a, b) => a.sort_be - b.sort_be);
   $("work").replaceChildren(
-    ...[...groups.map(([status, label]) => [label, main.filter((w) => w.text_status === status)]), ["บทสวดในนิกายอื่น", other]]
+    ...[["บทสวด", byTime.filter((w) => w.group !== "other_traditions")], ["บทสวดในนิกายอื่น", byTime.filter((w) => w.group === "other_traditions")]]
       .filter(([, list]) => list.length)
       .map(([label, list]) =>
-        el("optgroup", { label: `${label} (${list.length})` }, list.map((w) => el("option", { value: w.id, text: w.title_th }))),
+        el("optgroup", { label: `${label} (${list.length}) เรียงตามลำดับเวลา` },
+          list.map((w) => el("option", { value: w.id, text: w.title_th + PENDING_LABEL[w.text_status] }))),
       ),
   );
   $("work").onchange = () => loadWork($("work").value);

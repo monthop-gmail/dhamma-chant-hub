@@ -213,6 +213,7 @@ write("index.json", {
     text_status: textStatus(work.id, editions.length),
     period_th: work.composition.period_th,
     canon_status: work.composition.canon_status,
+    sort_be: work.composition.sort_be,
     group: work.group ?? null,
     traditions: work.composition.traditions ?? [],
     url: `${API}/works/${work.id}.json`,
