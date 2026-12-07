@@ -1,0 +1,55 @@
+{
+  "id": "ovada-patimokkha",
+  "title_th": "โอวาทปาติโมกขคาถา",
+  "aliases_th": [
+    "โอวาทปาฏิโมกข์",
+    "ขันตี ปะระมัง ตะโป ตีติกขา",
+    "สัพพะปาปัสสะ อะกะระณัง"
+  ],
+  "kind": "verse",
+  "language": "pi",
+  "categories": [
+    "tipitaka",
+    "buddha_history",
+    "ethics"
+  ],
+  "description_th": "คาถา 3 บทที่ถือเป็นหัวใจพระพุทธศาสนา ว่าด้วยอุดมการณ์ หลักการ และวิธีการ เป็นบทประจำวันมาฆบูชา",
+  "default_edition": "mahasangiti-thai",
+  "editions": [
+    "mahasangiti-thai"
+  ],
+  "text_status": "available",
+  "composition": {
+    "canon_status": "canonical",
+    "certainty": "documented",
+    "sort_be": 7,
+    "year_from_be": null,
+    "year_to_be": null,
+    "period_th": "พุทธพจน์ในพระไตรปิฎก (ตามตำนาน ทรงแสดงหลังตรัสรู้ 9 เดือน)",
+    "place_th": "อินเดีย วัดเวฬุวัน กรุงราชคฤห์ (ตามตำนานวันมาฆบูชา)",
+    "author_th": "พุทธพจน์",
+    "summary_th": "คาถาทั้งสามอยู่ในขุททกนิกาย ธรรมบท พุทธวรรค (คาถาที่ 183–185) วันมาฆบูชาระลึกถึงวันที่พระพุทธเจ้าทรงแสดงโอวาทปาติโมกข์แก่พระสงฆ์ที่มาประชุมกันในวันเพ็ญเดือน 3 ในพิธีมาฆบูชา พระสงฆ์จะสวดโอวาทปาติโมกขคาถาหลังทำวัตรเย็น",
+    "sort_note_th": "ตำแหน่งบนเส้นเวลาอิงตัวพระสูตร เป็นค่าประมาณเพื่อเรียงลำดับเท่านั้น",
+    "sources": [
+      {
+        "title": "วันมาฆบูชา หลักธรรมโอวาทปาฏิโมกข์ (Thai PBS)",
+        "url": "https://www.thaipbs.or.th/now/content/3724"
+      },
+      {
+        "title": "การเวียนเทียนและการสวดในวันมาฆบูชา (PPTV)",
+        "url": "https://www.pptvhd36.com/news/%E0%B9%84%E0%B8%A5%E0%B8%9F%E0%B9%8C%E0%B8%AA%E0%B9%84%E0%B8%95%E0%B8%A5%E0%B9%8C/217525"
+      },
+      {
+        "title": "พระไตรปิฎกบาลีฉบับมหาสังคีติ อักษรโรมัน (SuttaCentral, สาธารณสมบัติ)",
+        "url": "https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms"
+      }
+    ],
+    "related_works": [
+      "dhammacakkappavattana-sutta",
+      "pathama-buddhabhasita"
+    ],
+    "occasions": [
+      "มาฆบูชา"
+    ]
+  }
+}

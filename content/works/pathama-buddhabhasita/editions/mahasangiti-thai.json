@@ -1,0 +1,116 @@
+{
+  "id": "mahasangiti-thai",
+  "title_th": "ปฐมพุทธภาสิตคาถา",
+  "label_th": "ตามพระไตรปิฎกฉบับมหาสังคีติ (ปริวรรตเป็นคำอ่านไทย)",
+  "created": "2026-12",
+  "provenance": {
+    "ai_composed": false,
+    "tool": "ตัวบาลีจากพระไตรปิฎกฉบับมหาสังคีติ อักษรโรมัน ปริวรรตเป็นคำอ่านไทยด้วยโปรแกรม tools/pali_thai.py",
+    "source_url": "https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms",
+    "derived_from": null,
+    "review": {
+      "status": "unreviewed",
+      "reviewed_by": null,
+      "note": "ตัวบทตามฉบับมหาสังคีติ ซึ่งบางคำต่างจากฉบับสยามรัฐที่หนังสือสวดมนต์ไทยใช้ และยังไม่ได้เทียบกับเล่มสวดมนต์จริง "
+    },
+    "changelog": [],
+    "translation": {
+      "th": {
+        "by": "Claude (AI)",
+        "added": "2026-12",
+        "note": "คำแปลเรียบเรียงใหม่แบบย่อ ยังไม่ผ่านการตรวจทาน"
+      }
+    }
+  },
+  "arrangement": [
+    "v153",
+    "v154"
+  ],
+  "sections": [
+    {
+      "id": "v153",
+      "kind": "verse",
+      "title_th": "คาถาที่ 1",
+      "lines": [
+        {
+          "pali_thai": "อะเนกะชาติสังสารัง",
+          "pali_roman": "Anekajātisaṁsāraṁ,",
+          "translation": {
+            "th": "เราท่องเที่ยวไปในสังสารวัฏนับชาติไม่ถ้วน"
+          }
+        },
+        {
+          "pali_thai": "สันธาวิสสัง อะนิพพิสัง",
+          "pali_roman": "sandhāvissaṁ anibbisaṁ;",
+          "translation": {
+            "th": "แสวงหาอยู่แต่ไม่พบ"
+          }
+        },
+        {
+          "pali_thai": "คะหะการัง คะเวสันโต",
+          "pali_roman": "Gahakāraṁ gavesanto,",
+          "translation": {
+            "th": "คือแสวงหานายช่างผู้สร้างเรือน"
+          }
+        },
+        {
+          "pali_thai": "ทุกขา ชาติ ปุนัปปุนัง",
+          "pali_roman": "dukkhā jāti punappunaṁ.",
+          "translation": {
+            "th": "การเกิดบ่อย ๆ เป็นทุกข์"
+          }
+        }
+      ]
+    },
+    {
+      "id": "v154",
+      "kind": "verse",
+      "title_th": "คาถาที่ 2",
+      "lines": [
+        {
+          "pali_thai": "คะหะการะกะ ทิฏโฐสิ",
+          "pali_roman": "Gahakāraka diṭṭhosi,",
+          "translation": {
+            "th": "นายช่างเอ๋ย บัดนี้เราเห็นท่านแล้ว"
+          }
+        },
+        {
+          "pali_thai": "ปุนะ เคหัง นะ กาหะสิ",
+          "pali_roman": "puna gehaṁ na kāhasi;",
+          "translation": {
+            "th": "ท่านจะสร้างเรือนให้เราอีกไม่ได้"
+          }
+        },
+        {
+          "pali_thai": "สัพพา เต ผาสุกา ภัคคา",
+          "pali_roman": "Sabbā te phāsukā bhaggā,",
+          "translation": {
+            "th": "โครงเรือนทั้งหมดของท่านเราหักแล้ว"
+          }
+        },
+        {
+          "pali_thai": "คะหะกูฏัง วิสังขะตัง",
+          "pali_roman": "gahakūṭaṁ visaṅkhataṁ;",
+          "translation": {
+            "th": "ยอดเรือนเราก็รื้อแล้ว"
+          }
+        },
+        {
+          "pali_thai": "วิสังขาระคะตัง จิตตัง",
+          "pali_roman": "Visaṅkhāragataṁ cittaṁ,",
+          "translation": {
+            "th": "จิตของเราถึงสภาพที่ปราศจากการปรุงแต่ง"
+          }
+        },
+        {
+          "pali_thai": "ตัณหานัง ขะยะมัชฌะคา",
+          "pali_roman": "taṇhānaṁ khayamajjhagā.",
+          "translation": {
+            "th": "ได้บรรลุความสิ้นไปแห่งตัณหาแล้ว"
+          }
+        }
+      ]
+    }
+  ],
+  "audio": []
+}

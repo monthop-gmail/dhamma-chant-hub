@@ -1,0 +1,53 @@
+{
+  "id": "mahasangiti-thai",
+  "title_th": "ปัจฉิมโอวาท",
+  "label_th": "ตามพระไตรปิฎกฉบับมหาสังคีติ (ปริวรรตเป็นคำอ่านไทย)",
+  "created": "2026-12",
+  "provenance": {
+    "ai_composed": false,
+    "tool": "ตัวบาลีจากพระไตรปิฎกฉบับมหาสังคีติ อักษรโรมัน ปริวรรตเป็นคำอ่านไทยด้วยโปรแกรม tools/pali_thai.py",
+    "source_url": "https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms",
+    "derived_from": null,
+    "review": {
+      "status": "unreviewed",
+      "reviewed_by": null,
+      "note": "ตัวบทตามฉบับมหาสังคีติ ซึ่งบางคำต่างจากฉบับสยามรัฐที่หนังสือสวดมนต์ไทยใช้ และยังไม่ได้เทียบกับเล่มสวดมนต์จริง "
+    },
+    "changelog": [],
+    "translation": {
+      "th": {
+        "by": "Claude (AI)",
+        "added": "2026-12",
+        "note": "คำแปลเรียบเรียงใหม่แบบย่อ ยังไม่ผ่านการตรวจทาน"
+      }
+    }
+  },
+  "arrangement": [
+    "ovada"
+  ],
+  "sections": [
+    {
+      "id": "ovada",
+      "kind": "verse",
+      "title_th": "พระวาจาสุดท้าย",
+      "lines": [
+        {
+          "pali_thai": "หันทะ ทานิ ภิกขะเว อามันตะยามิ โว",
+          "pali_roman": "“handa dāni, bhikkhave, āmantayāmi vo,",
+          "translation": {
+            "th": "ภิกษุทั้งหลาย บัดนี้เราขอเตือนท่านทั้งหลาย"
+          }
+        },
+        {
+          "pali_thai": "วะยะธัมมา สังขารา อัปปะมาเทนะ สัมปาเทถะ",
+          "pali_roman": "vayadhammā saṅkhārā appamādena sampādethā”ti.",
+          "translation": {
+            "th": "สังขารทั้งหลายมีความเสื่อมไปเป็นธรรมดา ท่านทั้งหลายจงทำความไม่ประมาทให้ถึงพร้อมเถิด"
+          },
+          "note_th": "ในพระไตรปิฎกลงท้ายว่า “สัมปาเทถาติ” โดย “ติ” เป็นคำปิดคำพูด ในที่นี้ตัดออกตามแบบที่สวดกัน"
+        }
+      ]
+    }
+  ],
+  "audio": []
+}

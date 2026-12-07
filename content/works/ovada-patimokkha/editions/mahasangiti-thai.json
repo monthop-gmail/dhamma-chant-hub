@@ -1,0 +1,152 @@
+{
+  "id": "mahasangiti-thai",
+  "title_th": "โอวาทปาติโมกขคาถา",
+  "label_th": "ตามพระไตรปิฎกฉบับมหาสังคีติ (ปริวรรตเป็นคำอ่านไทย)",
+  "created": "2026-12",
+  "provenance": {
+    "ai_composed": false,
+    "tool": "ตัวบาลีจากพระไตรปิฎกฉบับมหาสังคีติ อักษรโรมัน ปริวรรตเป็นคำอ่านไทยด้วยโปรแกรม tools/pali_thai.py",
+    "source_url": "https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms",
+    "derived_from": null,
+    "review": {
+      "status": "unreviewed",
+      "reviewed_by": null,
+      "note": "ตัวบทตามฉบับมหาสังคีติ ซึ่งบางคำต่างจากฉบับสยามรัฐที่หนังสือสวดมนต์ไทยใช้ และยังไม่ได้เทียบกับเล่มสวดมนต์จริง เรียงคาถาตามลำดับที่สวดในไทย คือธรรมบทคาถาที่ 184, 183, 185"
+    },
+    "changelog": [],
+    "translation": {
+      "th": {
+        "by": "Claude (AI)",
+        "added": "2026-12",
+        "note": "คำแปลเรียบเรียงใหม่แบบย่อ ยังไม่ผ่านการตรวจทาน"
+      }
+    }
+  },
+  "arrangement": [
+    "khanti",
+    "sabbapapassa",
+    "anupavado"
+  ],
+  "sections": [
+    {
+      "id": "khanti",
+      "kind": "verse",
+      "title_th": "คาถาที่ 1: อุดมการณ์",
+      "lines": [
+        {
+          "pali_thai": "ขันตี ปะระมัง ตะโป ติติกขา",
+          "pali_roman": "Khantī paramaṁ tapo titikkhā,",
+          "translation": {
+            "th": "ความอดทนอดกลั้นเป็นตบะอย่างยิ่ง"
+          }
+        },
+        {
+          "pali_thai": "นิพพานัง ปะระมัง วะทันติ พุทธา",
+          "pali_roman": "Nibbānaṁ paramaṁ vadanti buddhā;",
+          "translation": {
+            "th": "พระพุทธเจ้าทั้งหลายตรัสว่านิพพานเป็นธรรมอย่างยิ่ง"
+          }
+        },
+        {
+          "pali_thai": "นะ หิ ปัพพะชิโต ปะรูปะฆาตี",
+          "pali_roman": "Na hi pabbajito parūpaghātī,",
+          "translation": {
+            "th": "ผู้ทำร้ายผู้อื่นไม่ชื่อว่าเป็นบรรพชิต"
+          }
+        },
+        {
+          "pali_thai": "นะ สะมะโณ โหติ ปะรัง วิเหฐะยันโต",
+          "pali_roman": "Na samaṇo hoti paraṁ viheṭhayanto.",
+          "translation": {
+            "th": "ผู้เบียดเบียนผู้อื่นไม่ชื่อว่าเป็นสมณะ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sabbapapassa",
+      "kind": "verse",
+      "title_th": "คาถาที่ 2: หลักการ",
+      "lines": [
+        {
+          "pali_thai": "สัพพะปาปัสสะ อะกะระณัง",
+          "pali_roman": "Sabbapāpassa akaraṇaṁ,",
+          "translation": {
+            "th": "การไม่ทำบาปทั้งปวง"
+          }
+        },
+        {
+          "pali_thai": "กุสะลัสสะ อุปะสัมปะทา",
+          "pali_roman": "kusalassa upasampadā;",
+          "translation": {
+            "th": "การทำกุศลให้ถึงพร้อม"
+          }
+        },
+        {
+          "pali_thai": "สะจิตตะปะริโยทะปะนัง",
+          "pali_roman": "Sacittapariyodapanaṁ,",
+          "translation": {
+            "th": "การทำจิตของตนให้ผ่องใส"
+          }
+        },
+        {
+          "pali_thai": "เอตัง พุทธานะ สาสะนัง",
+          "pali_roman": "etaṁ buddhāna sāsanaṁ.",
+          "translation": {
+            "th": "นี้เป็นคำสอนของพระพุทธเจ้าทั้งหลาย"
+          }
+        }
+      ]
+    },
+    {
+      "id": "anupavado",
+      "kind": "verse",
+      "title_th": "คาถาที่ 3: วิธีการ",
+      "lines": [
+        {
+          "pali_thai": "อะนูปะวาโท อะนูปะฆาโต",
+          "pali_roman": "Anūpavādo anūpaghāto,",
+          "translation": {
+            "th": "การไม่กล่าวร้าย การไม่ทำร้าย"
+          }
+        },
+        {
+          "pali_thai": "ปาติโมกเข จะ สังวะโร",
+          "pali_roman": "Pātimokkhe ca saṁvaro;",
+          "translation": {
+            "th": "ความสำรวมในปาติโมกข์"
+          }
+        },
+        {
+          "pali_thai": "มัตตัญญุตา จะ ภัตตัสมิง",
+          "pali_roman": "Mattaññutā ca bhattasmiṁ,",
+          "translation": {
+            "th": "ความรู้จักประมาณในอาหาร"
+          }
+        },
+        {
+          "pali_thai": "ปันตัญจะ สะยะนาสะนัง",
+          "pali_roman": "Pantañca sayanāsanaṁ;",
+          "translation": {
+            "th": "การอยู่ในที่นั่งที่นอนอันสงัด"
+          }
+        },
+        {
+          "pali_thai": "อะธิจิตเต จะ อาโยโค",
+          "pali_roman": "Adhicitte ca āyogo,",
+          "translation": {
+            "th": "การประกอบความเพียรในอธิจิต"
+          }
+        },
+        {
+          "pali_thai": "เอตัง พุทธานะ สาสะนัง",
+          "pali_roman": "Etaṁ buddhāna sāsanaṁ.",
+          "translation": {
+            "th": "นี้เป็นคำสอนของพระพุทธเจ้าทั้งหลาย"
+          }
+        }
+      ]
+    }
+  ],
+  "audio": []
+}

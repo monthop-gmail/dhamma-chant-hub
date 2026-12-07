@@ -1,0 +1,487 @@
+{
+  "id": "mahasangiti-thai",
+  "title_th": "ธัมมจักกัปปวัตตนสูตร",
+  "label_th": "ตามพระไตรปิฎกฉบับมหาสังคีติ (ปริวรรตเป็นคำอ่านไทย)",
+  "created": "2026-12",
+  "provenance": {
+    "ai_composed": false,
+    "tool": "ตัวบาลีจากพระไตรปิฎกฉบับมหาสังคีติ อักษรโรมัน ปริวรรตเป็นคำอ่านไทยด้วยโปรแกรม tools/pali_thai.py",
+    "source_url": "https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms",
+    "derived_from": null,
+    "review": {
+      "status": "unreviewed",
+      "reviewed_by": null,
+      "note": "ตัวบทตามฉบับมหาสังคีติ ซึ่งบางคำต่างจากฉบับสยามรัฐที่หนังสือสวดมนต์ไทยใช้ และยังไม่ได้เทียบกับเล่มสวดมนต์จริง ฉบับนี้ไม่มีคำขึ้นต้น “เอวัมเม สุตัง” อย่างในเล่มสวดมนต์ ส่วนที่พระไตรปิฎกย่อไว้ 11 แห่งขยายเต็มและมีหมายเหตุกำกับ ยังไม่มีคำแปลรายบรรทัด"
+    },
+    "changelog": []
+  },
+  "arrangement": [
+    "nidana",
+    "extremes",
+    "middle",
+    "truths",
+    "rounds",
+    "declaration",
+    "kondanna",
+    "devas",
+    "udana"
+  ],
+  "sections": [
+    {
+      "id": "nidana",
+      "kind": "verse",
+      "title_th": "บทเริ่มพระสูตร",
+      "lines": [
+        {
+          "pali_thai": "เอกัง สะมะยัง ภะคะวา พาราณะสิยัง วิหะระติ อิสิปะตะเน มิคะทาเย ฯ",
+          "pali_roman": "Ekaṁ samayaṁ bhagavā bārāṇasiyaṁ viharati isipatane migadāye."
+        },
+        {
+          "pali_thai": "ตัตระ โข ภะคะวา ปัญจะวัคคิเย ภิกขู อามันเตสิ",
+          "pali_roman": "Tatra kho bhagavā pañcavaggiye bhikkhū āmantesi:"
+        }
+      ]
+    },
+    {
+      "id": "extremes",
+      "kind": "verse",
+      "title_th": "ที่สุดสองอย่างที่บรรพชิตไม่ควรเสพ",
+      "lines": [
+        {
+          "pali_thai": "เท๎วเม ภิกขะเว อันตา ปัพพะชิเตนะ นะ เสวิตัพพา ฯ",
+          "pali_roman": "“Dveme, bhikkhave, antā pabbajitena na sevitabbā."
+        },
+        {
+          "pali_thai": "กะตะเม เท๎ว ฯ",
+          "pali_roman": "Katame dve?"
+        },
+        {
+          "pali_thai": "โย จายัง กาเมสุ กามะสุขัลลิกานุโยโค หีโน คัมโม โปถุชชะนิโก อะนะริโย อะนัตถะสังหิโต",
+          "pali_roman": "Yo cāyaṁ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito,"
+        },
+        {
+          "pali_thai": "โย จายัง อัตตะกิละมะถานุโยโค ทุกโข อะนะริโย อะนัตถะสังหิโต ฯ",
+          "pali_roman": "yo cāyaṁ attakilamathānuyogo dukkho anariyo anatthasaṁhito."
+        },
+        {
+          "pali_thai": "เอเต โข ภิกขะเว",
+          "pali_roman": "Ete kho, bhikkhave,"
+        },
+        {
+          "pali_thai": "อุโภ อันเต อะนุปะคัมมะ มัชฌิมา ปะฏิปะทา ตะถาคะเตนะ อะภิสัมพุทธา จักขุกะระณี ญาณะกะระณี อุปะสะมายะ อะภิญญายะ สัมโพธายะ นิพพานายะ สังวัตตะติ ฯ",
+          "pali_roman": "ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "kind": "verse",
+      "title_th": "ทางสายกลาง: มรรคมีองค์ 8",
+      "lines": [
+        {
+          "pali_thai": "กะตะมา จะ สา ภิกขะเว",
+          "pali_roman": "Katamā ca sā, bhikkhave,"
+        },
+        {
+          "pali_thai": "มัชฌิมา ปะฏิปะทา ตะถาคะเตนะ อะภิสัมพุทธา จักขุกะระณี ญาณะกะระณี อุปะสะมายะ อะภิญญายะ สัมโพธายะ นิพพานายะ สังวัตตะติ ฯ",
+          "pali_roman": "majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati?"
+        },
+        {
+          "pali_thai": "อะยะเมวะ อะริโย อัฏฐังคิโก มัคโค เสยยะถิทัง",
+          "pali_roman": "Ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṁ—"
+        },
+        {
+          "pali_thai": "สัมมาทิฏฐิ สัมมาสังกัปโป สัมมาวาจา สัมมากัมมันโต สัมมาอาชีโว สัมมาวายาโม สัมมาสะติ สัมมาสะมาธิ ฯ",
+          "pali_roman": "sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi."
+        },
+        {
+          "pali_thai": "อะยัง โข สา ภิกขะเว",
+          "pali_roman": "Ayaṁ kho sā, bhikkhave,"
+        },
+        {
+          "pali_thai": "มัชฌิมา ปะฏิปะทา ตะถาคะเตนะ อะภิสัมพุทธา จักขุกะระณี ญาณะกะระณี อุปะสะมายะ อะภิญญายะ สัมโพธายะ นิพพานายะ สังวัตตะติ ฯ",
+          "pali_roman": "majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+        }
+      ]
+    },
+    {
+      "id": "truths",
+      "kind": "verse",
+      "title_th": "อริยสัจ 4",
+      "lines": [
+        {
+          "pali_thai": "อิทัง โข ปะนะ ภิกขะเว ทุกขัง อะริยะสัจจัง",
+          "pali_roman": "Idaṁ kho pana, bhikkhave, dukkhaṁ ariyasaccaṁ—"
+        },
+        {
+          "pali_thai": "ชาติปิ ทุกขา ชะราปิ ทุกขา พ๎ยาธิปิ ทุกโข มะระณัมปิ ทุกขัง",
+          "pali_roman": "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ,"
+        },
+        {
+          "pali_thai": "อัปปิเยหิ สัมปะโยโค ทุกโข ปิเยหิ วิปปะโยโค ทุกโข ยัมปิจฉัง นะ ละภะติ ตัมปิ ทุกขัง",
+          "pali_roman": "appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—"
+        },
+        {
+          "pali_thai": "สังขิตเตนะ ปัญจุปาทานักขันธา ทุกขา ฯ",
+          "pali_roman": "saṅkhittena pañcupādānakkhandhā dukkhā."
+        },
+        {
+          "pali_thai": "อิทัง โข ปะนะ ภิกขะเว ทุกขะสะมุทะยัง อะริยะสัจจัง",
+          "pali_roman": "Idaṁ kho pana, bhikkhave, dukkhasamudayaṁ ariyasaccaṁ—"
+        },
+        {
+          "pali_thai": "ยายัง ตัณหา โปโนพภะวิกา นันทิราคะสะหะคะตา ตัตระตัตราภินันทินี เสยยะถิทัง",
+          "pali_roman": "yāyaṁ taṇhā ponobbhavikā nandirāgasahagatā tatratatrābhinandinī, seyyathidaṁ—"
+        },
+        {
+          "pali_thai": "กามะตัณหา ภะวะตัณหา วิภะวะตัณหา ฯ",
+          "pali_roman": "kāmataṇhā, bhavataṇhā, vibhavataṇhā."
+        },
+        {
+          "pali_thai": "อิทัง โข ปะนะ ภิกขะเว ทุกขะนิโรธัง อะริยะสัจจัง",
+          "pali_roman": "Idaṁ kho pana, bhikkhave, dukkhanirodhaṁ ariyasaccaṁ—"
+        },
+        {
+          "pali_thai": "โย ตัสสาเยวะ ตัณหายะ อะเสสะวิราคะนิโรโธ จาโค ปะฏินิสสัคโค มุตติ อะนาละโย ฯ",
+          "pali_roman": "yo tassāyeva taṇhāya asesavirāganirodho cāgo paṭinissaggo mutti anālayo."
+        },
+        {
+          "pali_thai": "อิทัง โข ปะนะ ภิกขะเว ทุกขะนิโรธะคามินี ปะฏิปะทา อะริยะสัจจัง",
+          "pali_roman": "Idaṁ kho pana, bhikkhave, dukkhanirodhagāminī paṭipadā ariyasaccaṁ—"
+        },
+        {
+          "pali_thai": "อะยะเมวะ อะริโย อัฏฐังคิโก มัคโค เสยยะถิทัง",
+          "pali_roman": "ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṁ—"
+        },
+        {
+          "pali_thai": "สัมมาทิฏฐิ สัมมาสังกัปโป สัมมาวาจา สัมมากัมมันโต สัมมาอาชีโว สัมมาวายาโม สัมมาสะติ สัมมาสะมาธิ ฯ",
+          "pali_roman": "sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi.",
+          "expanded": true
+        }
+      ]
+    },
+    {
+      "id": "rounds",
+      "kind": "verse",
+      "title_th": "ญาณ 3 รอบในอริยสัจ 4 (อาการ 12)",
+      "lines": [
+        {
+          "pali_thai": "อิทัง ทุกขัง อะริยะสัจจันติ เม ภิกขะเว ปุพเพ อะนะนุสสุเตสุ ธัมเมสุ จักขุง อุทะปาทิ",
+          "pali_roman": "‘Idaṁ dukkhaṁ ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi,"
+        },
+        {
+          "pali_thai": "ญาณัง อุทะปาทิ ปัญญา อุทะปาทิ วิชชา อุทะปาทิ อาโลโก อุทะปาทิ ฯ",
+          "pali_roman": "ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+        },
+        {
+          "pali_thai": "ตัง โข ปะนิทัง ทุกขัง อะริยะสัจจัง ปะริญเญยยันติ เม ภิกขะเว",
+          "pali_roman": "‘Taṁ kho panidaṁ dukkhaṁ ariyasaccaṁ pariññeyyan’ti me, bhikkhave,",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ปุพเพ อะนะนุสสุเตสุ ธัมเมสุ จักขุง อุทะปาทิ ญาณัง อุทะปาทิ ปัญญา อุทะปาทิ วิชชา อุทะปาทิ",
+          "pali_roman": "pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi,",
+          "expanded": true
+        },
+        {
+          "pali_thai": "อาโลโก อุทะปาทิ ฯ",
+          "pali_roman": "āloko udapādi.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ตัง โข ปะนิทัง ทุกขัง อะริยะสัจจัง ปะริญญาตันติ เม ภิกขะเว",
+          "pali_roman": "‘Taṁ kho panidaṁ dukkhaṁ ariyasaccaṁ pariññātan’ti me, bhikkhave,"
+        },
+        {
+          "pali_thai": "ปุพเพ อะนะนุสสุเตสุ ธัมเมสุ จักขุง อุทะปาทิ ญาณัง อุทะปาทิ ปัญญา อุทะปาทิ วิชชา อุทะปาทิ",
+          "pali_roman": "pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi,"
+        },
+        {
+          "pali_thai": "อาโลโก อุทะปาทิ ฯ",
+          "pali_roman": "āloko udapādi."
+        },
+        {
+          "pali_thai": "อิทัง ทุกขะสะมุทะยัง อะริยะสัจจันติ เม ภิกขะเว",
+          "pali_roman": "‘Idaṁ dukkhasamudayaṁ ariyasaccan’ti me, bhikkhave,"
+        },
+        {
+          "pali_thai": "ปุพเพ อะนะนุสสุเตสุ ธัมเมสุ จักขุง อุทะปาทิ ญาณัง อุทะปาทิ ปัญญา อุทะปาทิ วิชชา อุทะปาทิ",
+          "pali_roman": "pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi,"
+        },
+        {
+          "pali_thai": "อาโลโก อุทะปาทิ ฯ",
+          "pali_roman": "āloko udapādi."
+        },
+        {
+          "pali_thai": "ตัง โข ปะนิทัง ทุกขะสะมุทะยัง อะริยะสัจจัง ปะหาตัพพันติ เม ภิกขะเว",
+          "pali_roman": "‘Taṁ kho panidaṁ dukkhasamudayaṁ ariyasaccaṁ pahātabban’ti me, bhikkhave,",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ปุพเพ อะนะนุสสุเตสุ ธัมเมสุ จักขุง อุทะปาทิ ญาณัง อุทะปาทิ ปัญญา อุทะปาทิ วิชชา อุทะปาทิ",
+          "pali_roman": "pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi,",
+          "expanded": true
+        },
+        {
+          "pali_thai": "อาโลโก อุทะปาทิ ฯ",
+          "pali_roman": "āloko udapādi.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ตัง โข ปะนิทัง ทุกขะสะมุทะยัง อะริยะสัจจัง ปะหีนันติ เม ภิกขะเว",
+          "pali_roman": "‘Taṁ kho panidaṁ dukkhasamudayaṁ ariyasaccaṁ pahīnan’ti me, bhikkhave,"
+        },
+        {
+          "pali_thai": "ปุพเพ อะนะนุสสุเตสุ ธัมเมสุ จักขุง อุทะปาทิ ญาณัง อุทะปาทิ ปัญญา อุทะปาทิ วิชชา อุทะปาทิ",
+          "pali_roman": "pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi,"
+        },
+        {
+          "pali_thai": "อาโลโก อุทะปาทิ ฯ",
+          "pali_roman": "āloko udapādi."
+        },
+        {
+          "pali_thai": "อิทัง ทุกขะนิโรธัง อะริยะสัจจันติ เม ภิกขะเว",
+          "pali_roman": "‘Idaṁ dukkhanirodhaṁ ariyasaccan’ti me, bhikkhave,"
+        },
+        {
+          "pali_thai": "ปุพเพ อะนะนุสสุเตสุ ธัมเมสุ จักขุง อุทะปาทิ ญาณัง อุทะปาทิ ปัญญา อุทะปาทิ วิชชา อุทะปาทิ",
+          "pali_roman": "pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi,"
+        },
+        {
+          "pali_thai": "อาโลโก อุทะปาทิ ฯ",
+          "pali_roman": "āloko udapādi."
+        },
+        {
+          "pali_thai": "ตัง โข ปะนิทัง ทุกขะนิโรธัง อะริยะสัจจัง สัจฉิกาตัพพันติ เม ภิกขะเว",
+          "pali_roman": "‘Taṁ kho panidaṁ dukkhanirodhaṁ ariyasaccaṁ sacchikātabban’ti me, bhikkhave,",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ปุพเพ อะนะนุสสุเตสุ ธัมเมสุ จักขุง อุทะปาทิ ญาณัง อุทะปาทิ ปัญญา อุทะปาทิ วิชชา อุทะปาทิ",
+          "pali_roman": "pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi,",
+          "expanded": true
+        },
+        {
+          "pali_thai": "อาโลโก อุทะปาทิ ฯ",
+          "pali_roman": "āloko udapādi.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ตัง โข ปะนิทัง ทุกขะนิโรธัง อะริยะสัจจัง สัจฉิกะตันติ เม ภิกขะเว",
+          "pali_roman": "‘Taṁ kho panidaṁ dukkhanirodhaṁ ariyasaccaṁ sacchikatan’ti me, bhikkhave,"
+        },
+        {
+          "pali_thai": "ปุพเพ อะนะนุสสุเตสุ ธัมเมสุ จักขุง อุทะปาทิ ญาณัง อุทะปาทิ ปัญญา อุทะปาทิ วิชชา อุทะปาทิ",
+          "pali_roman": "pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi,"
+        },
+        {
+          "pali_thai": "อาโลโก อุทะปาทิ ฯ",
+          "pali_roman": "āloko udapādi."
+        },
+        {
+          "pali_thai": "อิทัง ทุกขะนิโรธะคามินี ปะฏิปะทา อะริยะสัจจันติ เม ภิกขะเว",
+          "pali_roman": "‘Idaṁ dukkhanirodhagāminī paṭipadā ariyasaccan’ti me, bhikkhave,"
+        },
+        {
+          "pali_thai": "ปุพเพ อะนะนุสสุเตสุ ธัมเมสุ จักขุง อุทะปาทิ ญาณัง อุทะปาทิ ปัญญา อุทะปาทิ วิชชา อุทะปาทิ",
+          "pali_roman": "pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi,"
+        },
+        {
+          "pali_thai": "อาโลโก อุทะปาทิ ฯ",
+          "pali_roman": "āloko udapādi."
+        },
+        {
+          "pali_thai": "ตัง โข ปะนิทัง ทุกขะนิโรธะคามินี ปะฏิปะทา อะริยะสัจจัง ภาเวตัพพันติ เม ภิกขะเว",
+          "pali_roman": "‘Taṁ kho panidaṁ dukkhanirodhagāminī paṭipadā ariyasaccaṁ bhāvetabban’ti me, bhikkhave,",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ปุพเพ อะนะนุสสุเตสุ ธัมเมสุ จักขุง อุทะปาทิ ญาณัง อุทะปาทิ ปัญญา อุทะปาทิ วิชชา อุทะปาทิ",
+          "pali_roman": "pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi,",
+          "expanded": true
+        },
+        {
+          "pali_thai": "อาโลโก อุทะปาทิ ฯ",
+          "pali_roman": "āloko udapādi.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ตัง โข ปะนิทัง ทุกขะนิโรธะคามินี ปะฏิปะทา อะริยะสัจจัง ภาวิตันติ เม ภิกขะเว",
+          "pali_roman": "‘Taṁ kho panidaṁ dukkhanirodhagāminī paṭipadā ariyasaccaṁ bhāvitan’ti me, bhikkhave,"
+        },
+        {
+          "pali_thai": "ปุพเพ อะนะนุสสุเตสุ ธัมเมสุ จักขุง อุทะปาทิ ญาณัง อุทะปาทิ ปัญญา อุทะปาทิ วิชชา อุทะปาทิ",
+          "pali_roman": "pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi,"
+        },
+        {
+          "pali_thai": "อาโลโก อุทะปาทิ ฯ",
+          "pali_roman": "āloko udapādi."
+        }
+      ]
+    },
+    {
+      "id": "declaration",
+      "kind": "verse",
+      "title_th": "ทรงปฏิญาณการตรัสรู้",
+      "lines": [
+        {
+          "pali_thai": "ยาวะกีวัญจะ เม ภิกขะเว",
+          "pali_roman": "Yāvakīvañca me, bhikkhave,"
+        },
+        {
+          "pali_thai": "อิเมสุ จะตูสุ อะริยะสัจเจสุ เอวัง ติปะริวัฏฏัง ท๎วาทะสาการัง ยะถาภูตัง ญาณะทัสสะนัง นะ สุวิสุทธัง อะโหสิ",
+          "pali_roman": "imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi,"
+        },
+        {
+          "pali_thai": "เนวะ ตาวาหัง ภิกขะเว",
+          "pali_roman": "neva tāvāhaṁ, bhikkhave,"
+        },
+        {
+          "pali_thai": "สะเทวะเก โลเก สะมาระเก สัพรัหมะเก สัสสะมะณัพราหมะณิยา ปะชายะ สะเทวะมะนุสสายะ อะนุตตะรัง สัมมาสัมโพธิง อะภิสัมพุทโธติ ปัจจัญญาสิง ฯ",
+          "pali_roman": "sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+        },
+        {
+          "pali_thai": "ยะโต จะ โข เม ภิกขะเว",
+          "pali_roman": "Yato ca kho me, bhikkhave,"
+        },
+        {
+          "pali_thai": "อิเมสุ จะตูสุ อะริยะสัจเจสุ เอวัง ติปะริวัฏฏัง ท๎วาทะสาการัง ยะถาภูตัง ญาณะทัสสะนัง สุวิสุทธัง อะโหสิ",
+          "pali_roman": "imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ suvisuddhaṁ ahosi,"
+        },
+        {
+          "pali_thai": "อะถาหัง ภิกขะเว",
+          "pali_roman": "athāhaṁ, bhikkhave,"
+        },
+        {
+          "pali_thai": "สะเทวะเก โลเก สะมาระเก สัพรัหมะเก สัสสะมะณัพราหมะณิยา ปะชายะ สะเทวะมะนุสสายะ อะนุตตะรัง สัมมาสัมโพธิง อะภิสัมพุทโธติ ปัจจัญญาสิง ฯ",
+          "pali_roman": "sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+        },
+        {
+          "pali_thai": "ญาณัญจะ ปะนะ เม ทัสสะนัง อุทะปาทิ",
+          "pali_roman": "Ñāṇañca pana me dassanaṁ udapādi:"
+        },
+        {
+          "pali_thai": "อะกุปปา เม วิมุตติ อะยะมันติมา ชาติ นัตถิ ทานิ ปุนัพภะโวติ ฯ",
+          "pali_roman": "‘akuppā me vimutti, ayamantimā jāti, natthi dāni punabbhavo’”ti."
+        },
+        {
+          "pali_thai": "อิทะมะโวจะ ภะคะวา ฯ",
+          "pali_roman": "Idamavoca bhagavā."
+        },
+        {
+          "pali_thai": "อัตตะมะนา ปัญจะวัคคิยา ภิกขู ภะคะวะโต ภาสิตัง อะภินันทุนติ ฯ",
+          "pali_roman": "Attamanā pañcavaggiyā bhikkhū bhagavato bhāsitaṁ abhinandunti."
+        }
+      ]
+    },
+    {
+      "id": "kondanna",
+      "kind": "verse",
+      "title_th": "พระโกณฑัญญะได้ดวงตาเห็นธรรม",
+      "lines": [
+        {
+          "pali_thai": "อิมัสมิญจะ ปะนะ เวยยากะระณัสมิง ภัญญะมาเน อายัสมะโต โกณฑัญญัสสะ วิระชัง วีตะมะลัง ธัมมะจักขุง อุทะปาทิ",
+          "pali_roman": "Imasmiñca pana veyyākaraṇasmiṁ bhaññamāne āyasmato koṇḍaññassa virajaṁ vītamalaṁ dhammacakkhuṁ udapādi:"
+        },
+        {
+          "pali_thai": "ยัง กิญจิ สะมุทะยะธัมมัง สัพพัง ตัง นิโรธะธัมมันติ ฯ",
+          "pali_roman": "“yaṁ kiñci samudayadhammaṁ sabbaṁ taṁ nirodhadhamman”ti."
+        }
+      ]
+    },
+    {
+      "id": "devas",
+      "kind": "verse",
+      "title_th": "เทวดาบันลือเสียง หมื่นโลกธาตุหวั่นไหว",
+      "lines": [
+        {
+          "pali_thai": "ปะวัตติเต จะ ปะนะ ภะคะวะตา ธัมมะจักเก ภุมมา เทวา สัททะมะนุสสาเวสุง",
+          "pali_roman": "Pavattite ca pana bhagavatā dhammacakke bhummā devā saddamanussāvesuṁ:"
+        },
+        {
+          "pali_thai": "เอตัง ภะคะวะตา พาราณะสิยัง อิสิปะตะเน มิคะทาเย อะนุตตะรัง ธัมมะจักกัง ปะวัตติตัง อัปปะฏิวัตติยัง สะมะเณนะ วา พ๎ราหมะเณนะ วา เทเวนะ วา มาเรนะ วา พ๎รัหมุนา วา เกนะจิ วา โลกัสมินติ ฯ",
+          "pali_roman": "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+        },
+        {
+          "pali_thai": "ภุมมานัง เทวานัง สัททัง สุตวา จาตุมะหาราชิกา เทวา สัททะมะนุสสาเวสุง",
+          "pali_roman": "Bhummānaṁ devānaṁ saddaṁ sutvā cātumahārājikā devā saddamanussāvesuṁ:"
+        },
+        {
+          "pali_thai": "เอตัง ภะคะวะตา พาราณะสิยัง อิสิปะตะเน มิคะทาเย อะนุตตะรัง ธัมมะจักกัง ปะวัตติตัง",
+          "pali_roman": "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ,"
+        },
+        {
+          "pali_thai": "อัปปะฏิวัตติยัง สะมะเณนะ วา พ๎ราหมะเณนะ วา เทเวนะ วา มาเรนะ วา พ๎รัหมุนา วา เกนะจิ วา โลกัสมินติ ฯ",
+          "pali_roman": "appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+        },
+        {
+          "pali_thai": "จาตุมะหาราชิกานัง เทวานัง สัททัง สุตวา ตาวะติงสา เทวา สัททะมะนุสสาเวสุง ฯ",
+          "pali_roman": "Cātumahārājikānaṁ devānaṁ saddaṁ sutvā tāvatiṁsā devā saddamanussāvesuṁ.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ตาวะติงสานัง เทวานัง สัททัง สุตวา ยามา เทวา สัททะมะนุสสาเวสุง ฯ",
+          "pali_roman": "Tāvatiṁsānaṁ devānaṁ saddaṁ sutvā yāmā devā saddamanussāvesuṁ.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ยามานัง เทวานัง สัททัง สุตวา ตุสิตา เทวา สัททะมะนุสสาเวสุง ฯ",
+          "pali_roman": "Yāmānaṁ devānaṁ saddaṁ sutvā tusitā devā saddamanussāvesuṁ.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ตุสิตานัง เทวานัง สัททัง สุตวา นิมมานะระตี เทวา สัททะมะนุสสาเวสุง ฯ",
+          "pali_roman": "Tusitānaṁ devānaṁ saddaṁ sutvā nimmānaratī devā saddamanussāvesuṁ.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "นิมมานะระตีนัง เทวานัง สัททัง สุตวา ปะระนิมมิตะวะสะวัตตี เทวา สัททะมะนุสสาเวสุง ฯ",
+          "pali_roman": "Nimmānaratīnaṁ devānaṁ saddaṁ sutvā paranimmitavasavattī devā saddamanussāvesuṁ.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ปะระนิมมิตะวะสะวัตตีนัง เทวานัง สัททัง สุตวา พ๎รัหมะกายิกา เทวา สัททะมะนุสสาเวสุง",
+          "pali_roman": "Paranimmitavasavattīnaṁ devānaṁ saddaṁ sutvā brahmakāyikā devā saddamanussāvesuṁ:",
+          "expanded": true
+        },
+        {
+          "pali_thai": "เอตัง ภะคะวะตา พาราณะสิยัง อิสิปะตะเน มิคะทาเย อะนุตตะรัง ธัมมะจักกัง ปะวัตติตัง อัปปะฏิวัตติยัง สะมะเณนะ วา พ๎ราหมะเณนะ วา เทเวนะ วา มาเรนะ วา พ๎รัหมุนา วา เกนะจิ วา โลกัสมินติ ฯ",
+          "pali_roman": "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+        },
+        {
+          "pali_thai": "อิติหะ เตนะ ขะเณนะ เตนะ ละเยนะ เตนะ มุหุตเตนะ ยาวะ พ๎รัหมะโลกา สัทโท อัพภุคคัจฉิ ฯ",
+          "pali_roman": "Itiha tena khaṇena tena layena tena muhuttena yāva brahmalokā saddo abbhuggacchi."
+        },
+        {
+          "pali_thai": "อะยัญจะ ทะสะสะหัสสิโลกะธาตุ สังกัมปิ สัมปะกัมปิ สัมปะเวธิ",
+          "pali_roman": "Ayañca dasasahassilokadhātu saṅkampi sampakampi sampavedhi,"
+        },
+        {
+          "pali_thai": "อัปปะมาโณ จะ อุฬาโร โอภาโส โลเก ปาตุระโหสิ อะติกกัมมะ เทวานัง เทวานุภาวันติ ฯ",
+          "pali_roman": "appamāṇo ca uḷāro obhāso loke pāturahosi atikkamma devānaṁ devānubhāvanti."
+        }
+      ]
+    },
+    {
+      "id": "udana",
+      "kind": "verse",
+      "title_th": "พระอุทาน: อัญญาสิ วะตะ โภ โกณฑัญโญ",
+      "lines": [
+        {
+          "pali_thai": "อะถะ โข ภะคะวา อิมัง อุทานัง อุทาเนสิ",
+          "pali_roman": "Atha kho bhagavā imaṁ udānaṁ udānesi:"
+        },
+        {
+          "pali_thai": "อัญญาสิ วะตะ โภ โกณฑัญโญ อัญญาสิ วะตะ โภ โกณฑัญโญติ ฯ",
+          "pali_roman": "“aññāsi vata bho, koṇḍañño, aññāsi vata bho, koṇḍañño”ti."
+        },
+        {
+          "pali_thai": "อิติ หิทัง อายัสมะโต โกณฑัญญัสสะ อัญญาสิโกณฑัญโญ เต๎ววะ นามัง อะโหสีติ ฯ",
+          "pali_roman": "Iti hidaṁ āyasmato koṇḍaññassa “aññāsikoṇḍañño” tveva nāmaṁ ahosīti."
+        }
+      ]
+    }
+  ],
+  "audio": [],
+  "expanded_note_th": "บรรทัดที่มีเส้นประด้านซ้าย คือส่วนที่พระไตรปิฎกย่อไว้ (เปยยาล) ในที่นี้ขยายเต็มตามแบบที่สวดกัน"
+}

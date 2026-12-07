@@ -1,0 +1,468 @@
+{
+  "id": "mahasangiti-thai",
+  "title_th": "อนัตตลักขณสูตร",
+  "label_th": "ตามพระไตรปิฎกฉบับมหาสังคีติ (ปริวรรตเป็นคำอ่านไทย)",
+  "created": "2026-12",
+  "provenance": {
+    "ai_composed": false,
+    "tool": "ตัวบาลีจากพระไตรปิฎกฉบับมหาสังคีติ อักษรโรมัน ปริวรรตเป็นคำอ่านไทยด้วยโปรแกรม tools/pali_thai.py",
+    "source_url": "https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms",
+    "derived_from": null,
+    "review": {
+      "status": "unreviewed",
+      "reviewed_by": null,
+      "note": "ตัวบทตามฉบับมหาสังคีติ ซึ่งบางคำต่างจากฉบับสยามรัฐที่หนังสือสวดมนต์ไทยใช้ และยังไม่ได้เทียบกับเล่มสวดมนต์จริง พระไตรปิฎกย่อส่วนของเวทนา สัญญา สังขารไว้หลายแห่ง ในที่นี้ขยายเต็มตามแบบที่สวดและมีหมายเหตุกำกับ ส่วนที่ขยายเป็นการเรียบเรียงของ AI ตามรูปไวยากรณ์ ควรเทียบกับเล่มสวดมนต์ ยังไม่มีคำแปลรายบรรทัด"
+    },
+    "changelog": []
+  },
+  "arrangement": [
+    "nidana",
+    "anatta",
+    "questions",
+    "seeing",
+    "release",
+    "ending"
+  ],
+  "sections": [
+    {
+      "id": "nidana",
+      "kind": "verse",
+      "title_th": "บทเริ่มพระสูตร",
+      "lines": [
+        {
+          "pali_thai": "เอกัง สะมะยัง ภะคะวา พาราณะสิยัง วิหะระติ อิสิปะตะเน มิคะทาเย ฯ",
+          "pali_roman": "Ekaṁ samayaṁ bhagavā bārāṇasiyaṁ viharati isipatane migadāye."
+        },
+        {
+          "pali_thai": "ตัตระ โข ภะคะวา ปัญจะวัคคิเย ภิกขู อามันเตสิ",
+          "pali_roman": "Tatra kho bhagavā pañcavaggiye bhikkhū āmantesi:"
+        },
+        {
+          "pali_thai": "ภิกขะโวติ ฯ",
+          "pali_roman": "“bhikkhavo”ti."
+        },
+        {
+          "pali_thai": "ภะทันเตติ เต ภิกขู ภะคะวะโต ปัจจัสโสสุง ฯ",
+          "pali_roman": "“Bhadante”ti te bhikkhū bhagavato paccassosuṁ."
+        },
+        {
+          "pali_thai": "ภะคะวา เอตะทะโวจะ",
+          "pali_roman": "Bhagavā etadavoca:"
+        }
+      ]
+    },
+    {
+      "id": "anatta",
+      "kind": "verse",
+      "title_th": "ขันธ์ 5 ไม่ใช่ตัวตน",
+      "lines": [
+        {
+          "pali_thai": "รูปัง ภิกขะเว อะนัตตา ฯ",
+          "pali_roman": "“Rūpaṁ, bhikkhave, anattā."
+        },
+        {
+          "pali_thai": "รูปัญจะ หิทัง ภิกขะเว อัตตา อะภะวิสสะ นะยิทัง รูปัง อาพาธายะ สังวัตเตยยะ ลัพเภถะ จะ รูเป",
+          "pali_roman": "Rūpañca hidaṁ, bhikkhave, attā abhavissa, nayidaṁ rūpaṁ ābādhāya saṁvatteyya, labbhetha ca rūpe:"
+        },
+        {
+          "pali_thai": "เอวัง เม รูปัง โหตุ เอวัง เม รูปัง มา อะโหสีติ ฯ",
+          "pali_roman": "‘evaṁ me rūpaṁ hotu, evaṁ me rūpaṁ mā ahosī’ti."
+        },
+        {
+          "pali_thai": "ยัสมา จะ โข ภิกขะเว รูปัง อะนัตตา ตัสมา รูปัง อาพาธายะ สังวัตตะติ นะ จะ ลัพภะติ รูเป",
+          "pali_roman": "Yasmā ca kho, bhikkhave, rūpaṁ anattā, tasmā rūpaṁ ābādhāya saṁvattati, na ca labbhati rūpe:"
+        },
+        {
+          "pali_thai": "เอวัง เม รูปัง โหตุ เอวัง เม รูปัง มา อะโหสีติ ฯ",
+          "pali_roman": "‘evaṁ me rūpaṁ hotu, evaṁ me rūpaṁ mā ahosī’ti."
+        },
+        {
+          "pali_thai": "เวทะนา อะนัตตา ฯ",
+          "pali_roman": "Vedanā anattā."
+        },
+        {
+          "pali_thai": "เวทะนา จะ หิทัง ภิกขะเว อัตตา อะภะวิสสะ นะยิทัง เวทะนา อาพาธายะ สังวัตเตยยะ ลัพเภถะ จะ เวทะนายะ",
+          "pali_roman": "Vedanā ca hidaṁ, bhikkhave, attā abhavissa, nayidaṁ vedanā ābādhāya saṁvatteyya, labbhetha ca vedanāya:"
+        },
+        {
+          "pali_thai": "เอวัง เม เวทะนา โหตุ เอวัง เม เวทะนา มา อะโหสีติ ฯ",
+          "pali_roman": "‘evaṁ me vedanā hotu, evaṁ me vedanā mā ahosī’ti."
+        },
+        {
+          "pali_thai": "ยัสมา จะ โข ภิกขะเว เวทะนา อะนัตตา ตัสมา เวทะนา อาพาธายะ สังวัตตะติ นะ จะ ลัพภะติ เวทะนายะ",
+          "pali_roman": "Yasmā ca kho, bhikkhave, vedanā anattā, tasmā vedanā ābādhāya saṁvattati, na ca labbhati vedanāya:"
+        },
+        {
+          "pali_thai": "เอวัง เม เวทะนา โหตุ เอวัง เม เวทะนา มา อะโหสีติ ฯ",
+          "pali_roman": "‘evaṁ me vedanā hotu, evaṁ me vedanā mā ahosī’ti."
+        },
+        {
+          "pali_thai": "สัญญา อะนัตตา ฯ",
+          "pali_roman": "Saññā anattā.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "สัญญา จะ หิทัง ภิกขะเว อัตตา อะภะวิสสะ นะยิทัง สัญญา อาพาธายะ สังวัตเตยยะ ลัพเภถะ จะ สัญญายะ",
+          "pali_roman": "Saññā ca hidaṁ, bhikkhave, attā abhavissa, nayidaṁ saññā ābādhāya saṁvatteyya, labbhetha ca saññāya:",
+          "expanded": true
+        },
+        {
+          "pali_thai": "เอวัง เม สัญญา โหตุ เอวัง เม สัญญา มา อะโหสีติ ฯ",
+          "pali_roman": "‘evaṁ me saññā hotu, evaṁ me saññā mā ahosī’ti.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ยัสมา จะ โข ภิกขะเว สัญญา อะนัตตา ตัสมา สัญญา อาพาธายะ สังวัตตะติ นะ จะ ลัพภะติ สัญญายะ",
+          "pali_roman": "Yasmā ca kho, bhikkhave, saññā anattā, tasmā saññā ābādhāya saṁvattati, na ca labbhati saññāya:",
+          "expanded": true
+        },
+        {
+          "pali_thai": "เอวัง เม สัญญา โหตุ เอวัง เม สัญญา มา อะโหสีติ ฯ",
+          "pali_roman": "‘evaṁ me saññā hotu, evaṁ me saññā mā ahosī’ti.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "สังขารา อะนัตตา ฯ",
+          "pali_roman": "saṅkhārā anattā."
+        },
+        {
+          "pali_thai": "สังขารา จะ หิทัง ภิกขะเว อัตตา อะภะวิสสังสุ นะยิทัง สังขารา อาพาธายะ สังวัตเตยยุง",
+          "pali_roman": "Saṅkhārā ca hidaṁ, bhikkhave, attā abhavissaṁsu, nayidaṁ saṅkhārā ābādhāya saṁvatteyyuṁ,"
+        },
+        {
+          "pali_thai": "ลัพเภถะ จะ สังขาเรสุ",
+          "pali_roman": "labbhetha ca saṅkhāresu:"
+        },
+        {
+          "pali_thai": "เอวัง เม สังขารา โหนตุ เอวัง เม สังขารา มา อะเหสุนติ ฯ",
+          "pali_roman": "‘evaṁ me saṅkhārā hontu, evaṁ me saṅkhārā mā ahesun’ti."
+        },
+        {
+          "pali_thai": "ยัสมา จะ โข ภิกขะเว สังขารา อะนัตตา ตัสมา สังขารา อาพาธายะ สังวัตตันติ นะ จะ ลัพภะติ สังขาเรสุ",
+          "pali_roman": "Yasmā ca kho, bhikkhave, saṅkhārā anattā, tasmā saṅkhārā ābādhāya saṁvattanti, na ca labbhati saṅkhāresu:"
+        },
+        {
+          "pali_thai": "เอวัง เม สังขารา โหนตุ เอวัง เม สังขารา มา อะเหสุนติ ฯ",
+          "pali_roman": "‘evaṁ me saṅkhārā hontu, evaṁ me saṅkhārā mā ahesun’ti."
+        },
+        {
+          "pali_thai": "วิญญาณัง อะนัตตา ฯ",
+          "pali_roman": "Viññāṇaṁ anattā."
+        },
+        {
+          "pali_thai": "วิญญาณัญจะ หิทัง ภิกขะเว อัตตา อะภะวิสสะ นะยิทัง วิญญาณัง อาพาธายะ สังวัตเตยยะ ลัพเภถะ จะ วิญญาเณ",
+          "pali_roman": "Viññāṇañca hidaṁ, bhikkhave, attā abhavissa, nayidaṁ viññāṇaṁ ābādhāya saṁvatteyya, labbhetha ca viññāṇe:"
+        },
+        {
+          "pali_thai": "เอวัง เม วิญญาณัง โหตุ เอวัง เม วิญญาณัง มา อะโหสีติ ฯ",
+          "pali_roman": "‘evaṁ me viññāṇaṁ hotu, evaṁ me viññāṇaṁ mā ahosī’ti."
+        },
+        {
+          "pali_thai": "ยัสมา จะ โข ภิกขะเว วิญญาณัง อะนัตตา ตัสมา วิญญาณัง อาพาธายะ สังวัตตะติ นะ จะ ลัพภะติ วิญญาเณ",
+          "pali_roman": "Yasmā ca kho, bhikkhave, viññāṇaṁ anattā, tasmā viññāṇaṁ ābādhāya saṁvattati, na ca labbhati viññāṇe:"
+        },
+        {
+          "pali_thai": "เอวัง เม วิญญาณัง โหตุ เอวัง เม วิญญาณัง มา อะโหสีติ ฯ",
+          "pali_roman": "‘evaṁ me viññāṇaṁ hotu, evaṁ me viññāṇaṁ mā ahosī’ti."
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "kind": "verse",
+      "title_th": "ทรงสอบถาม: เที่ยงหรือไม่เที่ยง",
+      "lines": [
+        {
+          "pali_thai": "ตัง กิง มัญญะถะ ภิกขะเว",
+          "pali_roman": "Taṁ kiṁ maññatha, bhikkhave,"
+        },
+        {
+          "pali_thai": "รูปัง นิจจัง วา อะนิจจัง วาติ ฯ",
+          "pali_roman": "rūpaṁ niccaṁ vā aniccaṁ vā”ti?"
+        },
+        {
+          "pali_thai": "อะนิจจัง ภันเต ฯ",
+          "pali_roman": "“Aniccaṁ, bhante”."
+        },
+        {
+          "pali_thai": "ยัง ปะนานิจจัง ทุกขัง วา ตัง สุขัง วาติ ฯ",
+          "pali_roman": "“Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā”ti?"
+        },
+        {
+          "pali_thai": "ทุกขัง ภันเต ฯ",
+          "pali_roman": "“Dukkhaṁ, bhante”."
+        },
+        {
+          "pali_thai": "ยัง ปะนานิจจัง ทุกขัง วิปะริณามะธัมมัง กัลลัง นุ ตัง สะมะนุปัสสิตุง",
+          "pali_roman": "“Yaṁ panāniccaṁ dukkhaṁ vipariṇāmadhammaṁ, kallaṁ nu taṁ samanupassituṁ:"
+        },
+        {
+          "pali_thai": "เอตัง มะมะ เอโสหะมัสมิ เอโส เม อัตตาติ ฯ",
+          "pali_roman": "‘etaṁ mama, esohamasmi, eso me attā’”ti?"
+        },
+        {
+          "pali_thai": "โน เหตัง ภันเต ฯ",
+          "pali_roman": "“No hetaṁ, bhante”."
+        },
+        {
+          "pali_thai": "เวทะนา นิจจา วา อะนิจจา วาติ ฯ",
+          "pali_roman": "“Vedanā niccā vā aniccā vā”ti?",
+          "expanded": true
+        },
+        {
+          "pali_thai": "อะนิจจา ภันเต ฯ",
+          "pali_roman": "“Aniccā, bhante”.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ยัง ปะนานิจจัง ทุกขัง วา ตัง สุขัง วาติ ฯ",
+          "pali_roman": "“Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā”ti?",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ทุกขัง ภันเต ฯ",
+          "pali_roman": "“Dukkhaṁ, bhante”.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ยัง ปะนานิจจัง ทุกขัง วิปะริณามะธัมมัง กัลลัง นุ ตัง สะมะนุปัสสิตุง",
+          "pali_roman": "“Yaṁ panāniccaṁ dukkhaṁ vipariṇāmadhammaṁ, kallaṁ nu taṁ samanupassituṁ:",
+          "expanded": true
+        },
+        {
+          "pali_thai": "เอตัง มะมะ เอโสหะมัสมิ เอโส เม อัตตาติ ฯ",
+          "pali_roman": "‘etaṁ mama, esohamasmi, eso me attā’”ti?",
+          "expanded": true
+        },
+        {
+          "pali_thai": "โน เหตัง ภันเต ฯ",
+          "pali_roman": "“No hetaṁ, bhante”.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "สัญญา นิจจา วา อะนิจจา วาติ ฯ",
+          "pali_roman": "“Saññā niccā vā aniccā vā”ti?",
+          "expanded": true
+        },
+        {
+          "pali_thai": "อะนิจจา ภันเต ฯ",
+          "pali_roman": "“Aniccā, bhante”.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ยัง ปะนานิจจัง ทุกขัง วา ตัง สุขัง วาติ ฯ",
+          "pali_roman": "“Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā”ti?",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ทุกขัง ภันเต ฯ",
+          "pali_roman": "“Dukkhaṁ, bhante”.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ยัง ปะนานิจจัง ทุกขัง วิปะริณามะธัมมัง กัลลัง นุ ตัง สะมะนุปัสสิตุง",
+          "pali_roman": "“Yaṁ panāniccaṁ dukkhaṁ vipariṇāmadhammaṁ, kallaṁ nu taṁ samanupassituṁ:",
+          "expanded": true
+        },
+        {
+          "pali_thai": "เอตัง มะมะ เอโสหะมัสมิ เอโส เม อัตตาติ ฯ",
+          "pali_roman": "‘etaṁ mama, esohamasmi, eso me attā’”ti?",
+          "expanded": true
+        },
+        {
+          "pali_thai": "โน เหตัง ภันเต ฯ",
+          "pali_roman": "“No hetaṁ, bhante”.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "สังขารา นิจจา วา อะนิจจา วาติ ฯ",
+          "pali_roman": "“Saṅkhārā niccā vā aniccā vā”ti?",
+          "expanded": true
+        },
+        {
+          "pali_thai": "อะนิจจา ภันเต ฯ",
+          "pali_roman": "“Aniccā, bhante”.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ยัง ปะนานิจจัง ทุกขัง วา ตัง สุขัง วาติ ฯ",
+          "pali_roman": "“Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā”ti?",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ทุกขัง ภันเต ฯ",
+          "pali_roman": "“Dukkhaṁ, bhante”.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ยัง ปะนานิจจัง ทุกขัง วิปะริณามะธัมมัง กัลลัง นุ ตัง สะมะนุปัสสิตุง",
+          "pali_roman": "“Yaṁ panāniccaṁ dukkhaṁ vipariṇāmadhammaṁ, kallaṁ nu taṁ samanupassituṁ:",
+          "expanded": true
+        },
+        {
+          "pali_thai": "เอตัง มะมะ เอโสหะมัสมิ เอโส เม อัตตาติ ฯ",
+          "pali_roman": "‘etaṁ mama, esohamasmi, eso me attā’”ti?",
+          "expanded": true
+        },
+        {
+          "pali_thai": "โน เหตัง ภันเต ฯ",
+          "pali_roman": "“No hetaṁ, bhante”.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "วิญญาณัง นิจจัง วา อะนิจจัง วาติ ฯ",
+          "pali_roman": "“Viññāṇaṁ niccaṁ vā aniccaṁ vā”ti?",
+          "expanded": true
+        },
+        {
+          "pali_thai": "อะนิจจัง ภันเต ฯ",
+          "pali_roman": "“Aniccaṁ, bhante”."
+        },
+        {
+          "pali_thai": "ยัง ปะนานิจจัง ทุกขัง วา ตัง สุขัง วาติ ฯ",
+          "pali_roman": "“Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā”ti?"
+        },
+        {
+          "pali_thai": "ทุกขัง ภันเต ฯ",
+          "pali_roman": "“Dukkhaṁ, bhante”."
+        },
+        {
+          "pali_thai": "ยัง ปะนานิจจัง ทุกขัง วิปะริณามะธัมมัง กัลลัง นุ ตัง สะมะนุปัสสิตุง",
+          "pali_roman": "“Yaṁ panāniccaṁ dukkhaṁ vipariṇāmadhammaṁ, kallaṁ nu taṁ samanupassituṁ:"
+        },
+        {
+          "pali_thai": "เอตัง มะมะ เอโสหะมัสมิ เอโส เม อัตตาติ ฯ",
+          "pali_roman": "‘etaṁ mama, esohamasmi, eso me attā’”ti?"
+        },
+        {
+          "pali_thai": "โน เหตัง ภันเต ฯ",
+          "pali_roman": "“No hetaṁ, bhante”."
+        }
+      ]
+    },
+    {
+      "id": "seeing",
+      "kind": "verse",
+      "title_th": "พึงเห็นขันธ์ 5 ตามความเป็นจริง",
+      "lines": [
+        {
+          "pali_thai": "ตัสมาติหะ ภิกขะเว",
+          "pali_roman": "“Tasmātiha, bhikkhave,"
+        },
+        {
+          "pali_thai": "ยัง กิญจิ รูปัง อะตีตานาคะตะปัจจุปปันนัง อัชฌัตตัง วา พะหิทธา วา โอฬาริกัง วา สุขุมัง วา หีนัง วา ปะณีตัง วา ยัง ทูเร สันติเก วา",
+          "pali_roman": "yaṁ kiñci rūpaṁ atītānāgatapaccuppannaṁ ajjhattaṁ vā bahiddhā vā oḷārikaṁ vā sukhumaṁ vā hīnaṁ vā paṇītaṁ vā yaṁ dūre santike vā,"
+        },
+        {
+          "pali_thai": "สัพพัง รูปัง เนตัง มะมะ เนโสหะมัสมิ",
+          "pali_roman": "sabbaṁ rūpaṁ: ‘netaṁ mama, nesohamasmi,"
+        },
+        {
+          "pali_thai": "นะ เมโส อัตตาติ เอวะเมตัง ยะถาภูตัง สัมมัปปัญญายะ ทัฏฐัพพัง ฯ",
+          "pali_roman": "na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ."
+        },
+        {
+          "pali_thai": "ยา กาจิ เวทะนา อะตีตานาคะตะปัจจุปปันนา อัชฌัตตา วา พะหิทธา วา โอฬาริกา วา สุขุมา วา หีนา วา ปะณีตา วา ยา ทูเร สันติเก วา",
+          "pali_roman": "Yā kāci vedanā atītānāgatapaccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā yā dūre santike vā,",
+          "expanded": true
+        },
+        {
+          "pali_thai": "สัพพา เวทะนา เนตัง มะมะ เนโสหะมัสมิ",
+          "pali_roman": "sabbā vedanā: ‘netaṁ mama, nesohamasmi,",
+          "expanded": true
+        },
+        {
+          "pali_thai": "นะ เมโส อัตตาติ เอวะเมตัง ยะถาภูตัง สัมมัปปัญญายะ ทัฏฐัพพัง ฯ",
+          "pali_roman": "na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ยา กาจิ สัญญา อะตีตานาคะตะปัจจุปปันนา อัชฌัตตา วา พะหิทธา วา โอฬาริกา วา สุขุมา วา หีนา วา ปะณีตา วา ยา ทูเร สันติเก วา",
+          "pali_roman": "Yā kāci saññā atītānāgatapaccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā yā dūre santike vā,",
+          "expanded": true
+        },
+        {
+          "pali_thai": "สัพพา สัญญา เนตัง มะมะ เนโสหะมัสมิ",
+          "pali_roman": "sabbā saññā: ‘netaṁ mama, nesohamasmi,",
+          "expanded": true
+        },
+        {
+          "pali_thai": "นะ เมโส อัตตาติ เอวะเมตัง ยะถาภูตัง สัมมัปปัญญายะ ทัฏฐัพพัง ฯ",
+          "pali_roman": "na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "เย เกจิ สังขารา อะตีตานาคะตะปัจจุปปันนา อัชฌัตตา วา พะหิทธา วา โอฬาริกา วา สุขุมา วา หีนา วา ปะณีตา วา เย ทูเร สันติเก วา",
+          "pali_roman": "Ye keci saṅkhārā atītānāgatapaccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā ye dūre santike vā,",
+          "expanded": true
+        },
+        {
+          "pali_thai": "สัพเพ สังขารา เนตัง มะมะ เนโสหะมัสมิ",
+          "pali_roman": "sabbe saṅkhārā: ‘netaṁ mama, nesohamasmi,",
+          "expanded": true
+        },
+        {
+          "pali_thai": "นะ เมโส อัตตาติ เอวะเมตัง ยะถาภูตัง สัมมัปปัญญายะ ทัฏฐัพพัง ฯ",
+          "pali_roman": "na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+          "expanded": true
+        },
+        {
+          "pali_thai": "ยัง กิญจิ วิญญาณัง อะตีตานาคะตะปัจจุปปันนัง อัชฌัตตัง วา พะหิทธา วา โอฬาริกัง วา สุขุมัง วา หีนัง วา ปะณีตัง วา ยัง ทูเร สันติเก วา",
+          "pali_roman": "Yaṁ kiñci viññāṇaṁ atītānāgatapaccuppannaṁ ajjhattaṁ vā bahiddhā vā oḷārikaṁ vā sukhumaṁ vā hīnaṁ vā paṇītaṁ vā yaṁ dūre santike vā,"
+        },
+        {
+          "pali_thai": "สัพพัง วิญญาณัง เนตัง มะมะ เนโสหะมัสมิ",
+          "pali_roman": "sabbaṁ viññāṇaṁ: ‘netaṁ mama, nesohamasmi,"
+        },
+        {
+          "pali_thai": "นะ เมโส อัตตาติ เอวะเมตัง ยะถาภูตัง สัมมัปปัญญายะ ทัฏฐัพพัง ฯ",
+          "pali_roman": "na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ."
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "kind": "verse",
+      "title_th": "เบื่อหน่าย คลายกำหนัด หลุดพ้น",
+      "lines": [
+        {
+          "pali_thai": "เอวัง ปัสสัง ภิกขะเว สุตะวา อะริยะสาวะโก รูปัสมิมปิ นิพพินทะติ เวทะนายะปิ นิพพินทะติ",
+          "pali_roman": "Evaṁ passaṁ, bhikkhave, sutavā ariyasāvako rūpasmimpi nibbindati, vedanāyapi nibbindati,"
+        },
+        {
+          "pali_thai": "สัญญายะปิ นิพพินทะติ สังขาเรสุปิ นิพพินทะติ วิญญาณัสมิมปิ นิพพินทะติ ฯ",
+          "pali_roman": "saññāyapi nibbindati, saṅkhāresupi nibbindati, viññāṇasmimpi nibbindati."
+        },
+        {
+          "pali_thai": "นิพพินทัง วิรัชชะติ วิราคา วิมุจจะติ ฯ วิมุตตัสมิง วิมุตตะมิติ ญาณัง โหติ ฯ",
+          "pali_roman": "Nibbindaṁ virajjati; virāgā vimuccati. Vimuttasmiṁ vimuttamiti ñāṇaṁ hoti."
+        },
+        {
+          "pali_thai": "ขีณา ชาติ วุสิตัง พ๎รัหมะจะริยัง กะตัง กะระณียัง นาปะรัง อิตถัตตายาติ ปะชานาตีติ ฯ",
+          "pali_roman": "‘Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā’ti pajānātī”ti."
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "kind": "verse",
+      "title_th": "ปัญจวัคคีย์หลุดพ้นจากอาสวะ",
+      "lines": [
+        {
+          "pali_thai": "อิทะมะโวจะ ภะคะวา ฯ",
+          "pali_roman": "Idamavoca bhagavā."
+        },
+        {
+          "pali_thai": "อัตตะมะนา ปัญจะวัคคิยา ภิกขู ภะคะวะโต ภาสิตัง อะภินันทุง ฯ",
+          "pali_roman": "Attamanā pañcavaggiyā bhikkhū bhagavato bhāsitaṁ abhinanduṁ."
+        },
+        {
+          "pali_thai": "อิมัสมิญจะ ปะนะ เวยยากะระณัสมิง ภัญญะมาเน ปัญจะวัคคิยานัง ภิกขูนัง อะนุปาทายะ อาสะเวหิ จิตตานิ วิมุจจิงสูติ ฯ",
+          "pali_roman": "Imasmiñca pana veyyākaraṇasmiṁ bhaññamāne pañcavaggiyānaṁ bhikkhūnaṁ anupādāya āsavehi cittāni vimucciṁsūti."
+        }
+      ]
+    }
+  ],
+  "audio": [],
+  "expanded_note_th": "บรรทัดที่มีเส้นประด้านซ้าย คือส่วนที่พระไตรปิฎกย่อไว้ (เปยยาล) ในที่นี้ขยายเต็มตามแบบที่สวดกัน"
+}

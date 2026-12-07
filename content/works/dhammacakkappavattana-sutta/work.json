@@ -1,0 +1,52 @@
+{
+  "id": "dhammacakkappavattana-sutta",
+  "title_th": "ธัมมจักกัปปวัตตนสูตร",
+  "aliases_th": [
+    "ธรรมจักร",
+    "ปฐมเทศนา",
+    "เทวเม ภิกขะเว"
+  ],
+  "kind": "sutta",
+  "language": "pi",
+  "categories": [
+    "tipitaka",
+    "buddha_history",
+    "four_noble_truths"
+  ],
+  "description_th": "ปฐมเทศนา ทรงแสดงแก่ปัญจวัคคีย์ที่ป่าอิสิปตนมฤคทายวัน ว่าด้วยทางสายกลาง มรรคมีองค์ 8 และอริยสัจ 4 เป็นบทประจำวันอาสาฬหบูชา",
+  "default_edition": "mahasangiti-thai",
+  "editions": [
+    "mahasangiti-thai"
+  ],
+  "text_status": "available",
+  "composition": {
+    "canon_status": "canonical",
+    "certainty": "documented",
+    "sort_be": 5,
+    "year_from_be": null,
+    "year_to_be": null,
+    "period_th": "พุทธพจน์ในพระไตรปิฎก (ปฐมเทศนา)",
+    "place_th": "อินเดีย ป่าอิสิปตนมฤคทายวัน เมืองพาราณสี",
+    "author_th": "พุทธพจน์",
+    "summary_th": "พระสูตรนี้อยู่ในสังยุตตนิกาย มหาวารวรรค สัจจสังยุต (SN 56.11) และมีในพระวินัยปิฎก มหาวรรค เมื่อจบพระสูตร พระโกณฑัญญะได้ดวงตาเห็นธรรม เป็นพระสาวกองค์แรก วันอาสาฬหบูชาจึงระลึกถึงการแสดงปฐมเทศนานี้",
+    "sort_note_th": "ตำแหน่งบนเส้นเวลาอิงตัวพระสูตร เป็นค่าประมาณเพื่อเรียงลำดับเท่านั้น",
+    "sources": [
+      {
+        "title": "วันสำคัญทางพระพุทธศาสนา (ทรูปลูกปัญญา)",
+        "url": "https://www.trueplookpanya.com/learning/detail/7471"
+      },
+      {
+        "title": "พระไตรปิฎกบาลีฉบับมหาสังคีติ อักษรโรมัน (SuttaCentral, สาธารณสมบัติ)",
+        "url": "https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms"
+      }
+    ],
+    "related_works": [
+      "anattalakkhana-sutta",
+      "ovada-patimokkha",
+      "asiti-mahasavaka"
+    ],
+    "occasions": [
+      "อาสาฬหบูชา"
+    ]
+  }
+}

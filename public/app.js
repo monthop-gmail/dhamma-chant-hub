@@ -266,6 +266,7 @@ function renderChant(mode) {
     ),
   );
 
+  if (ed.expanded_note_th) root.append(el("p", { class: "hint expanded-hint", text: ed.expanded_note_th }));
   // แสดงทั้งบทตามลำดับการสวด ให้เลื่อนอ่านหรือสวดตามเอง (ไม่มีตัววิ่ง)
   const byId = new Map(ed.sections.map((s) => [s.id, s]));
   const seen = new Set();
@@ -277,7 +278,7 @@ function renderChant(mode) {
       el("div", { class: "card" },
         el("h2", { text: s.title_th + (repeat ? " (สวดซ้ำ)" : "") }),
         s.lines.map((line) =>
-          el("div", { class: "line", id: repeat ? null : `L-${sid}-${line.no}` },
+          el("div", { class: line.expanded ? "line expanded" : "line", id: repeat ? null : `L-${sid}-${line.no}` },
             el("div", { class: "pali", text: line.pali_thai }),
             line.translation?.th && el("div", { class: "tr", text: line.translation.th }),
             line.note_th && el("div", { class: "note", text: `หมายเหตุ: ${line.note_th}` }),
@@ -399,6 +400,7 @@ function compositionCard(title, c, extra) {
     el("div", { class: "row" },
       el("span", { class: `tag canon-${c.canon_status}`, text: CANON_LABEL[c.canon_status] }),
       el("span", { class: `tag cert-${c.certainty}`, text: CERTAINTY_LABEL[c.certainty] }),
+      (c.occasions ?? []).map((o) => el("span", { class: "tag occasion", text: `วัน${o}` })),
     ),
     el("p", { class: "when", text: c.period_th }),
     el("p", { text: c.summary_th }),
@@ -419,10 +421,21 @@ async function renderTimeline() {
   const root = $("panel-timeline");
   if (state.tab !== "timeline") return;
   state.timeline ??= await getJson(`${API}/timeline.json`);
+  if (state.tab !== "timeline") return;
+  const occasions = [...new Set(state.timeline.works.flatMap((w) => w.composition.occasions ?? []))];
+  const shown = state.timeline.works.filter((w) => !state.occasion || (w.composition.occasions ?? []).includes(state.occasion));
   root.replaceChildren(
     el("p", { class: "hint", text: "เรียงบทสวดตามสมัยที่แต่งหรือรวบรวม จากเก่าไปใหม่ บทที่ระบุปีไม่ได้วางตามค่าประมาณ" }),
+    occasions.length > 0 && el("div", { class: "row", style: "margin-bottom:12px" },
+      [null, ...occasions].map((o) =>
+        el("button", {
+          "aria-pressed": String((state.occasion ?? null) === o), text: o ? `วัน${o}` : `ทั้งหมด (${state.timeline.works.length})`,
+          onclick: () => { state.occasion = o; renderTimeline(); },
+        }),
+      ),
+    ),
     el("div", { class: "timeline" },
-      state.timeline.works.map((w) =>
+      shown.map((w) =>
         compositionCard(w.title_th, w.composition,
           el("div", { class: "row" },
             el("button", {

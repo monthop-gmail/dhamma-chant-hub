@@ -87,3 +87,6 @@ button.origin { display: block; width: 100%; text-align: left; background: var(-
 .tabs { overflow-x: auto; scrollbar-width: none; }
 .tabs button { white-space: nowrap; flex: none; }
 .line.direction { color: var(--muted); font-size: .88rem; font-style: italic; }
+.tag.occasion { background: var(--brand); color: var(--brand-ink); border-color: transparent; }
+.line.expanded { border-left: 3px dashed var(--border-strong, var(--muted)); padding-left: 10px; border-radius: 0; }
+.expanded-hint { border-left: 3px dashed var(--muted); padding-left: 10px; margin-bottom: 12px; }
