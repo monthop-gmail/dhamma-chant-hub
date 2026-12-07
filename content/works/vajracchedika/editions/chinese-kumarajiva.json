@@ -1,0 +1,70 @@
+{
+  "id": "chinese-kumarajiva",
+  "title_th": "วัชรสูตร คาถาท้ายพระสูตร (จีน สำนวนพระกุมารชีพ)",
+  "label_th": "จีน สำนวนพระกุมารชีพ อุปมา 6 อย่าง",
+  "created": "2026-12",
+  "provenance": {
+    "ai_composed": false,
+    "tool": "ตัวจีนพิมพ์จากความจำ (ไทโช 235) คำอ่านไทยถอดเสียงด้วยมือ",
+    "source_url": "https://en.wikipedia.org/wiki/Diamond_Sutra",
+    "derived_from": null,
+    "review": {
+      "status": "unreviewed",
+      "reviewed_by": null,
+      "note": "ตัวจีนยังไม่ได้เทียบกับฉบับไทโชทีละตัว คำอ่านไทยถอดเสียงจีนกลางโดยประมาณ ยังไม่ได้เทียบกับหนังสือสวดมนต์ของวัด วัดจีนนิกายและอนัมนิกายอ่านตามสำเนียงของวัด"
+    },
+    "translation": {
+      "th": {
+        "by": "Claude (AI)",
+        "added": "2026-12",
+        "note": "คำแปลเรียบเรียงใหม่แบบย่อ ยังไม่ผ่านการตรวจทาน"
+      }
+    },
+    "changelog": []
+  },
+  "arrangement": [
+    "gatha"
+  ],
+  "sections": [
+    {
+      "id": "gatha",
+      "kind": "verse",
+      "title_th": "คาถาท้ายพระสูตร (อุปมา 6 อย่าง)",
+      "lines": [
+        {
+          "original": "一切有為法",
+          "pali_thai": "อีเชี่ย โหย่วเหวย ฝ่า",
+          "pali_roman": "yīqiè yǒuwéi fǎ",
+          "translation": {
+            "th": "สิ่งที่ถูกปรุงแต่งทั้งปวง"
+          }
+        },
+        {
+          "original": "如夢幻泡影",
+          "pali_thai": "หรู เมิ่ง ฮ่วน เผ้า อิ่ง",
+          "pali_roman": "rú mèng huàn pào yǐng",
+          "translation": {
+            "th": "ดุจความฝัน มายา ฟองน้ำ และเงา"
+          }
+        },
+        {
+          "original": "如露亦如電",
+          "pali_thai": "หรู ลู่ อี้ หรู เตี้ยน",
+          "pali_roman": "rú lù yì rú diàn",
+          "translation": {
+            "th": "ดุจน้ำค้าง และดุจสายฟ้า"
+          }
+        },
+        {
+          "original": "應作如是觀",
+          "pali_thai": "อิง จั้ว หรู ซื่อ กวน",
+          "pali_roman": "yīng zuò rú shì guān",
+          "translation": {
+            "th": "พึงพิจารณาเห็นอย่างนี้"
+          }
+        }
+      ]
+    }
+  ],
+  "audio": []
+}

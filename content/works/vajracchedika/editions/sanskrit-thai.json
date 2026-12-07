@@ -1,0 +1,67 @@
+{
+  "id": "sanskrit-thai",
+  "title_th": "วัชรสูตร คาถาท้ายพระสูตร (สันสกฤต)",
+  "label_th": "สันสกฤต อุปมา 9 อย่าง",
+  "created": "2026-12",
+  "provenance": {
+    "ai_composed": false,
+    "tool": "ตัวบทสันสกฤตอักษรโรมัน ปริวรรตเป็นคำอ่านไทยด้วยโปรแกรม tools/pali_thai.py (โหมดสันสกฤต)",
+    "source_url": "https://msp1.pages.dev/References/Buddhism/Sutras/Diamond-Cutter-Sutra",
+    "derived_from": null,
+    "review": {
+      "status": "unreviewed",
+      "reviewed_by": null,
+      "note": "ตัวบทพิมพ์จากความจำแล้วเทียบกับหน้าอ้างอิง ตรงกัน หน้าอ้างอิงเป็นเว็บทั่วไป ยังไม่ได้เทียบกับฉบับชำระทางวิชาการ คำอ่านไทยเป็นการถอดเสียงสันสกฤตตามหลักของคลังนี้ ไม่ใช่เสียงที่วัดจีน เวียดนาม ญี่ปุ่น หรือทิเบตใช้สวดจริง ขีดคั่นคำสมาสในอักษรโรมันแสดงเป็นเว้นวรรคเพื่อให้อ่านง่าย"
+    },
+    "translation": {
+      "th": {
+        "by": "Claude (AI)",
+        "added": "2026-12",
+        "note": "คำแปลเรียบเรียงใหม่แบบย่อ ยังไม่ผ่านการตรวจทาน"
+      }
+    },
+    "changelog": []
+  },
+  "arrangement": [
+    "gatha"
+  ],
+  "sections": [
+    {
+      "id": "gatha",
+      "kind": "verse",
+      "title_th": "คาถาท้ายพระสูตร (อุปมา 9 อย่าง)",
+      "lines": [
+        {
+          "pali_thai": "ตาระกา ติมิรัม ทีโป",
+          "pali_roman": "tārakā timiraṁ dīpo",
+          "translation": {
+            "th": "ดุจดวงดาว ตาที่ฝ้าฟาง ดวงประทีป"
+          }
+        },
+        {
+          "pali_thai": "มายาวัศยายะ พุทพุทัม",
+          "pali_roman": "māyāvaśyāya-budbudam",
+          "translation": {
+            "th": "มายากล น้ำค้าง ฟองน้ำ"
+          }
+        },
+        {
+          "pali_thai": "ส๎วัปนัม วิทยุท อัภรัม จะ",
+          "pali_roman": "svapnaṁ vidyud abhraṁ ca",
+          "translation": {
+            "th": "ความฝัน สายฟ้า และเมฆ"
+          },
+          "note_th": "ฉบับชำระบางฉบับใช้ supinaṁ แทน svapnaṁ ความหมายเดียวกัน"
+        },
+        {
+          "pali_thai": "เอวัม ท๎รัษฏะว๎ยัม สังส๎กฤตัม",
+          "pali_roman": "evaṁ draṣṭavyaṁ saṁskṛtam",
+          "translation": {
+            "th": "พึงเห็นสิ่งที่ถูกปรุงแต่งทั้งหลายอย่างนี้"
+          }
+        }
+      ]
+    }
+  ],
+  "audio": []
+}

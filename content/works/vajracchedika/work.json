@@ -1,0 +1,72 @@
+{
+  "id": "vajracchedika",
+  "title_th": "วัชรสูตร (พระสูตรเพชร): คาถาท้ายพระสูตร",
+  "aliases_th": [
+    "พระสูตรเพชร",
+    "วัชรเฉทิกปรัชญาปารมิตาสูตร",
+    "กิมกังเก็ง",
+    "จินกังจิง",
+    "金剛經",
+    "Diamond Sutra"
+  ],
+  "kind": "verse",
+  "language": "sa",
+  "categories": [
+    "mahayana",
+    "emptiness",
+    "disciples"
+  ],
+  "group": "other_traditions",
+  "description_th": "คาถาสรุปท้ายวัชรเฉทิกปรัชญาปารมิตาสูตร เปรียบสิ่งปรุงแต่งทั้งปวงเหมือนความฝัน ฟองน้ำ น้ำค้าง และสายฟ้า คลังนี้มีเฉพาะคาถานี้ ไม่ใช่พระสูตรทั้งเรื่อง",
+  "default_edition": "sanskrit-thai",
+  "editions": [
+    "sanskrit-thai",
+    "chinese-kumarajiva"
+  ],
+  "text_status": "available",
+  "composition": {
+    "canon_status": "other_canon",
+    "certainty": "unsettled",
+    "sort_be": 944,
+    "year_from_be": 944,
+    "year_to_be": 945,
+    "period_th": "สำนวนจีนฉบับแรกของพระกุมารชีพ ราว พ.ศ. 944–945 ต้นฉบับสันสกฤตเก่ากว่านั้น ปีแต่งไม่แน่ชัด",
+    "place_th": "อินเดีย (ต้นฉบับสันสกฤต) แปลจีนที่ฉางอาน",
+    "author_th": "ไม่ปรากฏ ผู้แปลจีน: พระกุมารชีพ",
+    "summary_th": "วัชรเฉทิกปรัชญาปารมิตาสูตรเป็นพระสูตรกลุ่มปรัชญาปารมิตาเช่นเดียวกับหัวใจพระสูตร เป็นบทสนทนาระหว่างพระพุทธเจ้ากับพระสุภูติ และเด่นเป็นพิเศษในนิกายเซน ปีที่แต่งต้นฉบับสันสกฤตยังไม่แน่ชัด มีผู้เสนอทั้งคริสต์ศตวรรษที่ 2 และที่ 5 สำนวนจีนฉบับแรกเป็นของพระกุมารชีพ แหล่งส่วนใหญ่ให้ปี ค.ศ. 401 บางแหล่งให้ 402 ฉบับพิมพ์ที่พบในถ้ำตุนหวง ลงวันที่ 11 พฤษภาคม ค.ศ. 868 (พ.ศ. 1411) หอสมุดบริติชถือเป็นหนังสือพิมพ์ที่ระบุวันที่ซึ่งเก่าที่สุด คาถาท้ายพระสูตรฉบับสันสกฤตมีอุปมา 9 อย่าง ส่วนสำนวนพระกุมารชีพที่สวดกันในเอเชียตะวันออกมี 6 อย่าง",
+    "sources": [
+      {
+        "title": "Diamond Sutra (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Diamond_Sutra"
+      },
+      {
+        "title": "Buddhist texts: The Diamond Sūtra (International Dunhuang Programme, British Library)",
+        "url": "https://idp.bl.uk/exhibition/buddhism-on-the-silk-roads/articles/buddhism-on-the-ground/buddhist-texts-the-diamond-sutra"
+      },
+      {
+        "title": "คาถาท้ายพระสูตรฉบับสันสกฤต (Diamond Cutter Sutra)",
+        "url": "https://msp1.pages.dev/References/Buddhism/Sutras/Diamond-Cutter-Sutra"
+      }
+    ],
+    "related_works": [
+      "prajnaparamita-hrdaya",
+      "asiti-mahasavaka"
+    ],
+    "traditions": [
+      "mahayana"
+    ],
+    "sort_note_th": "ตำแหน่งบนเส้นเวลาอิงปีของสำนวนจีนฉบับแรก",
+    "hypotheses": [
+      {
+        "label_th": "ต้นฉบับสันสกฤต: มีผู้เสนอคริสต์ศตวรรษที่ 2",
+        "year_from_be": 644,
+        "year_to_be": 743
+      },
+      {
+        "label_th": "ต้นฉบับสันสกฤต: มีผู้เสนอคริสต์ศตวรรษที่ 5",
+        "year_from_be": 944,
+        "year_to_be": 1043
+      }
+    ]
+  }
+}
