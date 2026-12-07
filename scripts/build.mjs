@@ -108,6 +108,12 @@ for (const workId of readdirSync(worksDir).sort()) {
 }
 
 const workIds = new Set(works.map((w) => w.work.id));
+// ค่าตั้งของเว็บ: บทที่เปิดเป็นค่าเริ่มต้น
+const site = existsSync(join(contentDir, "site.json")) ? readJson(join(contentDir, "site.json")) : {};
+if (site.default_work && !workIds.has(site.default_work)) err("site.json", `default_work ไม่มีในคลัง: ${site.default_work}`);
+// เรียงรายการบทสวดตามชื่อไทย (ก–ฮ) ให้หาในรายการเลือกได้ง่าย
+const thai = new Intl.Collator("th");
+works.sort((a, b) => thai.compare(a.work.title_th, b.work.title_th));
 for (const { work } of works) {
   for (const r of work.composition?.related_works ?? []) {
     if (!workIds.has(r)) err(`works/${work.id}`, `related_works อ้างบทที่ไม่มี: ${r}`);
@@ -189,6 +195,7 @@ const edSummary = (workId, e) => ({
 write("index.json", {
   api_version: 1,
   generated_at: new Date().toISOString(),
+  default_work: site.default_work ?? null,
   disciples_url: `${API}/disciples.json`,
   timeline_url: `${API}/timeline.json`,
   books_url: `${API}/books.json`,

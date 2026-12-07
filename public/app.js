@@ -81,10 +81,15 @@ function toggleBeat(mode) {
 // ---------- โหลดข้อมูล ----------
 async function init() {
   const index = await getJson(`${API}/index.json`);
+  // รายการเลือก: แบ่งกลุ่มตามสถานะเนื้อบท ในแต่ละกลุ่มเรียงตามชื่อ (API เรียง ก–ฮ มาแล้ว)
+  const groups = [["available", "มีเนื้อบท"], ["in_books", "มีในหนังสือสวดมนต์"], ["pending", "ยังไม่มีเนื้อบท"]];
   $("work").replaceChildren(
-    ...index.works.map((w) =>
-      el("option", { value: w.id, text: w.title_th + PENDING_LABEL[w.text_status] }),
-    ),
+    ...groups
+      .map(([status, label]) => [label, index.works.filter((w) => w.text_status === status)])
+      .filter(([, list]) => list.length)
+      .map(([label, list]) =>
+        el("optgroup", { label: `${label} (${list.length})` }, list.map((w) => el("option", { value: w.id, text: w.title_th }))),
+      ),
   );
   $("work").onchange = () => loadWork($("work").value);
   $("edition").onchange = () => loadEdition($("edition").value);
@@ -93,7 +98,7 @@ async function init() {
   state.bookId = params.get("book");
   const first = index.works.some((w) => w.id === params.get("work"))
     ? params.get("work")
-    : (index.works.find((w) => w.text_status === "available") ?? index.works[0])?.id;
+    : (index.works.find((w) => w.id === index.default_work) ?? index.works.find((w) => w.text_status === "available") ?? index.works[0])?.id;
   if (!first) return $("panel-chant").replaceChildren(el("p", { text: "ยังไม่มีบทสวดในคลัง" }));
   $("work").value = first;
   await loadWork(first, params.get("edition"));
@@ -546,7 +551,8 @@ async function renderBooks() {
 function renderStudio() {
   const { ed, work } = state;
   const root = $("panel-studio");
-  const related = (work.composition.related_works ?? []).map((id) => [...$("work").options].find((o) => o.value === id)).filter(Boolean);
+  const related = (work.composition.related_works ?? []).map((id) => [...$("work").options].find((o) => o.value === id)).filter(Boolean)
+    .sort((a, b) => a.textContent.localeCompare(b.textContent, "th"));
   root.replaceChildren(
     compositionCard("ประวัติการแต่ง", work.composition,
       related.length > 0 && el("div", { class: "row" },
