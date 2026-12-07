@@ -1,0 +1,35 @@
+{
+  "id": "jayasiddhi-gatha",
+  "title_th": "ชยสิทธิคาถา",
+  "kind": "chant",
+  "language": "th",
+  "categories": [
+    "buddha_history",
+    "thai_verse"
+  ],
+  "description_th": "บทพาหุงตอนต้นที่แปลเป็นฉันท์ภาษาไทยสำหรับสวดทำนองสรภัญญะ",
+  "composition": {
+    "canon_status": "post_canonical",
+    "certainty": "documented",
+    "sort_be": 2460,
+    "year_from_be": 2460,
+    "year_to_be": 2460,
+    "period_th": "พ.ศ. 2460 (รัชกาลที่ 6)",
+    "place_th": "สยาม",
+    "author_th": "พระบาทสมเด็จพระมงกุฎเกล้าเจ้าอยู่หัว",
+    "summary_th": "รัชกาลที่ 6 ทรงนำบทพาหุงตอนต้นมาแปลเป็นฉันท์ พระราชทานให้ทหารและประชาชนสวดในช่วงที่สยามเข้าร่วมสงครามโลกครั้งที่ 1 เป็นตัวอย่างของบทเดียวที่มีหลายฉบับข้ามยุค",
+    "sources": [
+      {
+        "title": "บทพุทธชัยมงคลคาถาและชยสิทธิคาถา (เดลินิวส์)",
+        "url": "https://www.dailynews.co.th/articles/4035105/"
+      }
+    ],
+    "related_works": [
+      "bahum"
+    ]
+  },
+  "text_status": "pending",
+  "text_note_th": "ยังไม่ได้นำเนื้อบทเข้าระบบ รอเลือกฉบับอ้างอิงที่ทีมเชื่อถือ (เช่น หนังสือสวดมนต์ฉบับที่ใช้อยู่) เพื่อไม่ให้ตัวบทคลาดเคลื่อน",
+  "default_edition": null,
+  "editions": []
+}

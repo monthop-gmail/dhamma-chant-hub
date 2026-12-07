@@ -1,0 +1,44 @@
+{
+  "id": "paritta",
+  "title_th": "พระปริตร (7 ตำนาน และ 12 ตำนาน)",
+  "kind": "paritta",
+  "language": "pi",
+  "categories": [
+    "paritta",
+    "protection"
+  ],
+  "description_th": "ชุดบทสวดคุ้มครองที่คัดจากพระไตรปิฎก พร้อมบทร้อยกรองที่แต่งเพิ่มภายหลัง",
+  "composition": {
+    "canon_status": "canonical_compiled",
+    "certainty": "unverified",
+    "sort_be": 950,
+    "year_from_be": null,
+    "year_to_be": null,
+    "period_th": "ลังกา หลังพุทธกาล ปีที่จัดเป็นชุดยังไม่ได้ตรวจแหล่ง",
+    "place_th": "ลังกา แล้วแพร่มาไทย",
+    "author_th": "พระเถระชาวลังกา ไม่ปรากฏนาม",
+    "summary_th": "การสวดพระปริตรมีมาตั้งแต่ยุคต้น ต่อมาพระเถระลังกาคัดพระสูตรมารวมเป็นชุด ไทยเรียก 7 ตำนาน (จุลราชปริตร) และ 12 ตำนาน (มหาราชปริตร) มีบทร้อยกรองที่แต่งเพิ่มภายหลังรวมอยู่ด้วย คัมภีร์สมันตปาสาทิการะบุพระปริตรไว้ 6 บท",
+    "sources": [
+      {
+        "title": "บทสวด 7 ตำนาน (ไทยรัฐ)",
+        "url": "https://www.thairath.co.th/horoscope/belief/2820064"
+      },
+      {
+        "title": "การศึกษาการเจริญพระพุทธมนต์ 12 ตำนาน (วารสาร มจร พุทธศาสตร์ปริทรรศน์)",
+        "url": "https://so06.tci-thaijo.org/index.php/jmb/article/download/273771/184716/1145772"
+      },
+      {
+        "title": "Paritta (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Paritta"
+      }
+    ],
+    "sort_note_th": "ตำแหน่งบนเส้นเวลาเป็นค่าประมาณเพื่อเรียงลำดับเท่านั้น",
+    "related_works": [
+      "mangala-ratana-metta"
+    ]
+  },
+  "text_status": "pending",
+  "text_note_th": "ยังไม่ได้นำเนื้อบทเข้าระบบ รอเลือกฉบับอ้างอิงที่ทีมเชื่อถือ (เช่น หนังสือสวดมนต์ฉบับที่ใช้อยู่) เพื่อไม่ให้ตัวบทคลาดเคลื่อน",
+  "default_edition": null,
+  "editions": []
+}

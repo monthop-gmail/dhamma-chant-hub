@@ -16,7 +16,7 @@
       <p>ศึกษาพุทธศาสนาผ่านบทสวด · <a href="/api/v1/index.json">ข้อมูลเปิด (API)</a></p>
       <div class="controls">
         <label>บทสวด <select id="work"></select></label>
-        <label>ฉบับ <select id="edition"></select></label>
+        <label id="edition-wrap">ฉบับ <select id="edition"></select></label>
       </div>
     </div>
     <nav class="tabs wrap" id="tabs" role="tablist"></nav>
@@ -26,6 +26,7 @@
     <section id="panel-chant" class="panel"></section>
     <section id="panel-directory" class="panel" hidden></section>
     <section id="panel-studio" class="panel" hidden></section>
+    <section id="panel-timeline" class="panel" hidden></section>
   </main>
   <footer>dhamma-chant-hub · แต่ละฉบับระบุที่มาและสถานะการตรวจทานไว้</footer>
   <script src="/app.js" type="module"></script>

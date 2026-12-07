@@ -13,5 +13,22 @@
   "editions": [
     "6908-gemini",
     "6912-vertex"
-  ]
+  ],
+  "text_status": "available",
+  "composition": {
+    "canon_status": "modern",
+    "certainty": "documented",
+    "sort_be": 2569,
+    "year_from_be": 2569,
+    "year_to_be": 2569,
+    "period_th": "พ.ศ. 2569",
+    "place_th": "ไทย",
+    "author_th": "แต่งด้วย AI (Gemini) แล้วตรวจแก้ด้วย AI อีกรอบ",
+    "summary_th": "บทสวดกึ่งเพลงระลึกถึงพระมหาสาวก 80 องค์ ฉบับแรกแต่งเมื่อ ส.ค. 2569 ฉบับตรวจแก้เมื่อ ธ.ค. 2569 ไม่ใช่บทสวดโบราณ",
+    "sources": [],
+    "related_works": [
+      "jinapanjara",
+      "thera-therigatha"
+    ]
+  }
 }

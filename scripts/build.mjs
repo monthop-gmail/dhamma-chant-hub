@@ -14,6 +14,8 @@ const errors = [];
 const err = (where, msg) => errors.push(`${where}: ${msg}`);
 const readJson = (p) => JSON.parse(readFileSync(p, "utf8"));
 const ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+const CANON_STATUS = ["canonical", "canonical_compiled", "post_canonical", "modern"];
+const CERTAINTY = ["documented", "hypothesis", "unsettled", "unverified"];
 
 // ---- ทำเนียบพระสาวก ----
 const disciplesDoc = readJson(join(contentDir, "disciples.json"));
@@ -35,7 +37,23 @@ for (const workId of readdirSync(worksDir).sort()) {
   const W = `works/${workId}`;
   if (work.id !== workId) err(W, `id (${work.id}) ไม่ตรงกับชื่อโฟลเดอร์`);
   if (!work.title_th) err(W, "ไม่มี title_th");
-  if (!work.editions?.includes(work.default_edition)) err(W, "default_edition ไม่อยู่ใน editions");
+  work.editions ??= [];
+  if (work.editions.length) {
+    if (!work.editions.includes(work.default_edition)) err(W, "default_edition ไม่อยู่ใน editions");
+  } else if (work.text_status !== "pending") {
+    err(W, "บทที่ยังไม่มีฉบับต้องระบุ text_status: \"pending\"");
+  }
+  // ประวัติการแต่งของตัวบท (ต่างจาก provenance ของฉบับ)
+  const c = work.composition;
+  if (!c) err(W, "ไม่มี composition");
+  else {
+    if (!CANON_STATUS.includes(c.canon_status)) err(W, `composition.canon_status ไม่ถูกต้อง: ${c.canon_status}`);
+    if (!CERTAINTY.includes(c.certainty)) err(W, `composition.certainty ไม่ถูกต้อง: ${c.certainty}`);
+    if (typeof c.sort_be !== "number") err(W, "composition.sort_be ต้องเป็นตัวเลข (พ.ศ. สำหรับเรียงลำดับ)");
+    if (!c.period_th || !c.summary_th) err(W, "composition ต้องมี period_th และ summary_th");
+    if (c.year_from_be != null && c.year_to_be != null && c.year_from_be > c.year_to_be) err(W, "composition: year_from_be มากกว่า year_to_be");
+    for (const s of c.sources ?? []) if (!s.title || !/^https?:\/\//.test(s.url ?? "")) err(W, `composition.sources ไม่ครบ: ${s.title}`);
+  }
 
   const editions = [];
   for (const edId of work.editions ?? []) {
@@ -89,6 +107,13 @@ for (const workId of readdirSync(worksDir).sort()) {
   works.push({ work, editions });
 }
 
+const workIds = new Set(works.map((w) => w.work.id));
+for (const { work } of works) {
+  for (const r of work.composition?.related_works ?? []) {
+    if (!workIds.has(r)) err(`works/${work.id}`, `related_works อ้างบทที่ไม่มี: ${r}`);
+  }
+}
+
 if (errors.length) {
   console.error(`พบข้อผิดพลาด ${errors.length} จุด:\n- ` + errors.join("\n- "));
   process.exit(1);
@@ -128,14 +153,36 @@ write("index.json", {
     title_th: work.title_th,
     kind: work.kind,
     categories: work.categories ?? [],
-    default_edition: work.default_edition,
+    default_edition: work.default_edition ?? null,
     edition_count: editions.length,
+    text_status: editions.length ? "available" : "pending",
+    period_th: work.composition.period_th,
+    canon_status: work.composition.canon_status,
     url: `${API}/works/${work.id}.json`,
   })),
 });
 write("disciples.json", disciplesDoc);
+// เส้นเวลา: เรียงบทสวดตามสมัยที่แต่งหรือรวบรวม
+write("timeline.json", {
+  note_th: "เรียงตาม composition.sort_be บทที่ระบุปีไม่ได้ใช้ค่าประมาณเพื่อจัดลำดับเท่านั้น",
+  works: works
+    .map(({ work, editions }) => ({
+      id: work.id,
+      title_th: work.title_th,
+      description_th: work.description_th ?? null,
+      text_status: editions.length ? "available" : "pending",
+      edition_count: editions.length,
+      composition: work.composition,
+      url: `${API}/works/${work.id}.json`,
+    }))
+    .sort((a, b) => a.composition.sort_be - b.composition.sort_be),
+});
 for (const { work, editions } of works) {
-  write(`works/${work.id}.json`, { ...work, editions: editions.map((e) => edSummary(work.id, e)) });
+  write(`works/${work.id}.json`, {
+    ...work,
+    text_status: editions.length ? "available" : "pending",
+    editions: editions.map((e) => edSummary(work.id, e)),
+  });
   for (const e of editions) write(`works/${work.id}/editions/${e.id}.json`, e);
 }
 console.log(`สร้าง API แล้ว: ${works.length} บท, ${works.reduce((n, w) => n + w.editions.length, 0)} ฉบับ → public/api/v1/`);

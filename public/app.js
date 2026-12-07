@@ -26,9 +26,21 @@ const MODE_BY_TAG = {
   walking_meditation: { sound: "wood", soundLabel: "เกราะไม้" },
   sitting_meditation: { sound: "bowl", soundLabel: "ขันทิเบต", every: 4, dim: true, mindBell: true },
 };
+const CANON_LABEL = {
+  canonical: "อยู่ในพระไตรปิฎก",
+  canonical_compiled: "คัดจากพระไตรปิฎกมาเรียบเรียง",
+  post_canonical: "แต่งขึ้นภายหลัง",
+  modern: "แต่งร่วมสมัย",
+};
+const CERTAINTY_LABEL = {
+  documented: "มีหลักฐาน",
+  hypothesis: "ข้อสันนิษฐาน",
+  unsettled: "ยังไม่ยุติ",
+  unverified: "ยังไม่ได้ตรวจแหล่ง",
+};
 const SECTION_TAG = { intro: "Intro", verse: "Verse", chorus: "Chorus", bridge: "Bridge", outro: "Outro" };
 
-const state = { work: null, ed: null, tab: "chant", mode: null, filter: "all", query: "" };
+const state = { work: null, ed: null, tab: "chant", mode: null, filter: "all", query: "", timeline: null };
 
 // ---------- เสียงให้จังหวะ (สังเคราะห์ในเบราว์เซอร์ ไม่ใช้ไฟล์เสียง) ----------
 let audioCtx = null;
@@ -67,11 +79,18 @@ function toggleBeat(mode) {
 // ---------- โหลดข้อมูล ----------
 async function init() {
   const index = await getJson(`${API}/index.json`);
-  $("work").replaceChildren(...index.works.map((w) => el("option", { value: w.id, text: w.title_th })));
+  $("work").replaceChildren(
+    ...index.works.map((w) =>
+      el("option", { value: w.id, text: w.title_th + (w.text_status === "pending" ? " (ยังไม่มีเนื้อบท)" : "") }),
+    ),
+  );
   $("work").onchange = () => loadWork($("work").value);
   $("edition").onchange = () => loadEdition($("edition").value);
   const params = new URLSearchParams(location.search);
-  const first = index.works.some((w) => w.id === params.get("work")) ? params.get("work") : index.works[0]?.id;
+  if (params.get("view") === "timeline") state.tab = "timeline";
+  const first = index.works.some((w) => w.id === params.get("work"))
+    ? params.get("work")
+    : (index.works.find((w) => w.text_status === "available") ?? index.works[0])?.id;
   if (!first) return $("panel-chant").replaceChildren(el("p", { text: "ยังไม่มีบทสวดในคลัง" }));
   $("work").value = first;
   await loadWork(first, params.get("edition"));
@@ -79,6 +98,15 @@ async function init() {
 
 async function loadWork(id, editionId) {
   state.work = await getJson(`${API}/works/${id}.json`);
+  $("edition-wrap").hidden = !state.work.editions.length;
+  if (!state.work.editions.length) {
+    // บทที่ยังไม่มีเนื้อบท: แสดงเฉพาะประวัติการแต่งและเส้นเวลา
+    stopBeat();
+    state.ed = null;
+    if (state.tab !== "timeline") state.tab = "studio";
+    history.replaceState(null, "", `?work=${id}`);
+    return render();
+  }
   $("edition").replaceChildren(
     ...state.work.editions.map((e) => el("option", { value: e.id, text: e.label_th ?? e.id })),
   );
@@ -118,9 +146,10 @@ async function loadEdition(id) {
 function render() {
   const { ed } = state;
   const tabs = [
-    ["chant", "บทสวด"],
-    ed.people.length && ["directory", `ทำเนียบ (${ed.people.length})`],
-    ["studio", "ที่มาและ Prompt"],
+    ed && ["chant", "บทสวด"],
+    ed?.people.length && ["directory", `ทำเนียบ (${ed.people.length})`],
+    ["studio", "ประวัติและที่มา"],
+    ["timeline", "ลำดับเวลา"],
   ].filter(Boolean);
   $("tabs").replaceChildren(
     ...tabs.map(([key, label]) =>
@@ -130,12 +159,23 @@ function render() {
       }),
     ),
   );
-  for (const key of ["chant", "directory", "studio"]) $(`panel-${key}`).hidden = state.tab !== key;
+  for (const key of ["chant", "directory", "studio", "timeline"]) $(`panel-${key}`).hidden = state.tab !== key;
+  renderTimeline();
+  if (!ed) {
+    document.body.classList.remove("dim");
+    $("notice").replaceChildren(
+      el("div", { class: "notice", hidden: state.tab === "timeline" },
+        el("strong", { text: state.work.title_th }),
+        ` — ${state.work.text_note_th ?? "ยังไม่มีเนื้อบทในระบบ"}`,
+      ),
+    );
+    return renderStudio();
+  }
 
   const p = ed.provenance;
   const reviewed = p.review.status === "reviewed";
   $("notice").replaceChildren(
-    el("div", { class: "notice" },
+    el("div", { class: "notice", hidden: state.tab === "timeline" },
       el("strong", { text: ed.title_th }),
       ` — ${p.ai_composed ? `แต่งด้วย AI (${p.tool}) ไม่ใช่บทสวดโบราณ` : `ที่มา: ${p.tool ?? "-"}`} · ` +
       (reviewed ? `ตรวจทานแล้วโดย ${p.review.reviewed_by}` : "ยังไม่ผ่านการตรวจทาน"),
@@ -338,11 +378,76 @@ function lyricsText(ed) {
     .join("\n\n");
 }
 
-function renderStudio() {
-  const { ed } = state;
-  const p = ed.provenance;
-  const root = $("panel-studio");
+function yearRange(c) {
+  if (c.year_from_be == null) return null;
+  return c.year_from_be === c.year_to_be ? `พ.ศ. ${c.year_from_be}` : `พ.ศ. ${c.year_from_be}–${c.year_to_be}`;
+}
+
+// การ์ดประวัติการแต่งของตัวบท ใช้ทั้งในแท็บประวัติและแท็บลำดับเวลา
+function compositionCard(title, c, extra) {
+  return el("div", { class: "card" },
+    el("h2", { text: title }),
+    el("div", { class: "row" },
+      el("span", { class: `tag canon-${c.canon_status}`, text: CANON_LABEL[c.canon_status] }),
+      el("span", { class: `tag cert-${c.certainty}`, text: CERTAINTY_LABEL[c.certainty] }),
+    ),
+    el("p", { class: "when", text: c.period_th }),
+    el("p", { text: c.summary_th }),
+    c.hypotheses?.length > 0 && el("ul", { class: "hyp" },
+      c.hypotheses.map((h) => el("li", { text: [h.label_th, yearRange(h)].filter(Boolean).join(" · ") })),
+    ),
+    el("p", { class: "hint", text: [c.place_th && `ที่แต่ง: ${c.place_th}`, c.author_th && `ผู้แต่ง: ${c.author_th}`].filter(Boolean).join(" · ") }),
+    c.sort_note_th && el("p", { class: "hint", text: c.sort_note_th }),
+    c.sources?.length > 0
+      ? el("p", { class: "hint" }, "แหล่งอ้างอิง: ",
+          c.sources.flatMap((s, i) => [i > 0 && " · ", el("a", { href: s.url, target: "_blank", rel: "noopener", text: s.title })]))
+      : c.certainty === "unverified" && el("p", { class: "hint", text: "ยังไม่มีแหล่งอ้างอิงในระบบ" }),
+    extra,
+  );
+}
+
+async function renderTimeline() {
+  const root = $("panel-timeline");
+  if (state.tab !== "timeline") return;
+  state.timeline ??= await getJson(`${API}/timeline.json`);
   root.replaceChildren(
+    el("p", { class: "hint", text: "เรียงบทสวดตามสมัยที่แต่งหรือรวบรวม จากเก่าไปใหม่ บทที่ระบุปีไม่ได้วางตามค่าประมาณ" }),
+    el("div", { class: "timeline" },
+      state.timeline.works.map((w) =>
+        compositionCard(w.title_th, w.composition,
+          el("div", { class: "row" },
+            el("button", {
+              class: w.text_status === "available" ? "primary" : null,
+              text: w.text_status === "available" ? "เปิดบทสวด" : "ดูประวัติ (ยังไม่มีเนื้อบท)",
+              onclick: () => {
+                state.tab = w.text_status === "available" ? "chant" : "studio";
+                $("work").value = w.id;
+                loadWork(w.id);
+                window.scrollTo(0, 0);
+              },
+            }),
+          ),
+        ),
+      ),
+    ),
+  );
+}
+
+function renderStudio() {
+  const { ed, work } = state;
+  const root = $("panel-studio");
+  const related = (work.composition.related_works ?? []).map((id) => [...$("work").options].find((o) => o.value === id)).filter(Boolean);
+  root.replaceChildren(
+    compositionCard("ประวัติการแต่ง", work.composition,
+      related.length > 0 && el("div", { class: "row" },
+        el("span", { class: "hint", text: "บทที่เกี่ยวข้อง:" }),
+        related.map((o) => el("button", { text: o.textContent, onclick: () => { $("work").value = o.value; loadWork(o.value); } })),
+      ),
+    ),
+  );
+  if (!ed) return;
+  const p = ed.provenance;
+  root.append(
     el("div", { class: "card" },
       el("h2", { text: "ที่มาของฉบับนี้" }),
       el("div", {}, `เครื่องมือ: ${p.tool ?? "-"} · สร้างเมื่อ ${ed.created ?? "-"}` + (p.derived_from ? ` · แก้จากฉบับ ${p.derived_from}` : "")),

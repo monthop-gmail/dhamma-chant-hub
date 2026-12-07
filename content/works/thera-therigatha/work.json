@@ -1,0 +1,43 @@
+{
+  "id": "thera-therigatha",
+  "title_th": "เถรคาถา–เถรีคาถา",
+  "kind": "canonical_verse",
+  "language": "pi",
+  "categories": [
+    "disciples",
+    "tipitaka"
+  ],
+  "description_th": "คาถาของพระเถระและพระเถรีในขุททกนิกาย เหมาะคัดบางองค์มาคู่กับบทอสีติมหาสาวก",
+  "composition": {
+    "canon_status": "canonical",
+    "certainty": "hypothesis",
+    "sort_be": 150,
+    "year_from_be": 1,
+    "year_to_be": 300,
+    "period_th": "สมัยพุทธกาลถึงราว พ.ศ. 300 (สมัยพระเจ้าอโศก)",
+    "place_th": "อินเดีย",
+    "author_th": "พระเถระและพระเถรีหลายองค์ ผู้รวบรวมไม่ปรากฏนาม",
+    "summary_th": "นักวิชาการเห็นว่าคาถาชุดนี้ไม่ได้เกิดพร้อมกัน แต่ทยอยแต่งและรวบรวมต่อเนื่องราว 300 ปี บางคาถามีลักษณะภาษาและฉันทลักษณ์ที่ชี้ว่าแต่งช้าถึงสมัยพระเจ้าอโศก ก่อนจะปิดเป็นคัมภีร์ในพระไตรปิฎก",
+    "sources": [
+      {
+        "title": "Theragatha (Wikipedia อ้าง K.R. Norman)",
+        "url": "https://en.wikipedia.org/wiki/Theragatha"
+      },
+      {
+        "title": "Therīgāthā (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Ther%C4%ABg%C4%81th%C4%81"
+      },
+      {
+        "title": "Therigatha (Encyclopedia of Buddhism)",
+        "url": "https://encyclopediaofbuddhism.org/wiki/Therigatha"
+      }
+    ],
+    "related_works": [
+      "asiti-mahasavaka"
+    ]
+  },
+  "text_status": "pending",
+  "text_note_th": "ยังไม่ได้นำเนื้อบทเข้าระบบ รอเลือกฉบับอ้างอิงที่ทีมเชื่อถือ (เช่น หนังสือสวดมนต์ฉบับที่ใช้อยู่) เพื่อไม่ให้ตัวบทคลาดเคลื่อน",
+  "default_edition": null,
+  "editions": []
+}
