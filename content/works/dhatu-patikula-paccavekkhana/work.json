@@ -1,0 +1,50 @@
+{
+  "id": "dhatu-patikula-paccavekkhana",
+  "title_th": "ธาตุปฏิกูลปัจจเวกขณปาฐะ",
+  "aliases_th": [
+    "ธาตุปัจจเวกขณปาฐะ",
+    "ยะถาปัจจะยัง"
+  ],
+  "kind": "reflection",
+  "language": "pi",
+  "categories": [
+    "daily",
+    "contemplation",
+    "four_requisites"
+  ],
+  "description_th": "บทพิจารณาปัจจัย 4 (จีวร บิณฑบาต เสนาสนะ ยารักษาโรค) ว่าเป็นเพียงธาตุและเป็นของปฏิกูล นิยมสวดท้ายทำวัตรเช้า คู่กับตังขณิกปัจจเวกขณปาฐะ บางเล่มเรียกสั้นว่า ธาตุปัจจเวกขณปาฐะ",
+  "default_edition": "common-thai",
+  "editions": [
+    "common-thai"
+  ],
+  "text_status": "available",
+  "composition": {
+    "canon_status": "post_canonical",
+    "certainty": "unverified",
+    "sort_be": 1000,
+    "year_from_be": null,
+    "year_to_be": null,
+    "period_th": "หลังพุทธกาล ผู้เรียบเรียงและสมัยยังไม่ได้ตรวจแหล่ง",
+    "place_th": "ยังไม่ทราบ พบในหนังสือสวดมนต์สายไทยหลายสำนัก",
+    "author_th": "ไม่ปรากฏนาม",
+    "summary_th": "ถ้อยคำบทนี้ไม่ใช่พุทธพจน์โดยตรง ต่างจากตังขณิกปัจจเวกขณปาฐะที่มาจากพระสูตร เนื้อหาเป็นการพิจารณาปัจจัย 4 สองแง่ คือเป็นเพียงธาตุ และเป็นของปฏิกูลเมื่อมาถึงกาย ซึ่งเข้าใจกันว่าเป็นแนวอธิบายชั้นอรรถกถา (คัมภีร์วิสุทธิมรรคเรียบเรียงราวพุทธศตวรรษที่ 10) แต่ยังไม่พบแหล่งที่ยืนยันว่าใครเรียบเรียงเป็นบทสวดและเมื่อใด ปัจจุบันพบในหนังสือทำวัตรแปลและหนังสือสวดมนต์ของวัดไทยทั้งในและต่างประเทศ",
+    "sort_note_th": "ตำแหน่งบนเส้นเวลาอิงสมัยคัมภีร์วิสุทธิมรรค เป็นค่าประมาณเพื่อเรียงลำดับเท่านั้น",
+    "sources": [
+      {
+        "title": "ประมวลบทนิยมสวดท้ายทำวัตรเช้า (กัลยาณมิตร)",
+        "url": "https://kalyanamitra.org/th/article_detail.php?i=17392"
+      },
+      {
+        "title": "บทสวดทำวัตรเช้าแปล (มจร)",
+        "url": "http://pbs.mcu.ac.th/wp-content/uploads/2016/03/0007_%E0%B8%9A%E0%B8%97%E0%B8%AA%E0%B8%A7%E0%B8%94%E0%B8%97%E0%B8%B3%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%A3%E0%B9%80%E0%B8%8A%E0%B9%89%E0%B8%B2-%E0%B9%81%E0%B8%9B%E0%B8%A5.pdf"
+      },
+      {
+        "title": "Wat Palelai Chanting Book (อักษรโรมัน)",
+        "url": "https://static1.squarespace.com/static/5aa47c3bd274cbde866fd58c/t/5ea1a92c37833601d4811bf9/1587796698972/Wat+Palelai+Chanting+Book.pdf"
+      }
+    ],
+    "related_works": [
+      "tham-wat"
+    ]
+  }
+}
