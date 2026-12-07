@@ -40,7 +40,9 @@ const CERTAINTY_LABEL = {
 };
 const SECTION_TAG = { intro: "Intro", verse: "Verse", chorus: "Chorus", bridge: "Bridge", outro: "Outro" };
 
-const state = { work: null, ed: null, tab: "chant", mode: null, filter: "all", query: "", timeline: null };
+const state = { work: null, ed: null, tab: "chant", mode: null, filter: "all", query: "", timeline: null, books: null, book: null, jump: null };
+const GLOBAL_TABS = ["timeline", "books"];
+const PENDING_LABEL = { pending: " (ยังไม่มีเนื้อบท)", in_books: " (มีในหนังสือ)", available: "" };
 
 // ---------- เสียงให้จังหวะ (สังเคราะห์ในเบราว์เซอร์ ไม่ใช้ไฟล์เสียง) ----------
 let audioCtx = null;
@@ -81,13 +83,14 @@ async function init() {
   const index = await getJson(`${API}/index.json`);
   $("work").replaceChildren(
     ...index.works.map((w) =>
-      el("option", { value: w.id, text: w.title_th + (w.text_status === "pending" ? " (ยังไม่มีเนื้อบท)" : "") }),
+      el("option", { value: w.id, text: w.title_th + PENDING_LABEL[w.text_status] }),
     ),
   );
   $("work").onchange = () => loadWork($("work").value);
   $("edition").onchange = () => loadEdition($("edition").value);
   const params = new URLSearchParams(location.search);
-  if (params.get("view") === "timeline") state.tab = "timeline";
+  if (GLOBAL_TABS.includes(params.get("view"))) state.tab = params.get("view");
+  state.bookId = params.get("book");
   const first = index.works.some((w) => w.id === params.get("work"))
     ? params.get("work")
     : (index.works.find((w) => w.text_status === "available") ?? index.works[0])?.id;
@@ -103,7 +106,7 @@ async function loadWork(id, editionId) {
     // บทที่ยังไม่มีเนื้อบท: แสดงเฉพาะประวัติการแต่งและเส้นเวลา
     stopBeat();
     state.ed = null;
-    if (state.tab !== "timeline") state.tab = "studio";
+    if (!GLOBAL_TABS.includes(state.tab)) state.tab = "studio";
     history.replaceState(null, "", `?work=${id}`);
     return render();
   }
@@ -150,7 +153,10 @@ function render() {
     ed?.people.length && ["directory", `ทำเนียบ (${ed.people.length})`],
     ["studio", "ประวัติและที่มา"],
     ["timeline", "ลำดับเวลา"],
+    ["books", "หนังสือสวดมนต์"],
   ].filter(Boolean);
+  const isGlobal = GLOBAL_TABS.includes(state.tab);
+  $("controls").hidden = isGlobal;
   $("tabs").replaceChildren(
     ...tabs.map(([key, label]) =>
       el("button", {
@@ -159,14 +165,17 @@ function render() {
       }),
     ),
   );
-  for (const key of ["chant", "directory", "studio", "timeline"]) $(`panel-${key}`).hidden = state.tab !== key;
+  for (const key of ["chant", "directory", "studio", "timeline", "books"]) $(`panel-${key}`).hidden = state.tab !== key;
   renderTimeline();
+  renderBooks();
   if (!ed) {
     document.body.classList.remove("dim");
     $("notice").replaceChildren(
-      el("div", { class: "notice", hidden: state.tab === "timeline" },
+      el("div", { class: "notice", hidden: isGlobal },
         el("strong", { text: state.work.title_th }),
-        ` — ${state.work.text_note_th ?? "ยังไม่มีเนื้อบทในระบบ"}`,
+        state.work.text_status === "in_books"
+          ? " — ยังไม่มีฉบับของบทนี้โดยตรง แต่มีตัวบทอยู่ในหนังสือสวดมนต์ ดูรายการด้านล่าง"
+          : ` — ${state.work.text_note_th ?? "ยังไม่มีเนื้อบทในระบบ"}`,
       ),
     );
     return renderStudio();
@@ -175,7 +184,7 @@ function render() {
   const p = ed.provenance;
   const reviewed = p.review.status === "reviewed";
   $("notice").replaceChildren(
-    el("div", { class: "notice", hidden: state.tab === "timeline" },
+    el("div", { class: "notice", hidden: isGlobal },
       el("strong", { text: ed.title_th }),
       ` — ${p.ai_composed ? `แต่งด้วย AI (${p.tool}) ไม่ใช่บทสวดโบราณ` : `ที่มา: ${p.tool ?? "-"}`} · ` +
       (reviewed ? `ตรวจทานแล้วโดย ${p.review.reviewed_by}` : "ยังไม่ผ่านการตรวจทาน"),
@@ -418,7 +427,7 @@ async function renderTimeline() {
           el("div", { class: "row" },
             el("button", {
               class: w.text_status === "available" ? "primary" : null,
-              text: w.text_status === "available" ? "เปิดบทสวด" : "ดูประวัติ (ยังไม่มีเนื้อบท)",
+              text: { available: "เปิดบทสวด", in_books: "ดูประวัติ (มีในหนังสือสวดมนต์)", pending: "ดูประวัติ (ยังไม่มีเนื้อบท)" }[w.text_status],
               onclick: () => {
                 state.tab = w.text_status === "available" ? "chant" : "studio";
                 $("work").value = w.id;
@@ -433,6 +442,92 @@ async function renderTimeline() {
   );
 }
 
+function openBook(bookId, jump) {
+  state.tab = "books";
+  state.bookId = bookId;
+  state.book = null;
+  state.jump = jump ?? null;
+  render();
+}
+
+function openWork(workId) {
+  state.tab = "studio";
+  $("work").value = workId;
+  loadWork(workId);
+  window.scrollTo(0, 0);
+}
+
+// หนังสือสวดมนต์: เลือกเล่ม แล้วแสดงทุกบทตามลำดับในเล่ม ให้เลื่อนสวดตามได้
+async function renderBooks() {
+  const root = $("panel-books");
+  if (state.tab !== "books") return;
+  state.books ??= (await getJson(`${API}/books.json`)).books;
+  if (!state.books.length) return root.replaceChildren(el("p", { class: "hint", text: "ยังไม่มีหนังสือสวดมนต์ในคลัง" }));
+  state.bookId = state.books.some((b) => b.id === state.bookId) ? state.bookId : state.books[0].id;
+  if (state.book?.id !== state.bookId) state.book = await getJson(`${API}/books/${state.bookId}.json`);
+  if (state.tab !== "books") return;
+  const book = state.book;
+  history.replaceState(null, "", `?view=books&book=${book.id}`);
+
+  const picker = el("select", { "aria-label": "หนังสือสวดมนต์", onchange: (e) => openBook(e.target.value) },
+    state.books.map((b) => el("option", { value: b.id, selected: b.id === book.id, text: [b.temple_th, b.title_th].filter(Boolean).join(" · ") })),
+  );
+  root.replaceChildren(
+    el("div", { class: "card" },
+      el("div", { class: "row" }, picker),
+      el("p", { class: "when", text: [book.temple_th, book.title_th].filter(Boolean).join(" · ") }),
+      book.temple_confirmed === false && el("div", { class: "note", text: book.temple_note_th ?? "ยังไม่ได้ยืนยันชื่อวัด" }),
+      el("p", { class: "hint", text: `มี ${book.item_count} บท นำเข้าเนื้อบทแล้ว ${book.text_count} บท` }),
+      book.source?.note_th && el("p", { class: "hint", text: book.source.note_th }),
+      el("div", { class: "row" },
+        book.parts.map((p) => el("button", { text: p.title_th, onclick: () => $(`part-${p.id}`).scrollIntoView({ behavior: "smooth" }) })),
+        toggleButton("ตัวใหญ่", "large", false),
+        toggleButton("เฉพาะบทที่มีเนื้อ", "only-text", false),
+      ),
+    ),
+  );
+  for (const part of book.parts) {
+    root.append(
+      el("h2", { class: "part", id: `part-${part.id}`, text: part.title_th }),
+      part.note_th && el("p", { class: "hint", text: part.note_th }),
+    );
+    for (const item of part.items) {
+      const w = item.work_info;
+      root.append(
+        el("div", { class: `card item${item.has_text ? "" : " no-text"}`, id: `item-${part.id}-${item.index}` },
+          el("h2", { text: [item.no && `${item.no}.`, item.title_th].filter(Boolean).join(" ") }),
+          item.purpose_th && el("p", { class: "hint", text: item.purpose_th }),
+          w
+            ? el("button", { class: "origin", onclick: () => openWork(w.id) },
+                el("span", { class: `tag canon-${w.canon_status}`, text: CANON_LABEL[w.canon_status] }),
+                el("span", { text: ` ${w.title_th} · ${w.period_th}` }),
+              )
+            : el("p", { class: "hint", text: "ยังไม่ได้จับคู่กับบทในคลัง จึงยังไม่มีประวัติ" }),
+          item.has_text
+            ? item.lines.map((line) =>
+                el("div", { class: "line" },
+                  el("div", { class: "pali" },
+                    line.prefix_th && el("span", { class: "cue", text: `${line.prefix_th} ` }),
+                    line.pali_thai,
+                    line.after_th && el("span", { class: "cue", text: ` ${line.after_th}` }),
+                  ),
+                  line.note_th && el("div", { class: "note", text: `หมายเหตุ: ${line.note_th}` }),
+                ),
+              )
+            : el("p", { class: "hint", text: "ยังไม่ได้นำเข้าเนื้อบท" }),
+        ),
+      );
+    }
+  }
+  if (state.jump) {
+    const target = $(`item-${state.jump}`);
+    state.jump = null;
+    target?.scrollIntoView({ block: "start" });
+    target?.classList.add("flash");
+    setTimeout(() => target?.classList.remove("flash"), 2500);
+  }
+}
+
 function renderStudio() {
   const { ed, work } = state;
   const root = $("panel-studio");
@@ -445,6 +540,22 @@ function renderStudio() {
       ),
     ),
   );
+  if (work.in_books?.length) {
+    root.append(
+      el("div", { class: "card" },
+        el("h2", { text: `พบในหนังสือสวดมนต์ (${work.in_books.length} รายการ)` }),
+        work.in_books.map((x) =>
+          el("button", { class: "person", onclick: () => openBook(x.book_id, `${x.part_id}-${x.index}`) },
+            el("span", { class: "no", text: x.no ?? "•" }),
+            el("span", { class: "who" },
+              el("strong", { text: x.title_th }),
+              el("small", { text: [x.temple_th, x.book_title_th, x.part_title_th, x.has_text ? "มีเนื้อบท" : "ยังไม่มีเนื้อบท"].filter(Boolean).join(" · ") }),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
   if (!ed) return;
   const p = ed.provenance;
   root.append(

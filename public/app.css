@@ -78,3 +78,11 @@ body.no-notes .note { display: none; }
 .timeline .card { position: relative; }
 .timeline .card::before { content: ""; position: absolute; left: -24px; top: 18px; width: 12px; height: 12px; border-radius: 50%; background: var(--brand); border: 2px solid var(--bg); }
 [hidden] { display: none !important; }
+h2.part { font-size: 1.1rem; color: var(--brand); margin: 22px 0 6px; scroll-margin-top: 110px; }
+.item { scroll-margin-top: 110px; }
+.item.flash { border-color: var(--brand); box-shadow: 0 0 0 2px var(--brand-soft); }
+body.only-text .item.no-text { display: none; }
+.cue { color: var(--muted); font-weight: 400; font-size: .85rem; }
+button.origin { display: block; width: 100%; text-align: left; background: var(--subtle); border: 0; padding: 6px 10px; margin: 4px 0 8px; font-size: .88rem; min-height: 0; }
+.tabs { overflow-x: auto; scrollbar-width: none; }
+.tabs button { white-space: nowrap; flex: none; }
