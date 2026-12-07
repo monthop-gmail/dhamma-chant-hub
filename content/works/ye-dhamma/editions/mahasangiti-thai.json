@@ -1,0 +1,66 @@
+{
+  "id": "mahasangiti-thai",
+  "title_th": "เย ธัมมา (บาลี)",
+  "label_th": "บาลี ตามพระไตรปิฎกฉบับมหาสังคีติ",
+  "created": "2026-12",
+  "provenance": {
+    "ai_composed": false,
+    "tool": "ตัวบาลีจากพระวินัยปิฎก มหาวรรค ฉบับมหาสังคีติ อักษรโรมัน (Kd 1 ตอนที่ 23.5) ปริวรรตเป็นคำอ่านไทยด้วยโปรแกรม tools/pali_thai.py",
+    "source_url": "https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms",
+    "derived_from": null,
+    "review": {
+      "status": "unreviewed",
+      "reviewed_by": null,
+      "note": "ตัดคำปิดคำพูด “ติ” ท้ายคาถาออก ยังไม่ได้เทียบกับเล่มสวดมนต์จริง"
+    },
+    "translation": {
+      "th": {
+        "by": "Claude (AI)",
+        "added": "2026-12",
+        "note": "คำแปลเรียบเรียงใหม่แบบย่อ ยังไม่ผ่านการตรวจทาน"
+      }
+    },
+    "changelog": []
+  },
+  "arrangement": [
+    "gatha"
+  ],
+  "sections": [
+    {
+      "id": "gatha",
+      "kind": "verse",
+      "title_th": "คาถาเย ธัมมา",
+      "lines": [
+        {
+          "pali_thai": "เย ธัมมา เหตุปปะภะวา",
+          "pali_roman": "ye dhammā hetuppabhavā",
+          "translation": {
+            "th": "ธรรมเหล่าใดเกิดแต่เหตุ"
+          }
+        },
+        {
+          "pali_thai": "เตสัง เหตุง ตะถาคะโต อาหะ",
+          "pali_roman": "tesaṁ hetuṁ tathāgato āha",
+          "translation": {
+            "th": "พระตถาคตตรัสเหตุแห่งธรรมเหล่านั้น"
+          }
+        },
+        {
+          "pali_thai": "เตสัญจะ โย นิโรโธ",
+          "pali_roman": "tesañca yo nirodho",
+          "translation": {
+            "th": "และความดับแห่งธรรมเหล่านั้น"
+          }
+        },
+        {
+          "pali_thai": "เอวังวาที มะหาสะมะโณ",
+          "pali_roman": "evaṁvādī mahāsamaṇo",
+          "translation": {
+            "th": "พระมหาสมณะมีปกติตรัสอย่างนี้"
+          }
+        }
+      ]
+    }
+  ],
+  "audio": []
+}

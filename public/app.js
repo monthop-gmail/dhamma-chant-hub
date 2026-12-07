@@ -29,6 +29,7 @@ const MODE_BY_TAG = {
 const CANON_LABEL = {
   canonical: "อยู่ในพระไตรปิฎก",
   canonical_compiled: "คัดจากพระไตรปิฎกมาเรียบเรียง",
+  other_canon: "อยู่ในคัมภีร์ฝ่ายมหายาน",
   post_canonical: "แต่งขึ้นภายหลัง",
   modern: "แต่งร่วมสมัย",
 };
@@ -38,6 +39,7 @@ const CERTAINTY_LABEL = {
   unsettled: "ยังไม่ยุติ",
   unverified: "ยังไม่ได้ตรวจแหล่ง",
 };
+const TRADITION_LABEL = { theravada: "เถรวาท", mahayana: "มหายาน", vajrayana: "วัชรยาน" };
 const SECTION_TAG = { intro: "Intro", verse: "Verse", chorus: "Chorus", bridge: "Bridge", outro: "Outro" };
 
 const state = { work: null, ed: null, tab: "chant", mode: null, filter: "all", query: "", timeline: null, books: null, book: null, jump: null };
@@ -83,9 +85,11 @@ async function init() {
   const index = await getJson(`${API}/index.json`);
   // รายการเลือก: แบ่งกลุ่มตามสถานะเนื้อบท ในแต่ละกลุ่มเรียงตามชื่อ (API เรียง ก–ฮ มาแล้ว)
   const groups = [["available", "มีเนื้อบท"], ["in_books", "มีในหนังสือสวดมนต์"], ["pending", "ยังไม่มีเนื้อบท"]];
+  // บทของนิกายอื่นแยกเป็นกลุ่มท้ายสุด
+  const other = index.works.filter((w) => w.group === "other_traditions");
+  const main = index.works.filter((w) => w.group !== "other_traditions");
   $("work").replaceChildren(
-    ...groups
-      .map(([status, label]) => [label, index.works.filter((w) => w.text_status === status)])
+    ...[...groups.map(([status, label]) => [label, main.filter((w) => w.text_status === status)]), ["บทสวดในนิกายอื่น", other]]
       .filter(([, list]) => list.length)
       .map(([label, list]) =>
         el("optgroup", { label: `${label} (${list.length})` }, list.map((w) => el("option", { value: w.id, text: w.title_th }))),
@@ -285,6 +289,8 @@ function renderChant(mode) {
         s.lines.map((line) =>
           line.direction_th ? el("div", { class: "line direction", text: line.direction_th }) :
           el("div", { class: line.expanded ? "line expanded" : "line", id: repeat ? null : `L-${sid}-${line.no}` },
+            line.label_th && el("div", { class: "cue", text: line.label_th }),
+            line.original && el("div", { class: "orig", text: line.original }),
             el("div", { class: "pali", text: line.pali_thai }),
             line.translation?.th && el("div", { class: "tr", text: line.translation.th }),
             line.note_th && el("div", { class: "note", text: `หมายเหตุ: ${line.note_th}` }),
@@ -406,6 +412,7 @@ function compositionCard(title, c, extra) {
     el("div", { class: "row" },
       el("span", { class: `tag canon-${c.canon_status}`, text: CANON_LABEL[c.canon_status] }),
       el("span", { class: `tag cert-${c.certainty}`, text: CERTAINTY_LABEL[c.certainty] }),
+      (c.traditions ?? []).map((t) => el("span", { class: "tag tradition", text: TRADITION_LABEL[t] })),
       (c.occasions ?? []).map((o) => el("span", { class: "tag occasion", text: `วัน${o}` })),
     ),
     el("p", { class: "when", text: c.period_th }),
@@ -429,14 +436,23 @@ async function renderTimeline() {
   state.timeline ??= await getJson(`${API}/timeline.json`);
   if (state.tab !== "timeline") return;
   const occasions = [...new Set(state.timeline.works.flatMap((w) => w.composition.occasions ?? []))];
-  const shown = state.timeline.works.filter((w) => !state.occasion || (w.composition.occasions ?? []).includes(state.occasion));
+  const traditions = Object.keys(TRADITION_LABEL).filter((t) => state.timeline.works.some((w) => (w.composition.traditions ?? []).includes(t)));
+  const shown = state.timeline.works.filter((w) =>
+    (!state.occasion || (w.composition.occasions ?? []).includes(state.occasion)) &&
+    (!state.tradition || (w.composition.traditions ?? []).includes(state.tradition)));
   root.replaceChildren(
     el("p", { class: "hint", text: "เรียงบทสวดตามสมัยที่แต่งหรือรวบรวม จากเก่าไปใหม่ บทที่ระบุปีไม่ได้วางตามค่าประมาณ" }),
     occasions.length > 0 && el("div", { class: "row", style: "margin-bottom:12px" },
       [null, ...occasions].map((o) =>
         el("button", {
           "aria-pressed": String((state.occasion ?? null) === o), text: o ? `วัน${o}` : `ทั้งหมด (${state.timeline.works.length})`,
-          onclick: () => { state.occasion = o; renderTimeline(); },
+          onclick: () => { state.occasion = o; state.tradition = null; renderTimeline(); },
+        }),
+      ),
+      traditions.map((t) =>
+        el("button", {
+          "aria-pressed": String(state.tradition === t), text: `ใช้ใน${TRADITION_LABEL[t]}`,
+          onclick: () => { state.tradition = state.tradition === t ? null : t; state.occasion = null; renderTimeline(); },
         }),
       ),
     ),

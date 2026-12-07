@@ -1,0 +1,54 @@
+{
+  "id": "ye-dhamma",
+  "title_th": "เย ธัมมา (คาถาพระอัสสชิ)",
+  "aliases_th": [
+    "เย ธัมมา เหตุปปะภะวา",
+    "เย ธรรมา เหตุประภวา",
+    "คาถาหัวใจพระพุทธศาสนา"
+  ],
+  "kind": "verse",
+  "language": "pi",
+  "categories": [
+    "tipitaka",
+    "disciples",
+    "dependent_origination"
+  ],
+  "group": "other_traditions",
+  "description_th": "คาถาที่พระอัสสชิกล่าวสรุปคำสอนของพระพุทธเจ้าแก่สารีบุตรปริพาชก เป็นบทที่ทุกนิกายใช้ร่วมกัน มีทั้งฉบับบาลีและสันสกฤต",
+  "default_edition": "mahasangiti-thai",
+  "editions": [
+    "mahasangiti-thai",
+    "sanskrit-thai"
+  ],
+  "text_status": "available",
+  "composition": {
+    "canon_status": "canonical",
+    "certainty": "documented",
+    "sort_be": 6.5,
+    "year_from_be": null,
+    "year_to_be": null,
+    "period_th": "ถ้อยคำของพระอัสสชิเถระในพระวินัยปิฎก (ต้นพุทธกาล)",
+    "place_th": "อินเดีย (กรุงราชคฤห์)",
+    "author_th": "พระอัสสชิเถระ",
+    "summary_th": "คาถานี้อยู่ในพระวินัยปิฎก มหาวรรค ตอนที่สารีบุตรปริพาชกถามพระอัสสชิว่าศาสดาของท่านสอนอย่างไร เมื่อฟังจบท่านได้ดวงตาเห็นธรรม ภายหลังคือพระสารีบุตร คาถานี้พบจารึกทั้งภาษาบาลีและสันสกฤตในอินเดีย อัฟกานิสถาน พม่า มาเลเซีย และไทย ในไทยพบมากเป็นบาลีอักษรปัลลวะ ราวพุทธศตวรรษที่ 12 คลังนี้จัดไว้เป็นบทเปิดของกลุ่มบทสวดในนิกายอื่น เพราะเป็นบทในพระไตรปิฎกบาลีที่ฝ่ายมหายานและทิเบตใช้ด้วย",
+    "sources": [
+      {
+        "title": "Ye Dharma Hetu (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Ye_Dharma_Hetu"
+      },
+      {
+        "title": "พระไตรปิฎกบาลีฉบับมหาสังคีติ อักษรโรมัน (SuttaCentral, สาธารณสมบัติ)",
+        "url": "https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms"
+      }
+    ],
+    "related_works": [
+      "asiti-mahasavaka"
+    ],
+    "traditions": [
+      "theravada",
+      "mahayana",
+      "vajrayana"
+    ],
+    "sort_note_th": "ตำแหน่งบนเส้นเวลาอิงลำดับเหตุการณ์ในพุทธประวัติ เป็นค่าประมาณเพื่อเรียงลำดับเท่านั้น"
+  }
+}

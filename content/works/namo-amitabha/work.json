@@ -1,0 +1,54 @@
+{
+  "id": "namo-amitabha",
+  "title_th": "นะโม อมิตาภะ (การออกพระนามพระอมิตาภพุทธเจ้า)",
+  "aliases_th": [
+    "นำมอ ออนีทอฮุก",
+    "อามีถัวฝอ",
+    "เนียนฝอ",
+    "เน็มบุตสึ",
+    "南無阿彌陀佛"
+  ],
+  "kind": "mantra",
+  "language": "sa",
+  "categories": [
+    "mahayana",
+    "pure_land"
+  ],
+  "group": "other_traditions",
+  "description_th": "การระลึกและออกพระนามพระอมิตาภพุทธเจ้า เป็นหลักปฏิบัติของสายสุขาวดีในจีน ญี่ปุ่น และเวียดนาม ใช้สวดซ้ำต่อเนื่อง",
+  "default_edition": "multi-reading",
+  "editions": [
+    "multi-reading"
+  ],
+  "text_status": "available",
+  "composition": {
+    "canon_status": "other_canon",
+    "certainty": "documented",
+    "sort_be": 1210,
+    "year_from_be": 1156,
+    "year_to_be": 1224,
+    "period_th": "การออกพระนามด้วยวาจากลายเป็นหลักปฏิบัติเด่นในสมัยท่านซั่นเต้า (พ.ศ. 1156–1224)",
+    "place_th": "จีน",
+    "author_th": "ไม่ปรากฏ",
+    "summary_th": "คำว่าเนียนฝอแปลจากสันสกฤต พุทธานุสมฤติ คือการระลึกถึงพระพุทธเจ้า ระยะแรกหมายถึงการเจริญสมาธิเพ่งพระพุทธเจ้าเป็นหลัก และใช้การออกพระนามเป็นเครื่องช่วย ท่านซั่นเต้าเป็นผู้ยกการออกพระนามด้วยวาจาขึ้นเป็นข้อปฏิบัติหลักที่เพียงพอสำหรับการไปเกิดในสุขาวดี วลีนี้มีที่มาจากอมิตายุรธยานสูตร (กวนอู๋เลี่ยงโซ่วจิง) ต่อมาท่านโฮเน็นและท่านชินรันในญี่ปุ่นรับคำสอนนี้ไปเป็นแกนของนิกายโจโดและโจโดชิน ช่วงปีที่ระบุคือช่วงชีวิตของท่านซั่นเต้า ไม่ใช่ปีที่เริ่มมีการออกพระนาม",
+    "sources": [
+      {
+        "title": "Nianfo (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Nianfo"
+      },
+      {
+        "title": "Shandao (Encyclopedia.com)",
+        "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/shandao"
+      },
+      {
+        "title": "Pure Land Buddhism (Encyclopedia.com)",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pure-land-buddhism"
+      }
+    ],
+    "related_works": [],
+    "traditions": [
+      "mahayana"
+    ],
+    "sort_note_th": "ตำแหน่งบนเส้นเวลาอิงช่วงชีวิตของท่านซั่นเต้า"
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "id": "sanskrit-thai",
+  "title_th": "ปรัชญาปารมิตาหฤทัยสูตร (สันสกฤต ฉบับสั้น)",
+  "label_th": "สันสกฤต ฉบับสั้น",
+  "created": "2026-12",
+  "provenance": {
+    "ai_composed": false,
+    "tool": "ตัวบทสันสกฤตอักษรโรมัน ปริวรรตเป็นคำอ่านไทยด้วยโปรแกรม tools/pali_thai.py (โหมดสันสกฤต)",
+    "source_url": "https://www.ancient-buddhist-texts.net/Texts-and-Translations/Short-Pieces-in-Sanskrit/Prajnaparamita-Hrdaya.htm",
+    "derived_from": null,
+    "review": {
+      "status": "unreviewed",
+      "reviewed_by": null,
+      "note": "ตัวบทพิมพ์จากความจำแล้วเทียบกับหน้าอ้างอิง (ฉบับชำระของ Edward Conze) วลีครบและตรงกัน ยกเว้น 5 คำที่หน้าอ้างอิงสะกดต่างและน่าจะพิมพ์ตก (panca, śunyatāyā, ya, ghrāna, atrastro) ในที่นี้ใช้รูปมาตรฐาน คำอ่านไทยเป็นการถอดเสียงสันสกฤตตามหลักของคลังนี้ ไม่ใช่เสียงที่วัดจีน เวียดนาม ญี่ปุ่น หรือทิเบตใช้สวดจริง ขีดคั่นคำสมาสในอักษรโรมันแสดงเป็นเว้นวรรคเพื่อให้อ่านง่าย"
+    },
+    "translation": {
+      "th": {
+        "by": "Claude (AI)",
+        "added": "2026-12",
+        "note": "คำแปลเรียบเรียงใหม่แบบย่อ ยังไม่ผ่านการตรวจทาน"
+      }
+    },
+    "changelog": []
+  },
+  "arrangement": [
+    "namo",
+    "skandha",
+    "rupa",
+    "lakkhana",
+    "na",
+    "asraya",
+    "mantra",
+    "iti"
+  ],
+  "sections": [
+    {
+      "id": "namo",
+      "kind": "intro",
+      "title_th": "บทนอบน้อม",
+      "lines": [
+        {
+          "pali_thai": "โอม นะโม ภะคะวัตไย อารยะ ป๎รัชญาปาระมิตาไย",
+          "pali_roman": "oṁ namo bhagavatyai ārya-prajñāpāramitāyai",
+          "translation": {
+            "th": "โอม ขอนอบน้อมแด่พระปรัชญาปารมิตาอันประเสริฐ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "skandha",
+      "kind": "verse",
+      "title_th": "พระอวโลกิเตศวรพิจารณาขันธ์ 5",
+      "lines": [
+        {
+          "pali_thai": "อารยาวะโลกิเตศวะโร โพธิสัตโต๎ว",
+          "pali_roman": "āryāvalokiteśvaro bodhisattvo",
+          "translation": {
+            "th": "พระอารยอวโลกิเตศวรโพธิสัตว์"
+          }
+        },
+        {
+          "pali_thai": "คัมภีราม ป๎รัชญาปาระมิตา จรรยาม จะระมาโณ",
+          "pali_roman": "gambhīrāṁ prajñāpāramitā-caryāṁ caramāṇo",
+          "translation": {
+            "th": "เมื่อทรงประพฤติจริยาในปรัชญาปารมิตาอันลึกซึ้ง"
+          }
+        },
+        {
+          "pali_thai": "ว๎ยะวะโลกะยะติ ส๎มะ ปัญจะ ส๎กันธาห์",
+          "pali_roman": "vyavalokayati sma pañca skandhāḥ",
+          "translation": {
+            "th": "ทรงพิจารณาเห็นขันธ์ 5"
+          },
+          "note_th": "ต้นฉบับที่เทียบเขียนติดกันว่า pañca-skandhāṁs tāṁś ca ในที่นี้ตัดบรรทัดจึงใช้รูปท้ายประโยค skandhāḥ"
+        },
+        {
+          "pali_thai": "ตางศ๎จะ ส๎วะภาวะ ศูนยาน ปัศยะติ ส๎มะ",
+          "pali_roman": "tāṁśca svabhāva-śūnyān paśyati sma",
+          "translation": {
+            "th": "และทรงเห็นว่าขันธ์เหล่านั้นว่างจากสภาวะของตนเอง"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rupa",
+      "kind": "verse",
+      "title_th": "รูปคือความว่าง",
+      "lines": [
+        {
+          "pali_thai": "อิหะ ศาริปุตระ รูปัม ศูนยะตา ศูนยะไตวะ รูปัม",
+          "pali_roman": "iha śāriputra rūpaṁ śūnyatā śūnyataiva rūpaṁ",
+          "translation": {
+            "th": "สารีบุตร ในที่นี้ รูปคือความว่าง ความว่างนั่นแหละคือรูป"
+          }
+        },
+        {
+          "pali_thai": "รูปาน นะ ปฤถัก ศูนยะตา",
+          "pali_roman": "rūpān na pṛthak śūnyatā",
+          "translation": {
+            "th": "ความว่างไม่ต่างจากรูป"
+          }
+        },
+        {
+          "pali_thai": "ศูนยะตายา นะ ปฤถัค รูปัม",
+          "pali_roman": "śūnyatāyā na pṛthag rūpaṁ",
+          "translation": {
+            "th": "รูปไม่ต่างจากความว่าง"
+          }
+        },
+        {
+          "pali_thai": "ยัท รูปัม สา ศูนยะตา",
+          "pali_roman": "yad rūpaṁ sā śūnyatā",
+          "translation": {
+            "th": "รูปอันใด ความว่างก็อันนั้น"
+          }
+        },
+        {
+          "pali_thai": "ยา ศูนยะตา ตัท รูปัม",
+          "pali_roman": "yā śūnyatā tad rūpaṁ",
+          "translation": {
+            "th": "ความว่างอันใด รูปก็อันนั้น"
+          }
+        },
+        {
+          "pali_thai": "เอวัม เอวะ เวทะนา สังช๎ญา สังส๎การะ วิชญานัม",
+          "pali_roman": "evam eva vedanā-saṁjñā-saṁskāra-vijñānaṁ",
+          "translation": {
+            "th": "เวทนา สัญญา สังขาร วิญญาณ ก็เป็นเช่นเดียวกัน"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lakkhana",
+      "kind": "verse",
+      "title_th": "ลักษณะแห่งความว่าง",
+      "lines": [
+        {
+          "pali_thai": "อิหะ ศาริปุตระ สรรวะ ธรรมาห์ ศูนยะตา ลักษะณา",
+          "pali_roman": "iha śāriputra sarva-dharmāḥ śūnyatā-lakṣaṇā",
+          "translation": {
+            "th": "สารีบุตร ในที่นี้ ธรรมทั้งปวงมีความว่างเป็นลักษณะ"
+          }
+        },
+        {
+          "pali_thai": "อะนุตปันนา อะนิรุทธา",
+          "pali_roman": "anutpannā aniruddhā",
+          "translation": {
+            "th": "ไม่เกิดขึ้น ไม่ดับไป"
+          }
+        },
+        {
+          "pali_thai": "อะมะลา อะวิมะลา",
+          "pali_roman": "amalā avimalā",
+          "translation": {
+            "th": "ไม่มัวหมอง ไม่ผ่องแผ้ว"
+          }
+        },
+        {
+          "pali_thai": "อะนูนา อะปะริปูรณาห์",
+          "pali_roman": "anūnā aparipūrṇāḥ",
+          "translation": {
+            "th": "ไม่พร่อง ไม่เต็ม"
+          }
+        }
+      ]
+    },
+    {
+      "id": "na",
+      "kind": "verse",
+      "title_th": "ในความว่างไม่มีสิ่งใดให้ยึด",
+      "lines": [
+        {
+          "pali_thai": "ตัสมาจ ฉาริปุตระ ศูนยะตายาม",
+          "pali_roman": "tasmāc chāriputra śūnyatāyāṁ",
+          "translation": {
+            "th": "เพราะฉะนั้น สารีบุตร ในความว่าง"
+          }
+        },
+        {
+          "pali_thai": "นะ รูปัม นะ เวทะนา นะ สังช๎ญา นะ สังส๎การาห์ นะ วิชญานัม",
+          "pali_roman": "na rūpaṁ na vedanā na saṁjñā na saṁskārāḥ na vijñānam",
+          "translation": {
+            "th": "ไม่มีรูป เวทนา สัญญา สังขาร วิญญาณ"
+          }
+        },
+        {
+          "pali_thai": "นะ จักษุห์ โศ๎รตระ ฆ๎ราณะ ชิหวา กายะ มะนางสิ",
+          "pali_roman": "na cakṣuḥ-śrotra-ghrāṇa-jihvā-kāya-manāṁsi",
+          "translation": {
+            "th": "ไม่มีตา หู จมูก ลิ้น กาย ใจ"
+          }
+        },
+        {
+          "pali_thai": "นะ รูปะ ศัพทะ คันธะ ระสะ ส๎ป๎รัษฏะว๎ยะ ธรรมาห์",
+          "pali_roman": "na rūpa-śabda-gandha-rasa-spraṣṭavya-dharmāḥ",
+          "translation": {
+            "th": "ไม่มีรูป เสียง กลิ่น รส สิ่งสัมผัส ธรรมารมณ์"
+          }
+        },
+        {
+          "pali_thai": "นะ จักษุร ธาตุร ยาวัน นะ มะโน วิชญานะ ธาตุห์",
+          "pali_roman": "na cakṣur-dhātur yāvan na mano-vijñāna-dhātuḥ",
+          "translation": {
+            "th": "ไม่มีจักษุธาตุ ไปจนถึงไม่มีมโนวิญญาณธาตุ"
+          }
+        },
+        {
+          "pali_thai": "นาวิทยา นาวิทยา ก๎ษะโย",
+          "pali_roman": "nāvidyā nāvidyā-kṣayo",
+          "translation": {
+            "th": "ไม่มีอวิชชา ไม่มีความสิ้นอวิชชา"
+          }
+        },
+        {
+          "pali_thai": "ยาวัน นะ ชะรา มะระณัม นะ ชะรา มะระณะ ก๎ษะโย",
+          "pali_roman": "yāvan na jarā-maraṇaṁ na jarā-maraṇa-kṣayo",
+          "translation": {
+            "th": "ไปจนถึงไม่มีชราและมรณะ ไม่มีความสิ้นชราและมรณะ"
+          }
+        },
+        {
+          "pali_thai": "นะ ทุห์ขะ สะมุทะยะ นิโรธะ มารคา",
+          "pali_roman": "na duḥkha-samudaya-nirodha-mārgā",
+          "translation": {
+            "th": "ไม่มีทุกข์ สมุทัย นิโรธ มรรค"
+          }
+        },
+        {
+          "pali_thai": "นะ ช๎ญานัม นะ ป๎ราปติร นาปราปติห์",
+          "pali_roman": "na jñānaṁ na prāptir nāprāptiḥ",
+          "translation": {
+            "th": "ไม่มีญาณ ไม่มีการบรรลุ ไม่มีการไม่บรรลุ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "asraya",
+      "kind": "verse",
+      "title_th": "ผู้อาศัยปรัชญาปารมิตา",
+      "lines": [
+        {
+          "pali_thai": "ตัสมาจ ฉาริปุตระ อัปราปติตวาท",
+          "pali_roman": "tasmāc chāriputra aprāptitvād",
+          "translation": {
+            "th": "เพราะฉะนั้น สารีบุตร เพราะไม่มีการบรรลุ"
+          }
+        },
+        {
+          "pali_thai": "โพธิสัตต๎วัสยะ ป๎รัชญาปาระมิตาม อาศริตยะ",
+          "pali_roman": "bodhisattvasya prajñāpāramitām āśritya",
+          "translation": {
+            "th": "ผู้อาศัยปรัชญาปารมิตาของพระโพธิสัตว์"
+          }
+        },
+        {
+          "pali_thai": "วิหะรัตยะจิตตาวะระณะห์",
+          "pali_roman": "viharatyacittāvaraṇaḥ",
+          "translation": {
+            "th": "ย่อมอยู่โดยไม่มีสิ่งกั้นขวางจิต"
+          }
+        },
+        {
+          "pali_thai": "จิตตาวะระณะ นาสติตวาท อัตรัสโต",
+          "pali_roman": "cittāvaraṇa-nāstitvād atrasto",
+          "translation": {
+            "th": "เพราะไม่มีสิ่งกั้นขวางจิต จึงไม่หวาดกลัว"
+          }
+        },
+        {
+          "pali_thai": "วิปรรยาสาติกรานโต นิษฐา นิรวาณะ ป๎ราปตะห์",
+          "pali_roman": "viparyāsātikrānto niṣṭhā-nirvāṇa-prāptaḥ",
+          "translation": {
+            "th": "ก้าวล่วงความเห็นวิปลาส ถึงพระนิพพานเป็นที่สุด"
+          }
+        },
+        {
+          "pali_thai": "ต๎ร๎ยัธวะ ว๎ยะวัสถิตาห์ สรรวะ พุทธาห์",
+          "pali_roman": "tryadhva-vyavasthitāḥ sarva-buddhāḥ",
+          "translation": {
+            "th": "พระพุทธเจ้าทั้งปวงผู้ดำรงอยู่ในกาลทั้งสาม"
+          }
+        },
+        {
+          "pali_thai": "ป๎รัชญาปาระมิตาม อาศริตยะ",
+          "pali_roman": "prajñāpāramitām āśritya",
+          "translation": {
+            "th": "ทรงอาศัยปรัชญาปารมิตา"
+          }
+        },
+        {
+          "pali_thai": "อะนุตตะราม สัมยัก สัมโพธิม อะภิสัมพุทธาห์",
+          "pali_roman": "anuttarāṁ samyak-sambodhim abhisambuddhāḥ",
+          "translation": {
+            "th": "จึงตรัสรู้อนุตตรสัมมาสัมโพธิ"
+          },
+          "note_th": "ต้นฉบับเชื่อมคำกับบรรทัดก่อนเป็น āśrityānuttarāṁ ในที่นี้แยกคำเพราะตัดบรรทัด"
+        }
+      ]
+    },
+    {
+      "id": "mantra",
+      "kind": "chorus",
+      "title_th": "มนตร์แห่งปรัชญาปารมิตา",
+      "lines": [
+        {
+          "pali_thai": "ตัสมาช ช๎ญาตะว๎ยัม",
+          "pali_roman": "tasmāj jñātavyam",
+          "translation": {
+            "th": "เพราะฉะนั้นพึงทราบว่า"
+          }
+        },
+        {
+          "pali_thai": "ป๎รัชญาปาระมิตา มะหา มันโต๎ร",
+          "pali_roman": "prajñāpāramitā mahā-mantro",
+          "translation": {
+            "th": "ปรัชญาปารมิตาเป็นมหามนตร์"
+          }
+        },
+        {
+          "pali_thai": "มะหา วิทยา มันโต๎ร นุตตะระ มันโต๎ร",
+          "pali_roman": "mahā-vidyā-mantro 'nuttara-mantro",
+          "translation": {
+            "th": "เป็นมนตร์แห่งมหาวิชชา เป็นมนตร์อันยอดเยี่ยม"
+          }
+        },
+        {
+          "pali_thai": "สะมะสะมะ มันต๎ระห์",
+          "pali_roman": "'samasama-mantraḥ",
+          "translation": {
+            "th": "เป็นมนตร์ที่ไม่มีสิ่งใดเสมอเหมือน"
+          }
+        },
+        {
+          "pali_thai": "สรรวะ ทุห์ขะ ป๎ระศะมะนะห์",
+          "pali_roman": "sarva-duḥkha-praśamanaḥ",
+          "translation": {
+            "th": "ระงับทุกข์ทั้งปวง"
+          }
+        },
+        {
+          "pali_thai": "สัตยัม อะมิถยัตวาต",
+          "pali_roman": "satyam amithyatvāt",
+          "translation": {
+            "th": "เป็นความจริง เพราะไม่เป็นเท็จ"
+          }
+        },
+        {
+          "pali_thai": "ป๎รัชญาปาระมิตายาม อุกโต มันต๎ระห์ ตัทยะถา",
+          "pali_roman": "prajñāpāramitāyām ukto mantraḥ tadyathā",
+          "translation": {
+            "th": "มนตร์ที่กล่าวไว้ในปรัชญาปารมิตา มีดังนี้"
+          }
+        },
+        {
+          "pali_thai": "คะเต คะเต ปาระคะเต ปาระสังคะเต โพธิ ส๎วาหา",
+          "pali_roman": "gate gate pāragate pārasaṁgate bodhi svāhā",
+          "translation": {
+            "th": "ไปแล้ว ไปแล้ว ไปถึงฝั่งโน้นแล้ว ไปถึงฝั่งโน้นโดยสิ้นเชิงแล้ว โพธิ สวาหา"
+          }
+        }
+      ]
+    },
+    {
+      "id": "iti",
+      "kind": "outro",
+      "title_th": "จบพระสูตร",
+      "lines": [
+        {
+          "pali_thai": "อิติ ป๎รัชญาปาระมิตา หฤทะยัม สะมาปตัม",
+          "pali_roman": "iti prajñāpāramitā-hṛdayaṁ samāptam",
+          "translation": {
+            "th": "ปรัชญาปารมิตาหฤทัยจบเพียงเท่านี้"
+          }
+        }
+      ]
+    }
+  ],
+  "audio": []
+}

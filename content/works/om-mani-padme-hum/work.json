@@ -1,0 +1,57 @@
+{
+  "id": "om-mani-padme-hum",
+  "title_th": "โอม มณี ปัทเม หุม",
+  "aliases_th": [
+    "โอม มณี ปัทเม หุม",
+    "มนตร์หกพยางค์",
+    "มนตร์พระอวโลกิเตศวร",
+    "มณีมนตร์"
+  ],
+  "kind": "mantra",
+  "language": "sa",
+  "categories": [
+    "vajrayana",
+    "mahayana",
+    "avalokitesvara"
+  ],
+  "group": "other_traditions",
+  "description_th": "มนตร์หกพยางค์ของพระอวโลกิเตศวร เป็นมนตร์ที่แพร่หลายที่สุดในพุทธศาสนาแบบทิเบต ใช้สวดซ้ำ นับลูกประคำ และหมุนกงล้อมนตร์",
+  "default_edition": "sanskrit-thai",
+  "editions": [
+    "sanskrit-thai"
+  ],
+  "text_status": "available",
+  "composition": {
+    "canon_status": "other_canon",
+    "certainty": "documented",
+    "sort_be": 940,
+    "year_from_be": 930,
+    "year_to_be": 970,
+    "period_th": "ปรากฏครั้งแรกในการัณฑวยูหสูตร ซึ่งรวบรวมราวปลายคริสต์ศตวรรษที่ 4 ถึงต้นศตวรรษที่ 5 (ราว พ.ศ. 930–970)",
+    "place_th": "อินเดีย (อาจเป็นแคว้นกัศมีร์)",
+    "author_th": "ไม่ปรากฏ",
+    "summary_th": "การัณฑวยูหสูตรเป็นแหล่งเก่าที่สุดของมนตร์นี้ พระสูตรยกย่องพระอวโลกิเตศวรและเล่าเรื่องการแสวงหามนตร์หกพยางค์ มีฉบับแปลจีน (ไทโช 1050) และฉบับทิเบต ในทิเบตมนตร์นี้แพร่หลายยิ่งขึ้นผ่านคัมภีร์มณีกาบุม ปีที่ระบุเป็นช่วงประมาณของการรวบรวมพระสูตร ไม่ใช่ปีที่แต่งมนตร์",
+    "sources": [
+      {
+        "title": "Kāraṇḍavyūha Sūtra (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/K%C4%81ra%E1%B9%87%E1%B8%8Davy%C5%ABha_S%C5%ABtra"
+      },
+      {
+        "title": "Studholme, The Origins of Oṃ Maṇipadme Hūṃ (SUNY Press)",
+        "url": "https://www.sunypress.edu/isbn/9780791453896"
+      },
+      {
+        "title": "Mani Mantra (Himalayan Art Resources)",
+        "url": "https://www.himalayanart.org/search/set.cfm?setID=4494"
+      }
+    ],
+    "related_works": [
+      "mahakaruna-dharani"
+    ],
+    "traditions": [
+      "vajrayana",
+      "mahayana"
+    ],
+    "sort_note_th": "ช่วงปีเป็นค่าประมาณจากคริสต์ศตวรรษ แปลงเป็นพุทธศักราชโดยบวก 543"
+  }
+}

@@ -14,7 +14,9 @@ const errors = [];
 const err = (where, msg) => errors.push(`${where}: ${msg}`);
 const readJson = (p) => JSON.parse(readFileSync(p, "utf8"));
 const ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
-const CANON_STATUS = ["canonical", "canonical_compiled", "post_canonical", "modern"];
+const CANON_STATUS = ["canonical", "canonical_compiled", "other_canon", "post_canonical", "modern"];
+const TRADITIONS = ["theravada", "mahayana", "vajrayana"];
+const GROUPS = ["other_traditions"];
 const CERTAINTY = ["documented", "hypothesis", "unsettled", "unverified"];
 
 // ---- ทำเนียบพระสาวก ----
@@ -49,6 +51,8 @@ for (const workId of readdirSync(worksDir).sort()) {
   else {
     if (!CANON_STATUS.includes(c.canon_status)) err(W, `composition.canon_status ไม่ถูกต้อง: ${c.canon_status}`);
     if (!CERTAINTY.includes(c.certainty)) err(W, `composition.certainty ไม่ถูกต้อง: ${c.certainty}`);
+    for (const t of c.traditions ?? []) if (!TRADITIONS.includes(t)) err(W, `composition.traditions ไม่ถูกต้อง: ${t}`);
+    if (work.group != null && !GROUPS.includes(work.group)) err(W, `group ไม่ถูกต้อง: ${work.group}`);
     if (typeof c.sort_be !== "number") err(W, "composition.sort_be ต้องเป็นตัวเลข (พ.ศ. สำหรับเรียงลำดับ)");
     if (!c.period_th || !c.summary_th) err(W, "composition ต้องมี period_th และ summary_th");
     if (c.year_from_be != null && c.year_to_be != null && c.year_from_be > c.year_to_be) err(W, "composition: year_from_be มากกว่า year_to_be");
@@ -209,6 +213,8 @@ write("index.json", {
     text_status: textStatus(work.id, editions.length),
     period_th: work.composition.period_th,
     canon_status: work.composition.canon_status,
+    group: work.group ?? null,
+    traditions: work.composition.traditions ?? [],
     url: `${API}/works/${work.id}.json`,
   })),
 });

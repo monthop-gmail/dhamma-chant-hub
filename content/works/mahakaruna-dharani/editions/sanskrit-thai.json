@@ -1,0 +1,241 @@
+{
+  "id": "sanskrit-thai",
+  "title_th": "มหากรุณาธารณี (สันสกฤต ฉบับสืบสร้าง)",
+  "label_th": "สันสกฤต ฉบับสืบสร้างของ Lokesh Chandra",
+  "created": "2026-12",
+  "provenance": {
+    "ai_composed": false,
+    "tool": "ตัวบทสันสกฤตอักษรโรมัน ปริวรรตเป็นคำอ่านไทยด้วยโปรแกรม tools/pali_thai.py (โหมดสันสกฤต)",
+    "source_url": "https://en.wikipedia.org/wiki/N%C4%ABlaka%E1%B9%87%E1%B9%ADha_Dh%C4%81ra%E1%B9%87%C4%AB",
+    "derived_from": null,
+    "review": {
+      "status": "unreviewed",
+      "reviewed_by": null,
+      "note": "ตัวบทเป็นฉบับที่ Lokesh Chandra (ค.ศ. 1988) สืบสร้างกลับเป็นสันสกฤตจากคำทับศัพท์จีนของท่านภควัทธรรม ไม่ใช่ต้นฉบับโบราณโดยตรง พิมพ์จากความจำแล้วเทียบกับหน้าอ้างอิง ต่างกัน 2 คำตามหมายเหตุในบรรทัด ส่วนเสียงที่วัดจีนนิกายและอนัมนิกายสวดจริงเป็นการอ่านตัวจีน 84 วรรคตามสำเนียงของวัด ซึ่งยังไม่มีในคลัง ระวังสับสนกับเพลง “มหากรุณาธารณีภาษาสันสกฤต” ที่แพร่หลาย ซึ่งที่จริงเป็นเอกาทศมุขธารณี คนละบทกัน คำอ่านไทยเป็นการถอดเสียงสันสกฤตตามหลักของคลังนี้ ไม่ใช่เสียงที่วัดจีน เวียดนาม ญี่ปุ่น หรือทิเบตใช้สวดจริง ขีดคั่นคำสมาสในอักษรโรมันแสดงเป็นเว้นวรรคเพื่อให้อ่านง่าย"
+    },
+    "translation": {
+      "th": {
+        "by": "Claude (AI)",
+        "added": "2026-12",
+        "note": "คำแปลเรียบเรียงใหม่แบบย่อ ยังไม่ผ่านการตรวจทาน"
+      }
+    },
+    "changelog": []
+  },
+  "arrangement": [
+    "namo",
+    "dharani",
+    "svaha",
+    "anta"
+  ],
+  "sections": [
+    {
+      "id": "namo",
+      "kind": "intro",
+      "title_th": "บทนอบน้อม",
+      "lines": [
+        {
+          "pali_thai": "นะโม รัตนะ ต๎ระยายะ",
+          "pali_roman": "namo ratna-trayāya",
+          "translation": {
+            "th": "ขอนอบน้อมแด่พระรัตนตรัย"
+          }
+        },
+        {
+          "pali_thai": "นะโม อารยาวะโลกิเตศวะรายะ",
+          "pali_roman": "namo āryāvalokiteśvarāya",
+          "translation": {
+            "th": "ขอนอบน้อมแด่พระอารยอวโลกิเตศวร"
+          }
+        },
+        {
+          "pali_thai": "โพธิสัตต๎วายะ มะหาสัตต๎วายะ มะหา การุณิกายะ",
+          "pali_roman": "bodhisattvāya mahāsattvāya mahā-kāruṇikāya",
+          "translation": {
+            "th": "พระโพธิสัตว์ พระมหาสัตว์ ผู้ทรงมหากรุณา"
+          }
+        },
+        {
+          "pali_thai": "โอม สรรวะ ภะเยษุ ต๎ราณะ กะรายะ",
+          "pali_roman": "oṁ sarva-bhayeṣu trāṇa-karāya",
+          "translation": {
+            "th": "โอม ผู้ทรงคุ้มครองในภัยทั้งปวง"
+          }
+        },
+        {
+          "pali_thai": "ตัสยะ นะมัสกฤตวา อิมัม",
+          "pali_roman": "tasya namaskṛtvā imaṁ",
+          "translation": {
+            "th": "ครั้นนอบน้อมพระองค์แล้ว"
+          }
+        },
+        {
+          "pali_thai": "อารยาวะโลกิเตศวะระ ส๎ตะวะนัม นีละกัณฐะ นามะ",
+          "pali_roman": "āryāvalokiteśvara-stavanaṁ nīlakaṇṭha-nāma",
+          "translation": {
+            "th": "บทสรรเสริญพระอวโลกิเตศวรนี้ อันมีนามว่านีลกัณฐะ"
+          }
+        },
+        {
+          "pali_thai": "หฤทะยัม วรรตะยิษยามิ สรรวารถะ สาธะนัม ศุภัม",
+          "pali_roman": "hṛdayaṁ vartayiṣyāmi sarvārtha-sādhanaṁ śubhaṁ",
+          "translation": {
+            "th": "ข้าพเจ้าจะสาธยายหฤทัยมนตร์อันงาม ที่ยังประโยชน์ทั้งปวงให้สำเร็จ"
+          }
+        },
+        {
+          "pali_thai": "อะเชยัม สรรวะ ภูตานาม ภะวะ มารคะ วิโศธะกัม",
+          "pali_roman": "ajeyaṁ sarva-bhūtānāṁ bhava-mārga-viśodhakam",
+          "translation": {
+            "th": "ที่สัตว์ทั้งปวงมิอาจเอาชนะ และชำระหนทางแห่งภพให้หมดจด"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dharani",
+      "kind": "verse",
+      "title_th": "ตัวธารณี (ตามธรรมเนียมไม่แปล)",
+      "lines": [
+        {
+          "pali_thai": "ตัทยะถา โอม อะปะโลกะ โลกาติกรานตะ",
+          "pali_roman": "tadyathā oṁ apaloka lokātikrānta"
+        },
+        {
+          "pali_thai": "เอหิ หะเร มะหา โพธิสัตต๎วะ",
+          "pali_roman": "ehi hare mahā-bodhisattva"
+        },
+        {
+          "pali_thai": "สรรปะ สรรปะ ส๎มะระ ส๎มะระ มะมะ หฤทะยัม",
+          "pali_roman": "sarpa sarpa smara smara mama hṛdayam"
+        },
+        {
+          "pali_thai": "กุรุ กุรุ กรรมะ",
+          "pali_roman": "kuru kuru karma"
+        },
+        {
+          "pali_thai": "ธุรุ ธุรุ วิชะยะเต มะหา วิชะยะเต",
+          "pali_roman": "dhuru dhuru vijayate mahā-vijayate"
+        },
+        {
+          "pali_thai": "ธะระ ธะระ ธะราณิ ราชะ",
+          "pali_roman": "dhara dhara dharāṇi-rāja"
+        },
+        {
+          "pali_thai": "จะละ จะละ มะมะ วิมะละ มูรเต เร",
+          "pali_roman": "cala cala mama vimala-mūrte re",
+          "note_th": "หน้าอ้างอิงเขียน mūrtte ในที่นี้ใช้ mūrte"
+        },
+        {
+          "pali_thai": "เอหเยหิ กฤษณะ สรรโปปะวีตะ",
+          "pali_roman": "ehyehi kṛṣṇa-sarpopavīta"
+        },
+        {
+          "pali_thai": "วิษะ วิษัม ป๎ระณาศะยะ",
+          "pali_roman": "viṣa-viṣaṁ praṇāśaya"
+        },
+        {
+          "pali_thai": "หุลุ หุลุ มัลละ หุลุ หุลุ หะเร",
+          "pali_roman": "hulu hulu malla hulu hulu hare"
+        },
+        {
+          "pali_thai": "สะระ สะระ สิริ สิริ สุรุ สุรุ",
+          "pali_roman": "sara sara siri siri suru suru"
+        },
+        {
+          "pali_thai": "โพธิยะ โพธิยะ โพธะยะ โพธะยะ",
+          "pali_roman": "bodhiya bodhiya bodhaya bodhaya"
+        },
+        {
+          "pali_thai": "ไมตริยะ นีละกัณฐะ",
+          "pali_roman": "maitriya nīlakaṇṭha"
+        },
+        {
+          "pali_thai": "ทรรศะเนนะ ป๎รัหลาทะยะ มะนะห์ ส๎วาหา",
+          "pali_roman": "darśanena prahlādaya manaḥ svāhā"
+        }
+      ]
+    },
+    {
+      "id": "svaha",
+      "kind": "chorus",
+      "title_th": "บทสวาหา (ออกพระนามและลักษณะต่าง ๆ)",
+      "lines": [
+        {
+          "pali_thai": "สิทธายะ ส๎วาหา",
+          "pali_roman": "siddhāya svāhā"
+        },
+        {
+          "pali_thai": "มะหา สิทธายะ ส๎วาหา",
+          "pali_roman": "mahā-siddhāya svāhā"
+        },
+        {
+          "pali_thai": "สิทธะ โยเคศวะรายะ ส๎วาหา",
+          "pali_roman": "siddha-yogeśvarāya svāhā"
+        },
+        {
+          "pali_thai": "นีละกัณฐายะ ส๎วาหา",
+          "pali_roman": "nīlakaṇṭhāya svāhā"
+        },
+        {
+          "pali_thai": "วะราหะ มุขายะ ส๎วาหา",
+          "pali_roman": "varāha-mukhāya svāhā",
+          "note_th": "หน้าอ้างอิงเขียน vāraha ในที่นี้ใช้ varāha (หมูป่า) ตามรูปคำปกติ"
+        },
+        {
+          "pali_thai": "นะระสิงหะ มุขายะ ส๎วาหา",
+          "pali_roman": "narasiṁha-mukhāya svāhā"
+        },
+        {
+          "pali_thai": "ปัทมะ หัสตายะ ส๎วาหา",
+          "pali_roman": "padma-hastāya svāhā"
+        },
+        {
+          "pali_thai": "จักระ หัสตายะ ส๎วาหา",
+          "pali_roman": "cakra-hastāya svāhā"
+        },
+        {
+          "pali_thai": "ปัทมะ หัสตายะ ส๎วาหา",
+          "pali_roman": "padma-hastāya svāhā"
+        },
+        {
+          "pali_thai": "นีละกัณฐะ ว๎ยาฆรายะ ส๎วาหา",
+          "pali_roman": "nīlakaṇṭha-vyāghrāya svāhā"
+        },
+        {
+          "pali_thai": "มะหาพะลิ ศังกะรายะ ส๎วาหา",
+          "pali_roman": "mahābali-śaṅkarāya svāhā"
+        }
+      ]
+    },
+    {
+      "id": "anta",
+      "kind": "outro",
+      "title_th": "บทปิด",
+      "lines": [
+        {
+          "pali_thai": "นะโม รัตนะ ต๎ระยายะ",
+          "pali_roman": "namo ratna-trayāya",
+          "translation": {
+            "th": "ขอนอบน้อมแด่พระรัตนตรัย"
+          }
+        },
+        {
+          "pali_thai": "นะโม อารยาวะโลกิเตศวะรายะ ส๎วาหา",
+          "pali_roman": "namo āryāvalokiteśvarāya svāhā",
+          "translation": {
+            "th": "ขอนอบน้อมแด่พระอารยอวโลกิเตศวร สวาหา"
+          }
+        },
+        {
+          "pali_thai": "โอม สิทธ๎ยันตุ มันต๎ระ ปะทานิ ส๎วาหา",
+          "pali_roman": "oṁ siddhyantu mantra-padāni svāhā",
+          "translation": {
+            "th": "โอม ขอบทมนตร์ทั้งหลายจงสำเร็จ สวาหา"
+          }
+        }
+      ]
+    }
+  ],
+  "audio": []
+}

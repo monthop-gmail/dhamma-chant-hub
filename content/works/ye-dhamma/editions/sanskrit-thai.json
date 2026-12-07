@@ -1,0 +1,66 @@
+{
+  "id": "sanskrit-thai",
+  "title_th": "เย ธรรมา (สันสกฤต)",
+  "label_th": "สันสกฤต แบบที่มหายานและทิเบตใช้",
+  "created": "2026-12",
+  "provenance": {
+    "ai_composed": false,
+    "tool": "ตัวบทสันสกฤตอักษรโรมัน ปริวรรตเป็นคำอ่านไทยด้วยโปรแกรม tools/pali_thai.py (โหมดสันสกฤต)",
+    "source_url": "https://en.wikipedia.org/wiki/Ye_Dharma_Hetu",
+    "derived_from": null,
+    "review": {
+      "status": "unreviewed",
+      "reviewed_by": null,
+      "note": "ตัวบทพิมพ์จากความจำแล้วเทียบกับหน้าอ้างอิง ตรงกันทุกคำ คำอ่านไทยเป็นการถอดเสียงสันสกฤตตามหลักของคลังนี้ ไม่ใช่เสียงที่วัดจีน เวียดนาม ญี่ปุ่น หรือทิเบตใช้สวดจริง ขีดคั่นคำสมาสในอักษรโรมันแสดงเป็นเว้นวรรคเพื่อให้อ่านง่าย"
+    },
+    "translation": {
+      "th": {
+        "by": "Claude (AI)",
+        "added": "2026-12",
+        "note": "คำแปลเรียบเรียงใหม่แบบย่อ ยังไม่ผ่านการตรวจทาน"
+      }
+    },
+    "changelog": []
+  },
+  "arrangement": [
+    "gatha"
+  ],
+  "sections": [
+    {
+      "id": "gatha",
+      "kind": "verse",
+      "title_th": "คาถาเย ธรรมา",
+      "lines": [
+        {
+          "pali_thai": "เย ธรรมา เหตุ ป๎ระภะวา",
+          "pali_roman": "ye dharmā hetu-prabhavā",
+          "translation": {
+            "th": "ธรรมเหล่าใดเกิดแต่เหตุ"
+          }
+        },
+        {
+          "pali_thai": "เหตุม เตษาม ตะถาคะโต ห๎ยะวะทัต",
+          "pali_roman": "hetuṁ teṣāṁ tathāgato hyavadat",
+          "translation": {
+            "th": "พระตถาคตตรัสเหตุแห่งธรรมเหล่านั้น"
+          }
+        },
+        {
+          "pali_thai": "เตษาม จะ โย นิโรธะ",
+          "pali_roman": "teṣāṁ ca yo nirodha",
+          "translation": {
+            "th": "และความดับแห่งธรรมเหล่านั้น"
+          }
+        },
+        {
+          "pali_thai": "เอวังวาที มะหา ศ๎ระมะณะห์",
+          "pali_roman": "evaṁvādī mahā-śramaṇaḥ",
+          "translation": {
+            "th": "พระมหาสมณะมีปกติตรัสอย่างนี้"
+          }
+        }
+      ]
+    }
+  ],
+  "audio": []
+}

@@ -1,0 +1,69 @@
+{
+  "id": "prajnaparamita-hrdaya",
+  "title_th": "ปรัชญาปารมิตาหฤทัยสูตร (หัวใจพระสูตร)",
+  "aliases_th": [
+    "หัวใจพระสูตร",
+    "ซิมเก็ง",
+    "ปัญญาปารมิตาหฤทัยสูตร",
+    "Heart Sutra"
+  ],
+  "kind": "sutta",
+  "language": "sa",
+  "categories": [
+    "mahayana",
+    "emptiness"
+  ],
+  "group": "other_traditions",
+  "description_th": "พระสูตรสั้นว่าด้วยความว่าง (ศูนยตา) ของขันธ์ 5 และธรรมทั้งปวง ลงท้ายด้วยมนตร์ คะเต คะเต ปาระคะเต สวดกันในมหายานแทบทุกสายและในทิเบต",
+  "default_edition": "sanskrit-thai",
+  "editions": [
+    "sanskrit-thai"
+  ],
+  "text_status": "available",
+  "composition": {
+    "canon_status": "other_canon",
+    "certainty": "unsettled",
+    "sort_be": 1192,
+    "year_from_be": 1192,
+    "year_to_be": 1204,
+    "period_th": "ฉบับจีนของพระถังซัมจั๋งลงปี พ.ศ. 1192 หลักฐานลงวันที่เก่าสุดคือศิลาจารึก พ.ศ. 1204 ต้นกำเนิดยังไม่ยุติ",
+    "place_th": "จีนหรืออินเดีย (ยังไม่ยุติ)",
+    "author_th": "ไม่ปรากฏ",
+    "summary_th": "ฉบับสั้นสำนวนจีนของพระเสวียนจั้ง (ถังซัมจั๋ง) มี 260 ตัวอักษร เป็นฉบับที่ชาวพุทธเอเชียตะวันออกสวดมากที่สุด ตามธรรมเนียมถือว่าแปลจากสันสกฤต แต่ Jan Nattier เสนอไว้เมื่อ ค.ศ. 1992 ว่าพระสูตรนี้เรียบเรียงขึ้นในภาษาจีนจากมหาปรัชญาปารมิตาสูตรสำนวนพระกุมารชีพ แล้วจึงแปลกลับเป็นสันสกฤต นักวิชาการยังเห็นไม่ตรงกัน ฉบับในคลังนี้เป็นสันสกฤตฉบับสั้น เสียงจึงต่างจากที่วัดจีนนิกายและอนัมนิกายสวด ซึ่งอ่านตัวจีนตามสำเนียงของตน",
+    "sources": [
+      {
+        "title": "Heart Sutra (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Heart_Sutra"
+      },
+      {
+        "title": "Attwood, The History of the Heart Sutra as a Palimpsest (Pacific World)",
+        "url": "https://www.shin-ibs.edu/documents/pwj4/1/4-9-Attwood.pdf"
+      },
+      {
+        "title": "Prajñāpāramitā-Hṛdayam ฉบับสันสกฤต (Ancient Buddhist Texts)",
+        "url": "https://www.ancient-buddhist-texts.net/Texts-and-Translations/Short-Pieces-in-Sanskrit/Prajnaparamita-Hrdaya.htm"
+      }
+    ],
+    "related_works": [
+      "mahakaruna-dharani",
+      "ye-dhamma"
+    ],
+    "traditions": [
+      "mahayana",
+      "vajrayana"
+    ],
+    "sort_note_th": "ตำแหน่งบนเส้นเวลาอิงปีของฉบับจีนสำนวนพระถังซัมจั๋ง",
+    "hypotheses": [
+      {
+        "label_th": "ธรรมเนียม: แปลจากสันสกฤตโดยพระถังซัมจั๋ง",
+        "year_from_be": 1192,
+        "year_to_be": 1192
+      },
+      {
+        "label_th": "ข้อเสนอของ Nattier: เรียบเรียงในภาษาจีนแล้วแปลกลับเป็นสันสกฤต หลักฐานลงวันที่เก่าสุดคือศิลาจารึกฝางซาน",
+        "year_from_be": 1204,
+        "year_to_be": 1204
+      }
+    ]
+  }
+}
