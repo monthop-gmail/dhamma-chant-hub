@@ -1,0 +1,109 @@
+{
+  "id": "mahasangiti-thai",
+  "title_th": "อาสภิวาจา",
+  "label_th": "ตามพระไตรปิฎกฉบับมหาสังคีติ (ปริวรรตเป็นคำอ่านไทย)",
+  "created": "2026-12",
+  "provenance": {
+    "ai_composed": false,
+    "tool": "ตัวบาลีจากพระไตรปิฎกฉบับมหาสังคีติ อักษรโรมัน (MN 123 ตอนที่ 20) ปริวรรตเป็นคำอ่านไทยด้วยโปรแกรม tools/pali_thai.py",
+    "source_url": "https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms",
+    "derived_from": null,
+    "review": {
+      "status": "unreviewed",
+      "reviewed_by": null,
+      "note": "คัดเฉพาะข้อความในเครื่องหมายคำพูดของตอนนี้ และตัดคำปิดคำพูด “ติ” ท้ายประโยคออก ยังไม่ได้เทียบกับเล่มสวดมนต์จริง"
+    },
+    "translation": {
+      "th": {
+        "by": "Claude (AI)",
+        "added": "2026-12",
+        "note": "คำแปลเรียบเรียงใหม่แบบย่อ ยังไม่ผ่านการตรวจทาน"
+      }
+    },
+    "changelog": []
+  },
+  "arrangement": [
+    "event",
+    "vaca"
+  ],
+  "sections": [
+    {
+      "id": "event",
+      "kind": "intro",
+      "title_th": "เหตุการณ์เมื่อประสูติ",
+      "lines": [
+        {
+          "pali_thai": "สัมปะติชาโต อานันทะ โพธิสัตโต สะเมหิ ปาเทหิ ปะถะวิยัง ปะติฏฐะหิตวา",
+          "pali_roman": "sampatijāto, ānanda, bodhisatto samehi pādehi pathaviyaṁ patiṭṭhahitvā",
+          "translation": {
+            "th": "อานนท์ พระโพธิสัตว์เมื่อประสูติแล้ว ทรงยืนด้วยพระบาททั้งสองอันเสมอกันบนแผ่นดิน"
+          }
+        },
+        {
+          "pali_thai": "อุตตะราภิมุโข สัตตะปะทะวีติหาเรนะ คัจฉะติ",
+          "pali_roman": "uttarābhimukho sattapadavītihārena gacchati",
+          "translation": {
+            "th": "ผินพระพักตร์ไปทางทิศเหนือ เสด็จดำเนินไป 7 ก้าว"
+          }
+        },
+        {
+          "pali_thai": "เสตัมหิ ฉัตเต อะนุธาริยะมาเน",
+          "pali_roman": "setamhi chatte anudhāriyamāne",
+          "translation": {
+            "th": "ขณะที่เศวตฉัตรกั้นตามไป"
+          }
+        },
+        {
+          "pali_thai": "สัพพา จะ ทิสา วิโลเกติ อาสะภิญจะ วาจัง ภาสะติ",
+          "pali_roman": "sabbā ca disā viloketi, āsabhiñca vācaṁ bhāsati",
+          "translation": {
+            "th": "ทรงเหลียวดูทิศทั้งปวง และทรงเปล่งอาสภิวาจาว่า"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vaca",
+      "kind": "verse",
+      "title_th": "อาสภิวาจา",
+      "lines": [
+        {
+          "pali_thai": "อัคโคหะมัสมิ โลกัสสะ",
+          "pali_roman": "aggohamasmi lokassa",
+          "translation": {
+            "th": "เราเป็นผู้เลิศของโลก"
+          }
+        },
+        {
+          "pali_thai": "เชฏโฐหะมัสมิ โลกัสสะ",
+          "pali_roman": "jeṭṭhohamasmi lokassa",
+          "translation": {
+            "th": "เราเป็นผู้เจริญที่สุดของโลก"
+          }
+        },
+        {
+          "pali_thai": "เสฏโฐหะมัสมิ โลกัสสะ",
+          "pali_roman": "seṭṭhohamasmi lokassa",
+          "translation": {
+            "th": "เราเป็นผู้ประเสริฐที่สุดของโลก"
+          }
+        },
+        {
+          "pali_thai": "อะยะมันติมา ชาติ",
+          "pali_roman": "ayamantimā jāti",
+          "translation": {
+            "th": "ชาตินี้เป็นชาติสุดท้าย"
+          }
+        },
+        {
+          "pali_thai": "นัตถิ ทานิ ปุนัพภะโว",
+          "pali_roman": "natthi dāni punabbhavo",
+          "translation": {
+            "th": "บัดนี้ภพใหม่ไม่มีอีก"
+          }
+        }
+      ]
+    }
+  ],
+  "audio": []
+}
