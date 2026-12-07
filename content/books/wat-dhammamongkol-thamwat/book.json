@@ -576,7 +576,7 @@
         {
           "no": "๑๒",
           "title_th": "บทพุทธานุสสะติคาถา",
-          "work": "tham-wat",
+          "work": "iti-pi-so",
           "purpose_th": "สวดเพื่อระลึกถึงคุณพระพุทธเจ้า",
           "lines": [
             {
@@ -672,7 +672,7 @@
         {
           "no": "๑๔",
           "title_th": "บทธัมมานุสสะติคาถา",
-          "work": "tham-wat",
+          "work": "iti-pi-so",
           "purpose_th": "สวดเพื่อระลึกถึงคุณพระธรรม",
           "lines": [
             {
@@ -766,7 +766,7 @@
         {
           "no": "๑๖",
           "title_th": "บทสังฆานุสสะติคาถา",
-          "work": "tham-wat",
+          "work": "iti-pi-so",
           "purpose_th": "สวดเพื่อระลึกถึงคุณพระอริยสงฆ์",
           "lines": [
             {
@@ -1004,7 +1004,7 @@
         {
           "no": "๒๒",
           "title_th": "บทนำเมตตะปะริตตะคาถา",
-          "work": "mangala-ratana-metta",
+          "work": "karaniya-metta-sutta",
           "lines": [
             {
               "pali_thai": "ยัสสานุภาวะโต ยักขา เนวะ ทัสเสนติ ภิงสะนัง",
@@ -1026,7 +1026,7 @@
         {
           "no": "๒๓",
           "title_th": "บทเมตตะปะริตตะคาถา",
-          "work": "mangala-ratana-metta",
+          "work": "karaniya-metta-sutta",
           "purpose_th": "สวดเพื่อแผ่เมตตาแก่เทวดา หรืออมนุษย์ไม่ให้มารังควาญ",
           "lines": [
             {

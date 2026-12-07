@@ -1,0 +1,48 @@
+{
+  "id": "karaniya-metta-sutta",
+  "title_th": "กรณียเมตตสูตร",
+  "aliases_th": [
+    "เมตตปริตร",
+    "กะระณียะมัตถะกุสะเลนะ",
+    "เมตตสูตร"
+  ],
+  "kind": "sutta",
+  "language": "pi",
+  "categories": [
+    "tipitaka",
+    "paritta",
+    "metta"
+  ],
+  "description_th": "พระสูตรว่าด้วยคุณสมบัติของผู้เจริญเมตตาและวิธีแผ่เมตตาไม่มีประมาณ ในพระปริตรเรียกว่าเมตตปริตร",
+  "default_edition": null,
+  "editions": [],
+  "text_status": "pending",
+  "text_note_th": "ยังไม่มีฉบับของบทนี้โดยตรง",
+  "composition": {
+    "canon_status": "canonical",
+    "certainty": "documented",
+    "sort_be": 22,
+    "year_from_be": null,
+    "year_to_be": null,
+    "period_th": "พุทธพจน์ในพระไตรปิฎก อยู่ในสุตตนิบาตและขุททกปาฐะ",
+    "place_th": "อินเดีย",
+    "author_th": "พุทธพจน์",
+    "summary_th": "พระสูตรนี้อยู่ในสุตตนิบาต และถูกคัดรวมในขุททกปาฐะคู่กับมงคลสูตรและรัตนสูตร ขุททกปาฐะน่าจะเริ่มจากคู่มือสำหรับสามเณรที่คัดข้อความจากพระไตรปิฎก และเป็นคัมภีร์กลุ่มท้าย ๆ ที่ได้รับเข้าในพระไตรปิฎก ในเล่มสวดมนต์มักมีบทนำที่แต่งเพิ่มภายหลัง (ยัสสานุภาวะโต ยักขา) สวดนำก่อนตัวพระสูตร",
+    "sort_note_th": "ตำแหน่งบนเส้นเวลาอิงตัวพระสูตร เป็นค่าประมาณเพื่อเรียงลำดับเท่านั้น",
+    "sources": [
+      {
+        "title": "Khuddaka Nikaya (Access to Insight)",
+        "url": "https://www.accesstoinsight.org/tipitaka/kn/"
+      },
+      {
+        "title": "Khuddakapāṭha (Wikipedia อ้าง K.R. Norman)",
+        "url": "https://en.wikipedia.org/wiki/Khuddakap%C4%81%E1%B9%ADha"
+      }
+    ],
+    "related_works": [
+      "mangala-sutta",
+      "ratana-sutta",
+      "paritta"
+    ]
+  }
+}

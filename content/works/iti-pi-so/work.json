@@ -1,0 +1,56 @@
+{
+  "id": "iti-pi-so",
+  "title_th": "บทสรรเสริญคุณพระรัตนตรัย (อิติปิโส)",
+  "aliases_th": [
+    "อิติปิโส",
+    "สวากขาโต",
+    "สุปะฏิปันโน",
+    "พุทธคุณ ธรรมคุณ สังฆคุณ",
+    "ธชัคคปริตร"
+  ],
+  "kind": "recollection",
+  "language": "pi",
+  "categories": [
+    "ratanattaya",
+    "daily",
+    "tipitaka",
+    "paritta"
+  ],
+  "description_th": "บทระลึกถึงคุณของพระพุทธ พระธรรม พระสงฆ์ สวดกันบ่อยที่สุดบทหนึ่ง อยู่ในทำวัตรเย็นและในพระปริตร",
+  "default_edition": "common-thai",
+  "editions": [
+    "common-thai"
+  ],
+  "text_status": "available",
+  "composition": {
+    "canon_status": "canonical",
+    "certainty": "documented",
+    "sort_be": 10,
+    "year_from_be": null,
+    "year_to_be": null,
+    "period_th": "พุทธพจน์ในพระไตรปิฎก",
+    "place_th": "อินเดีย",
+    "author_th": "พุทธพจน์",
+    "summary_th": "ถ้อยคำทั้งสามท่อนอยู่ในธชัคคสูตร (สังยุตตนิกาย สักกสังยุต สูตรที่ 3) ซึ่งพระพุทธเจ้าตรัสสอนภิกษุให้ระลึกถึงพระพุทธ พระธรรม พระสงฆ์ เมื่อเกิดความกลัวในป่า โคนไม้ หรือเรือนว่าง บทนี้จึงเรียกอีกชื่อว่าธชัคคปริตร ข้อความชุดเดียวกันยังปรากฏซ้ำในพระสูตรอื่นอีกหลายแห่ง ในทำวัตรเย็นเรียกว่าพุทธานุสสติ ธัมมานุสสติ และสังฆานุสสติ",
+    "sort_note_th": "ตำแหน่งบนเส้นเวลาอิงตัวพระสูตร เป็นค่าประมาณเพื่อเรียงลำดับเท่านั้น",
+    "sources": [
+      {
+        "title": "Dhajagga Sutta, SN 11.3 (Access to Insight)",
+        "url": "https://accesstoinsight.org/tipitaka/sn/sn11/sn11.003.than.html"
+      },
+      {
+        "title": "What is “Itipiso” chant? (Wat Palelai)",
+        "url": "https://palelaibuddhisttemple.org/108-itipiso"
+      },
+      {
+        "title": "Dhajagga Paritta (dhammatalks.org)",
+        "url": "https://dhammatalks.org/books/ChantingGuide/Section0057.html"
+      }
+    ],
+    "related_works": [
+      "tham-wat",
+      "paritta",
+      "ratana-sutta"
+    ]
+  }
+}
